@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 3,
   "publisher": {
     "name": "DevTune",
     "url": "https://devtune.ai"
@@ -11,41 +11,42 @@
   },
   "dataUrl": "https://devtune.ai/verticals/cloud-infrastructure-paas/data.json",
   "dataWindow": {
-    "start": "2026-11-17",
-    "end": "2026-11-17"
+    "start": "2026-11-24",
+    "end": "2026-11-24"
   },
-  "generatedAt": "2026-11-23T21:49:38.985Z",
+  "asOf": null,
+  "generatedAt": "2026-11-30T18:56:47.499Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "DevTune, Cloud Infrastructure & PaaS AI Search Visibility Rankings, https://devtune.ai/verticals/cloud-infrastructure-paas, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
   },
   "citation": {
-    "text": "DevTune. (2026-11-17). Cloud Infrastructure & PaaS AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/cloud-infrastructure-paas",
-    "html": "DevTune. (2026-11-17). <cite>Cloud Infrastructure &amp; PaaS AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/cloud-infrastructure-paas\">https://devtune.ai/verticals/cloud-infrastructure-paas</a>",
-    "bibtex": "@misc{devtune-cloud-infrastructure-paas-2026,\n  author = {DevTune},\n  title = {{Cloud Infrastructure \\& PaaS AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-11-17},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/cloud-infrastructure-paas},\n  note = {Licensed under CC BY 4.0}\n}"
+    "text": "DevTune. (2026-11-24). Cloud Infrastructure & PaaS AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/cloud-infrastructure-paas",
+    "html": "DevTune. (2026-11-24). <cite>Cloud Infrastructure &amp; PaaS AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/cloud-infrastructure-paas\">https://devtune.ai/verticals/cloud-infrastructure-paas</a>",
+    "bibtex": "@misc{devtune-cloud-infrastructure-paas-2026,\n  author = {DevTune},\n  title = {{Cloud Infrastructure \\& PaaS AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-11-24},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/cloud-infrastructure-paas},\n  note = {Licensed under CC BY 4.0}\n}"
   },
   "platforms": [
     {
-      "id": "perplexity",
-      "name": "Perplexity",
-      "responsesThrough": "2026-11-17"
-    },
-    {
       "id": "chatgpt-search",
       "name": "ChatGPT Search",
-      "responsesThrough": "2026-11-17"
+      "responsesThrough": "2026-11-24"
     },
     {
       "id": "google-ai",
       "name": "Gemini Search",
-      "responsesThrough": "2026-11-17"
+      "responsesThrough": "2026-11-24"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "responsesThrough": "2026-11-24"
     }
   ],
   "counts": {
     "prompts": 25,
-    "promptPlatformPairs": 75,
-    "answers": 75,
+    "promptPlatformPairs": 73,
+    "answers": 73,
     "brands": 12,
     "brandsRanked": 12
   },
@@ -55,35 +56,30 @@
       "slug": "render",
       "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/render",
       "presence": {
-        "rate": 38.666666666666664,
+        "rate": 45.20547945205479,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 12
         },
         "range90": {
-          "low": 29.965045596143597,
-          "high": 48.157628932633294
+          "low": 35.965831741666484,
+          "high": 54.78787643413591
         }
       },
       "brandMention": {
-        "rate": 62.66666666666667,
+        "rate": 67.12328767123287,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 12
         },
         "range90": {
-          "low": 53.18858661147089,
-          "high": 71.26254185636672
+          "low": 57.60876987519303,
+          "high": 75.41370092551271
         }
       },
       "platforms": [
-        {
-          "id": "perplexity",
-          "presenceRate": 52,
-          "citedPrompts": 13
-        },
         {
           "id": "chatgpt-search",
           "presenceRate": 64,
@@ -91,91 +87,125 @@
         },
         {
           "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        }
-      ]
-    },
-    {
-      "name": "Fly.io",
-      "slug": "flyio",
-      "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/flyio",
-      "presence": {
-        "rate": 32,
-        "rank": {
-          "position": 1,
-          "joint": true,
-          "of": 12
+          "presenceRate": 8.695652173913043,
+          "citedPrompts": 2
         },
-        "range90": {
-          "low": 23.899306050357115,
-          "high": 41.35435349534736
-        }
-      },
-      "brandMention": {
-        "rate": 60,
-        "rank": {
-          "position": 1,
-          "joint": true,
-          "of": 12
-        },
-        "range90": {
-          "low": 50.50306880161667,
-          "high": 68.80045367299196
-        }
-      },
-      "platforms": [
         {
           "id": "perplexity",
-          "presenceRate": 48,
-          "citedPrompts": 12
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 48,
-          "citedPrompts": 12
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 60,
+          "citedPrompts": 15
         }
-      ]
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 72
+          },
+          {
+            "id": "perplexity",
+            "rate": 60
+          },
+          {
+            "id": "google-ai",
+            "rate": 69.56521739130434
+          }
+        ],
+        "spread": 12
+      }
     },
     {
       "name": "Vercel",
       "slug": "vercel",
       "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/vercel",
       "presence": {
-        "rate": 32,
+        "rate": 38.35616438356164,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 12
         },
         "range90": {
-          "low": 23.899306050357115,
-          "high": 41.35435349534736
+          "low": 29.56982018166005,
+          "high": 47.97489967386003
         }
       },
       "brandMention": {
-        "rate": 56.00000000000001,
+        "rate": 63.013698630136986,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 12
         },
         "range90": {
-          "low": 46.52554604878774,
-          "high": 65.05656743597746
+          "low": 53.409471302389065,
+          "high": 71.68760650614729
         }
       },
       "platforms": [
         {
+          "id": "chatgpt-search",
+          "presenceRate": 72,
+          "citedPrompts": 18
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 4.3478260869565215,
+          "citedPrompts": 1
+        },
+        {
           "id": "perplexity",
           "presenceRate": 36,
           "citedPrompts": 9
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 76
+          },
+          {
+            "id": "perplexity",
+            "rate": 36
+          },
+          {
+            "id": "google-ai",
+            "rate": 78.26086956521739
+          }
+        ],
+        "spread": 42.26086956521739
+      }
+    },
+    {
+      "name": "Fly.io",
+      "slug": "flyio",
+      "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/flyio",
+      "presence": {
+        "rate": 31.506849315068493,
+        "rank": {
+          "position": 1,
+          "joint": true,
+          "of": 12
         },
+        "range90": {
+          "low": 23.36035207550415,
+          "high": 40.97537945973364
+        }
+      },
+      "brandMention": {
+        "rate": 58.9041095890411,
+        "rank": {
+          "position": 1,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 49.27847759906918,
+          "high": 67.89320721729781
+        }
+      },
+      "platforms": [
         {
           "id": "chatgpt-search",
           "presenceRate": 56.00000000000001,
@@ -183,45 +213,251 @@
         },
         {
           "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 36,
+          "citedPrompts": 9
         }
-      ]
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 68
+          },
+          {
+            "id": "perplexity",
+            "rate": 36
+          },
+          {
+            "id": "google-ai",
+            "rate": 73.91304347826086
+          }
+        ],
+        "spread": 37.91304347826086
+      }
     },
     {
       "name": "Cloudflare",
       "slug": "cloudflare",
       "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/cloudflare",
       "presence": {
-        "rate": 21.333333333333336,
+        "rate": 20.54794520547945,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 13.889461657565766,
+          "high": 29.311888565220336
+        }
+      },
+      "brandMention": {
+        "rate": 43.83561643835616,
+        "rank": {
+          "position": 5,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 34.67246295511991,
+          "high": 53.43944755662602
+        }
+      },
+      "platforms": [
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 40,
+          "citedPrompts": 10
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 20,
+          "citedPrompts": 5
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 48
+          },
+          {
+            "id": "perplexity",
+            "rate": 24
+          },
+          {
+            "id": "google-ai",
+            "rate": 60.86956521739131
+          }
+        ],
+        "spread": 36.86956521739131
+      }
+    },
+    {
+      "name": "DigitalOcean",
+      "slug": "digitalocean",
+      "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/digitalocean",
+      "presence": {
+        "rate": 16.43835616438356,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 10.529010748023031,
+          "high": 24.746946482593685
+        }
+      },
+      "brandMention": {
+        "rate": 24.65753424657534,
+        "rank": {
+          "position": 8,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 17.36434602049213,
+          "high": 33.762397194463354
+        }
+      },
+      "platforms": [
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 36,
+          "citedPrompts": 9
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 4.3478260869565215,
+          "citedPrompts": 1
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 32
+          },
+          {
+            "id": "perplexity",
+            "rate": 8
+          },
+          {
+            "id": "google-ai",
+            "rate": 34.78260869565217
+          }
+        ],
+        "spread": 26.782608695652172
+      }
+    },
+    {
+      "name": "Heroku",
+      "slug": "heroku",
+      "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/heroku",
+      "presence": {
+        "rate": 15.068493150684931,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 9.43931941967972,
+          "high": 23.194840146880537
+        }
+      },
+      "brandMention": {
+        "rate": 35.61643835616438,
+        "rank": {
+          "position": 5,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 27.062540317097834,
+          "high": 45.19858421030933
+        }
+      },
+      "platforms": [
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 20,
+          "citedPrompts": 5
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 24,
+          "citedPrompts": 6
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 36
+          },
+          {
+            "id": "perplexity",
+            "rate": 24
+          },
+          {
+            "id": "google-ai",
+            "rate": 47.82608695652174
+          }
+        ],
+        "spread": 23.826086956521742
+      }
+    },
+    {
+      "name": "Railway",
+      "slug": "railway",
+      "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/railway",
+      "presence": {
+        "rate": 10.95890410958904,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 6.285943842197272,
+          "high": 18.422822732193602
+        }
+      },
+      "brandMention": {
+        "rate": 54.794520547945204,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 12
         },
         "range90": {
-          "low": 14.621963133380959,
-          "high": 30.041272439407642
-        }
-      },
-      "brandMention": {
-        "rate": 30.666666666666664,
-        "rank": {
-          "position": 6,
-          "joint": true,
-          "of": 12
-        },
-        "range90": {
-          "low": 22.708788096045012,
-          "high": 39.97106845304497
+          "low": 45.21212356586409,
+          "high": 64.03416825833351
         }
       },
       "platforms": [
-        {
-          "id": "perplexity",
-          "presenceRate": 24,
-          "citedPrompts": 6
-        },
         {
           "id": "chatgpt-search",
           "presenceRate": 32,
@@ -229,183 +465,188 @@
         },
         {
           "id": "google-ai",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        }
-      ]
-    },
-    {
-      "name": "Heroku",
-      "slug": "heroku",
-      "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/heroku",
-      "presence": {
-        "rate": 16,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 12
-        },
-        "range90": {
-          "low": 10.241017220745253,
-          "high": 24.127006365585412
-        }
-      },
-      "brandMention": {
-        "rate": 46.666666666666664,
-        "rank": {
-          "position": 1,
-          "joint": true,
-          "of": 12
-        },
-        "range90": {
-          "low": 37.47220206036117,
-          "high": 56.09329044810263
-        }
-      },
-      "platforms": [
-        {
-          "id": "perplexity",
-          "presenceRate": 20,
-          "citedPrompts": 5
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 28.000000000000004,
-          "citedPrompts": 7
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        }
-      ]
-    },
-    {
-      "name": "DigitalOcean",
-      "slug": "digitalocean",
-      "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/digitalocean",
-      "presence": {
-        "rate": 14.666666666666666,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 12
-        },
-        "range90": {
-          "low": 9.18160530019725,
-          "high": 22.612615289518928
-        }
-      },
-      "brandMention": {
-        "rate": 20,
-        "rank": {
-          "position": 6,
-          "joint": true,
-          "of": 12
-        },
-        "range90": {
-          "low": 13.507499682873695,
-          "high": 28.581932893300422
-        }
-      },
-      "platforms": [
-        {
-          "id": "perplexity",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 20,
-          "citedPrompts": 5
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 16,
-          "citedPrompts": 4
-        }
-      ]
-    },
-    {
-      "name": "Northflank",
-      "slug": "northflank",
-      "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/northflank",
-      "presence": {
-        "rate": 10.666666666666668,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 12
-        },
-        "range90": {
-          "low": 6.1153020127592015,
-          "high": 17.957509587113528
-        }
-      },
-      "brandMention": {
-        "rate": 12,
-        "rank": {
-          "position": 9,
-          "joint": true,
-          "of": 12
-        },
-        "range90": {
-          "low": 7.116443714576798,
-          "high": 19.530170881910415
-        }
-      },
-      "platforms": [
-        {
-          "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
         },
         {
-          "id": "chatgpt-search",
-          "presenceRate": 16,
-          "citedPrompts": 4
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 16,
-          "citedPrompts": 4
+          "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
         }
-      ]
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 60
+          },
+          {
+            "id": "perplexity",
+            "rate": 40
+          },
+          {
+            "id": "google-ai",
+            "rate": 65.21739130434783
+          }
+        ],
+        "spread": 25.217391304347828
+      }
     },
     {
       "name": "Netlify",
       "slug": "netlify",
       "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/netlify",
       "presence": {
-        "rate": 9.333333333333334,
+        "rate": 9.58904109589041,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 5.282423080465142,
+          "high": 16.784545829869273
+        }
+      },
+      "brandMention": {
+        "rate": 26.027397260273972,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 12
         },
         "range90": {
-          "low": 5.139310171773201,
-          "high": 16.359698431485043
-        }
-      },
-      "brandMention": {
-        "rate": 24,
-        "rank": {
-          "position": 6,
-          "joint": true,
-          "of": 12
-        },
-        "range90": {
-          "low": 16.884290120190904,
-          "high": 32.92655144582667
+          "low": 18.544463315254703,
+          "high": 35.22407756375724
         }
       },
       "platforms": [
         {
+          "id": "chatgpt-search",
+          "presenceRate": 20,
+          "citedPrompts": 5
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
           "id": "perplexity",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 32
+          },
+          {
+            "id": "perplexity",
+            "rate": 8
+          },
+          {
+            "id": "google-ai",
+            "rate": 39.130434782608695
+          }
+        ],
+        "spread": 31.130434782608695
+      }
+    },
+    {
+      "name": "Northflank",
+      "slug": "northflank",
+      "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/northflank",
+      "presence": {
+        "rate": 8.21917808219178,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 4.309428850213446,
+          "high": 15.11574239606451
+        }
+      },
+      "brandMention": {
+        "rate": 12.32876712328767,
+        "rank": {
+          "position": 8,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 7.315419369221117,
+          "high": 20.03514486922622
+        }
+      },
+      "platforms": [
+        {
+          "id": "chatgpt-search",
           "presenceRate": 16,
           "citedPrompts": 4
         },
+        {
+          "id": "google-ai",
+          "presenceRate": 4.3478260869565215,
+          "citedPrompts": 1
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 20
+          },
+          {
+            "id": "perplexity",
+            "rate": 4
+          },
+          {
+            "id": "google-ai",
+            "rate": 13.043478260869565
+          }
+        ],
+        "spread": 16
+      }
+    },
+    {
+      "name": "Deno Deploy",
+      "slug": "deno-deploy",
+      "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/deno-deploy",
+      "presence": {
+        "rate": 4.10958904109589,
+        "rank": {
+          "position": 10,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 1.65401670717615,
+          "high": 9.845761546932422
+        }
+      },
+      "brandMention": {
+        "rate": 8.21917808219178,
+        "rank": {
+          "position": 10,
+          "joint": true,
+          "of": 12
+        },
+        "range90": {
+          "low": 4.309428850213446,
+          "high": 15.11574239606451
+        }
+      },
+      "platforms": [
         {
           "id": "chatgpt-search",
           "presenceRate": 12,
@@ -415,89 +656,60 @@
           "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
-        }
-      ]
-    },
-    {
-      "name": "Railway",
-      "slug": "railway",
-      "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/railway",
-      "presence": {
-        "rate": 9.333333333333334,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 12
         },
-        "range90": {
-          "low": 5.139310171773201,
-          "high": 16.359698431485043
-        }
-      },
-      "brandMention": {
-        "rate": 54.666666666666664,
-        "rank": {
-          "position": 1,
-          "joint": true,
-          "of": 12
-        },
-        "range90": {
-          "low": 45.21288439463637,
-          "high": 63.79542609351433
-        }
-      },
-      "platforms": [
         {
           "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 24,
-          "citedPrompts": 6
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
         }
-      ]
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 8
+          },
+          {
+            "id": "perplexity",
+            "rate": 0
+          },
+          {
+            "id": "google-ai",
+            "rate": 17.391304347826086
+          }
+        ],
+        "spread": 17.391304347826086
+      }
     },
     {
       "name": "Coolify",
       "slug": "coolify",
       "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/coolify",
       "presence": {
-        "rate": 2.666666666666667,
+        "rate": 1.36986301369863,
         "rank": {
           "position": 10,
           "joint": true,
           "of": 12
         },
         "range90": {
-          "low": 0.8863348533708175,
-          "high": 7.743658766815006
+          "low": 0.30616675174543856,
+          "high": 5.910016174250213
         }
       },
       "brandMention": {
-        "rate": 5.333333333333334,
+        "rate": 6.8493150684931505,
         "rank": {
-          "position": 9,
+          "position": 10,
           "joint": true,
           "of": 12
         },
         "range90": {
-          "low": 2.4164777983612455,
-          "high": 11.361121815053547
+          "low": 3.373305993555347,
+          "high": 13.410067588666147
         }
       },
       "platforms": [
-        {
-          "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
         {
           "id": "chatgpt-search",
           "presenceRate": 4,
@@ -507,54 +719,30 @@
           "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
-        }
-      ]
-    },
-    {
-      "name": "Deno Deploy",
-      "slug": "deno-deploy",
-      "url": "https://devtune.ai/verticals/cloud-infrastructure-paas/deno-deploy",
-      "presence": {
-        "rate": 2.666666666666667,
-        "rank": {
-          "position": 10,
-          "joint": true,
-          "of": 12
         },
-        "range90": {
-          "low": 0.8863348533708175,
-          "high": 7.743658766815006
-        }
-      },
-      "brandMention": {
-        "rate": 4,
-        "rank": {
-          "position": 9,
-          "joint": true,
-          "of": 12
-        },
-        "range90": {
-          "low": 1.6095998879448896,
-          "high": 9.594196728855417
-        }
-      },
-      "platforms": [
         {
           "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
         }
-      ]
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 8
+          },
+          {
+            "id": "perplexity",
+            "rate": 0
+          },
+          {
+            "id": "google-ai",
+            "rate": 13.043478260869565
+          }
+        ],
+        "spread": 13.043478260869565
+      }
     },
     {
       "name": "AWS Amplify",
@@ -569,27 +757,22 @@
         },
         "range90": {
           "low": 0,
-          "high": 3.4823876269568546
+          "high": 3.574385261939191
         }
       },
       "brandMention": {
-        "rate": 1.3333333333333335,
+        "rate": 0,
         "rank": {
           "position": 12,
           "joint": false,
           "of": 12
         },
         "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
+          "low": 0,
+          "high": 3.574385261939191
         }
       },
       "platforms": [
-        {
-          "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
         {
           "id": "chatgpt-search",
           "presenceRate": 0,
@@ -599,33 +782,57 @@
           "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
         }
-      ]
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 0
+          },
+          {
+            "id": "perplexity",
+            "rate": 0
+          },
+          {
+            "id": "google-ai",
+            "rate": 0
+          }
+        ],
+        "spread": 0
+      }
     }
   ],
   "fields": {
-    "schemaVersion": "Version of this file's layout. It changes only when a field is renamed, removed or changes meaning.",
+    "schemaVersion": "Version of this file's layout. It changes only when a field is renamed, removed or changes meaning. Version 2 counts only answered prompt × platform pairs in counts.promptPlatformPairs and every rate, and lets brands[].platforms[].presenceRate be null. Version 3 counts only the prompts each platform answered in brands[].mentionConsensus rates, so a platform that answered some prompts has a rate rather than null.",
     "publisher": "Who publishes the data.",
     "vertical": "The category: slug, name and the page the figures come from.",
     "dataUrl": "This file.",
     "dataWindow": "The oldest and newest logical report days of the latest run on each platform, YYYY-MM-DD. Every figure comes from those runs.",
+    "asOf": "null on the live file. On a file recomputed for a past date, that date, YYYY-MM-DD: its figures are recomputed with the current method from each platform's latest stored run on or before that date, over the prompts those runs asked and the brands on the page today that were listed by that date.",
     "generatedAt": "When this file was assembled from the cached page data, ISO 8601 UTC.",
     "license": "CC BY 4.0: reuse with the attribution text.",
     "citation": "The citation as plain text, HTML and BibTeX.",
     "platforms": "The AI platforms in the data, each with the logical report day of its latest run.",
     "counts.prompts": "Prompts in the vertical's benchmark. null when the page's figures are unavailable.",
-    "counts.promptPlatformPairs": "Prompts × platforms: the denominator of the overall presence and brand mention rates (brands[].presence.rate, brands[].brandMention.rate). The per-platform presenceRate in brands[].platforms divides by counts.prompts instead. null when the page's figures are unavailable.",
-    "counts.answers": "AI answers behind the figures: successful responses to active prompts in each platform's latest run. Fewer than promptPlatformPairs when a run is partial; a pair without an answer still counts in the denominator. null when the page's figures are unavailable.",
+    "counts.promptPlatformPairs": "Answered prompt × platform pairs: each prompt in counts.prompts that a platform's latest run answered with its brand mentions recorded. An answer whose brand mentions weren't recorded is left out of every figure, as an unanswered prompt is. The denominator of the overall presence and brand mention rates (brands[].presence.rate, brands[].brandMention.rate); a prompt a platform didn't answer isn't counted. The per-platform presenceRate in brands[].platforms divides by the prompts that platform answered instead. null when the page's figures are unavailable.",
+    "counts.answers": "AI answers behind the figures: successful responses, with their brand mentions recorded, to the prompts in counts.prompts in each platform's latest run, one per answered pair, so it equals promptPlatformPairs. null when the page's figures are unavailable.",
     "counts.brands": "Brands listed on the page.",
     "counts.brandsRanked": "Brands ranked by presence rate.",
     "brands": "Every brand on the page, in the order of its presence rate leaderboard.",
     "brands[].url": "The brand's report page.",
-    "brands[].presence.rate": "Presence rate: the share of prompt × platform pairs whose AI answer cites a URL on the brand's own domain, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
+    "brands[].presence.rate": "Presence rate: the share of answered prompt × platform pairs whose AI answer cites a URL on the brand's own domain, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
     "brands[].presence.rank": "The brand's place on the page's presence rate leaderboard: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
     "brands[].presence.range90": "The 90% likely range of the rate, 0–100, that the leaderboard draws and ranks on. null without a rank.",
-    "brands[].brandMention.rate": "Brand mention rate: the share of prompt × platform pairs whose AI answer names the brand, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
+    "brands[].brandMention.rate": "Brand mention rate: the share of answered prompt × platform pairs whose AI answer names the brand, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
     "brands[].brandMention.rank": "The brand's place on the page's brand mention rate leaderboard: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
     "brands[].brandMention.range90": "The 90% likely range of the rate, 0–100, that the leaderboard draws and ranks on. null without a rank.",
-    "brands[].platforms": "The brand report's platform breakdown: per platform, the prompts whose answer cites the brand's own domain (citedPrompts) and their share of all prompts in counts.prompts (presenceRate, 0–100). null where the page shows no breakdown."
+    "brands[].platforms": "The brand report's platform breakdown: per platform, the prompts whose answer cites the brand's own domain (citedPrompts) and their share of the prompts that platform's latest run answered (presenceRate, 0–100; null where the page shows Unmeasured because the run answered none). null where the page shows no breakdown.",
+    "brands[].mentionConsensus": "The page's mention consensus chart: per platform, the share of the prompts that platform's latest run answered whose answer names the brand (rate, 0–100, unrounded), and spread, the highest platform rate minus the lowest. A prompt a platform didn't answer isn't counted. A rate is null where the platform has no retained run or its run answered none; spread is null with fewer than two rates. null for a brand the chart doesn't show."
   }
 }
