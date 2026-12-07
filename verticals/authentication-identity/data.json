@@ -11,36 +11,36 @@
   },
   "dataUrl": "https://devtune.ai/verticals/authentication-identity/data.json",
   "dataWindow": {
-    "start": "2026-11-23",
-    "end": "2026-11-30"
+    "start": "2026-11-30",
+    "end": "2026-12-07"
   },
   "asOf": null,
-  "generatedAt": "2026-11-30T18:56:47.191Z",
+  "generatedAt": "2026-12-07T18:59:56.782Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "DevTune, Authentication & Identity AI Search Visibility Rankings, https://devtune.ai/verticals/authentication-identity, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
   },
   "citation": {
-    "text": "DevTune. (2026-11-30). Authentication & Identity AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/authentication-identity",
-    "html": "DevTune. (2026-11-30). <cite>Authentication &amp; Identity AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/authentication-identity\">https://devtune.ai/verticals/authentication-identity</a>",
-    "bibtex": "@misc{devtune-authentication-identity-2026,\n  author = {DevTune},\n  title = {{Authentication \\& Identity AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-11-30},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/authentication-identity},\n  note = {Licensed under CC BY 4.0}\n}"
+    "text": "DevTune. (2026-12-07). Authentication & Identity AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/authentication-identity",
+    "html": "DevTune. (2026-12-07). <cite>Authentication &amp; Identity AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/authentication-identity\">https://devtune.ai/verticals/authentication-identity</a>",
+    "bibtex": "@misc{devtune-authentication-identity-2026,\n  author = {DevTune},\n  title = {{Authentication \\& Identity AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-07},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/authentication-identity},\n  note = {Licensed under CC BY 4.0}\n}"
   },
   "platforms": [
     {
       "id": "google-ai",
       "name": "Gemini Search",
-      "responsesThrough": "2026-11-30"
+      "responsesThrough": "2026-12-07"
     },
     {
       "id": "chatgpt-search",
       "name": "ChatGPT Search",
-      "responsesThrough": "2026-11-23"
+      "responsesThrough": "2026-12-07"
     },
     {
       "id": "perplexity",
       "name": "Perplexity",
-      "responsesThrough": "2026-11-23"
+      "responsesThrough": "2026-11-30"
     }
   ],
   "counts": {
@@ -68,50 +68,50 @@
         }
       },
       "brandMention": {
-        "rate": 85.33333333333334,
+        "rate": 89.33333333333333,
         "rank": {
           "position": 1,
           "joint": false,
           "of": 9
         },
         "range90": {
-          "low": 77.38738471048107,
-          "high": 90.81839469980275
+          "low": 82.04249041288647,
+          "high": 93.8846979872408
         }
       },
       "platforms": [
         {
           "id": "google-ai",
-          "presenceRate": 12,
-          "citedPrompts": 3
+          "presenceRate": 16,
+          "citedPrompts": 4
         },
         {
           "id": "chatgpt-search",
-          "presenceRate": 88,
-          "citedPrompts": 22
+          "presenceRate": 92,
+          "citedPrompts": 23
         },
         {
           "id": "perplexity",
-          "presenceRate": 64,
-          "citedPrompts": 16
+          "presenceRate": 56.00000000000001,
+          "citedPrompts": 14
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 92
+            "rate": 96
           },
           {
             "id": "perplexity",
-            "rate": 80
+            "rate": 76
           },
           {
             "id": "google-ai",
-            "rate": 84
+            "rate": 96
           }
         ],
-        "spread": 12
+        "spread": 20
       }
     },
     {
@@ -119,34 +119,34 @@
       "slug": "clerk",
       "url": "https://devtune.ai/verticals/authentication-identity/clerk",
       "presence": {
-        "rate": 40,
+        "rate": 44,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 31.199546327008047,
-          "high": 49.496931198383336
+          "low": 34.94343256402256,
+          "high": 53.474453951212276
         }
       },
       "brandMention": {
-        "rate": 60,
+        "rate": 57.333333333333336,
         "rank": {
           "position": 2,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 50.50306880161667,
-          "high": 68.80045367299196
+          "low": 47.844748807752744,
+          "high": 66.31116767362691
         }
       },
       "platforms": [
         {
           "id": "google-ai",
-          "presenceRate": 8,
-          "citedPrompts": 2
+          "presenceRate": 16,
+          "citedPrompts": 4
         },
         {
           "id": "chatgpt-search",
@@ -155,26 +155,26 @@
         },
         {
           "id": "perplexity",
-          "presenceRate": 48,
-          "citedPrompts": 12
+          "presenceRate": 52,
+          "citedPrompts": 13
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 64
+            "rate": 60
           },
           {
             "id": "perplexity",
-            "rate": 48
+            "rate": 44
           },
           {
             "id": "google-ai",
             "rate": 68
           }
         ],
-        "spread": 20
+        "spread": 24
       }
     },
     {
@@ -194,15 +194,15 @@
         }
       },
       "brandMention": {
-        "rate": 48,
+        "rate": 40,
         "rank": {
           "position": 2,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 38.74627679680233,
-          "high": 57.39301870827595
+          "low": 31.199546327008047,
+          "high": 49.496931198383336
         }
       },
       "platforms": [
@@ -213,37 +213,100 @@
         },
         {
           "id": "chatgpt-search",
-          "presenceRate": 56.00000000000001,
-          "citedPrompts": 14
+          "presenceRate": 48,
+          "citedPrompts": 12
         },
         {
           "id": "perplexity",
-          "presenceRate": 20,
-          "citedPrompts": 5
+          "presenceRate": 28.000000000000004,
+          "citedPrompts": 7
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 60
+            "rate": 44
           },
           {
             "id": "perplexity",
-            "rate": 20
+            "rate": 28.000000000000004
           },
           {
             "id": "google-ai",
-            "rate": 64
+            "rate": 48
           }
         ],
-        "spread": 44
+        "spread": 19.999999999999996
       }
     },
     {
       "name": "Descope",
       "slug": "descope",
       "url": "https://devtune.ai/verticals/authentication-identity/descope",
+      "presence": {
+        "rate": 24,
+        "rank": {
+          "position": 3,
+          "joint": true,
+          "of": 9
+        },
+        "range90": {
+          "low": 16.884290120190904,
+          "high": 32.92655144582667
+        }
+      },
+      "brandMention": {
+        "rate": 25.333333333333336,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 9
+        },
+        "range90": {
+          "low": 18.030878865079046,
+          "high": 34.353765697553015
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 20,
+          "citedPrompts": 5
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 40,
+          "citedPrompts": 10
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 12,
+          "citedPrompts": 3
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 36
+          },
+          {
+            "id": "perplexity",
+            "rate": 8
+          },
+          {
+            "id": "google-ai",
+            "rate": 32
+          }
+        ],
+        "spread": 28
+      }
+    },
+    {
+      "name": "Stytch",
+      "slug": "stytch",
+      "url": "https://devtune.ai/verticals/authentication-identity/stytch",
       "presence": {
         "rate": 14.666666666666666,
         "rank": {
@@ -254,6 +317,69 @@
         "range90": {
           "low": 9.18160530019725,
           "high": 22.612615289518928
+        }
+      },
+      "brandMention": {
+        "rate": 25.333333333333336,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 9
+        },
+        "range90": {
+          "low": 18.030878865079046,
+          "high": 34.353765697553015
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 28.000000000000004,
+          "citedPrompts": 7
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 36
+          },
+          {
+            "id": "perplexity",
+            "rate": 12
+          },
+          {
+            "id": "google-ai",
+            "rate": 28.000000000000004
+          }
+        ],
+        "spread": 24
+      }
+    },
+    {
+      "name": "Keycloak",
+      "slug": "keycloak",
+      "url": "https://devtune.ai/verticals/authentication-identity/keycloak",
+      "presence": {
+        "rate": 13.333333333333334,
+        "rank": {
+          "position": 3,
+          "joint": true,
+          "of": 9
+        },
+        "range90": {
+          "low": 8.139402460564105,
+          "high": 21.08101513253759
         }
       },
       "brandMention": {
@@ -276,94 +402,31 @@
         },
         {
           "id": "chatgpt-search",
-          "presenceRate": 40,
-          "citedPrompts": 10
+          "presenceRate": 20,
+          "citedPrompts": 5
         },
         {
           "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
+          "presenceRate": 20,
+          "citedPrompts": 5
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 40
+            "rate": 28.000000000000004
           },
           {
             "id": "perplexity",
-            "rate": 8
+            "rate": 24
           },
           {
             "id": "google-ai",
-            "rate": 40
-          }
-        ],
-        "spread": 32
-      }
-    },
-    {
-      "name": "Stytch",
-      "slug": "stytch",
-      "url": "https://devtune.ai/verticals/authentication-identity/stytch",
-      "presence": {
-        "rate": 10.666666666666668,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 9
-        },
-        "range90": {
-          "low": 6.1153020127592015,
-          "high": 17.957509587113528
-        }
-      },
-      "brandMention": {
-        "rate": 28.000000000000004,
-        "rank": {
-          "position": 4,
-          "joint": true,
-          "of": 9
-        },
-        "range90": {
-          "low": 20.352334069388775,
-          "high": 37.17991648647225
-        }
-      },
-      "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 24,
-          "citedPrompts": 6
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
             "rate": 36
-          },
-          {
-            "id": "perplexity",
-            "rate": 8
-          },
-          {
-            "id": "google-ai",
-            "rate": 40
           }
         ],
-        "spread": 32
+        "spread": 12
       }
     },
     {
@@ -371,90 +434,27 @@
       "slug": "fusionauth",
       "url": "https://devtune.ai/verticals/authentication-identity/fusionauth",
       "presence": {
-        "rate": 8,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 9
-        },
-        "range90": {
-          "low": 4.192917813240643,
-          "high": 14.732287793403115
-        }
-      },
-      "brandMention": {
-        "rate": 12,
+        "rate": 5.333333333333334,
         "rank": {
           "position": 7,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 7.116443714576798,
-          "high": 19.530170881910415
-        }
-      },
-      "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 24,
-          "citedPrompts": 6
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 24
-          },
-          {
-            "id": "perplexity",
-            "rate": 0
-          },
-          {
-            "id": "google-ai",
-            "rate": 12
-          }
-        ],
-        "spread": 24
-      }
-    },
-    {
-      "name": "Keycloak",
-      "slug": "keycloak",
-      "url": "https://devtune.ai/verticals/authentication-identity/keycloak",
-      "presence": {
-        "rate": 8,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 9
-        },
-        "range90": {
-          "low": 4.192917813240643,
-          "high": 14.732287793403115
+          "low": 2.4164777983612455,
+          "high": 11.361121815053547
         }
       },
       "brandMention": {
-        "rate": 22.666666666666664,
+        "rate": 9.333333333333334,
         "rank": {
-          "position": 4,
+          "position": 7,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 15.747788112349886,
-          "high": 31.489250457053192
+          "low": 5.139310171773201,
+          "high": 16.359698431485043
         }
       },
       "platforms": [
@@ -470,26 +470,26 @@
         },
         {
           "id": "perplexity",
-          "presenceRate": 8,
-          "citedPrompts": 2
+          "presenceRate": 0,
+          "citedPrompts": 0
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 24
+            "rate": 20
           },
           {
             "id": "perplexity",
-            "rate": 16
+            "rate": 0
           },
           {
             "id": "google-ai",
-            "rate": 28.000000000000004
+            "rate": 8
           }
         ],
-        "spread": 12.000000000000004
+        "spread": 20
       }
     },
     {
@@ -497,18 +497,6 @@
       "slug": "kinde",
       "url": "https://devtune.ai/verticals/authentication-identity/kinde",
       "presence": {
-        "rate": 1.3333333333333335,
-        "rank": {
-          "position": 8,
-          "joint": true,
-          "of": 9
-        },
-        "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
-        }
-      },
-      "brandMention": {
         "rate": 4,
         "rank": {
           "position": 7,
@@ -520,11 +508,23 @@
           "high": 9.594196728855417
         }
       },
+      "brandMention": {
+        "rate": 5.333333333333334,
+        "rank": {
+          "position": 7,
+          "joint": true,
+          "of": 9
+        },
+        "range90": {
+          "low": 2.4164777983612455,
+          "high": 11.361121815053547
+        }
+      },
       "platforms": [
         {
           "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 8,
+          "citedPrompts": 2
         },
         {
           "id": "chatgpt-search",
@@ -549,10 +549,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 8
+            "rate": 12
           }
         ],
-        "spread": 8
+        "spread": 12
       }
     },
     {
@@ -562,7 +562,7 @@
       "presence": {
         "rate": 1.3333333333333335,
         "rank": {
-          "position": 8,
+          "position": 7,
           "joint": true,
           "of": 9
         },
@@ -572,15 +572,15 @@
         }
       },
       "brandMention": {
-        "rate": 1.3333333333333335,
+        "rate": 5.333333333333334,
         "rank": {
-          "position": 9,
-          "joint": false,
+          "position": 7,
+          "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
+          "low": 2.4164777983612455,
+          "high": 11.361121815053547
         }
       },
       "platforms": [
@@ -604,7 +604,7 @@
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 0
+            "rate": 4
           },
           {
             "id": "perplexity",
@@ -612,10 +612,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 4
+            "rate": 12
           }
         ],
-        "spread": 4
+        "spread": 12
       }
     }
   ],

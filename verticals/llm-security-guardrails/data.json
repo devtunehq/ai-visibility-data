@@ -11,36 +11,36 @@
   },
   "dataUrl": "https://devtune.ai/verticals/llm-security-guardrails/data.json",
   "dataWindow": {
-    "start": "2026-11-28",
-    "end": "2026-11-28"
+    "start": "2026-12-05",
+    "end": "2026-12-05"
   },
   "asOf": null,
-  "generatedAt": "2026-11-30T18:56:42.430Z",
+  "generatedAt": "2026-12-07T18:59:53.241Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "DevTune, LLM Security & AI Guardrails AI Search Visibility Rankings, https://devtune.ai/verticals/llm-security-guardrails, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
   },
   "citation": {
-    "text": "DevTune. (2026-11-28). LLM Security & AI Guardrails AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/llm-security-guardrails",
-    "html": "DevTune. (2026-11-28). <cite>LLM Security &amp; AI Guardrails AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/llm-security-guardrails\">https://devtune.ai/verticals/llm-security-guardrails</a>",
-    "bibtex": "@misc{devtune-llm-security-guardrails-2026,\n  author = {DevTune},\n  title = {{LLM Security \\& AI Guardrails AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-11-28},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/llm-security-guardrails},\n  note = {Licensed under CC BY 4.0}\n}"
+    "text": "DevTune. (2026-12-05). LLM Security & AI Guardrails AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/llm-security-guardrails",
+    "html": "DevTune. (2026-12-05). <cite>LLM Security &amp; AI Guardrails AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/llm-security-guardrails\">https://devtune.ai/verticals/llm-security-guardrails</a>",
+    "bibtex": "@misc{devtune-llm-security-guardrails-2026,\n  author = {DevTune},\n  title = {{LLM Security \\& AI Guardrails AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-05},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/llm-security-guardrails},\n  note = {Licensed under CC BY 4.0}\n}"
   },
   "platforms": [
     {
+      "id": "google-ai",
+      "name": "Gemini Search",
+      "responsesThrough": "2026-12-05"
+    },
+    {
       "id": "chatgpt-search",
       "name": "ChatGPT Search",
-      "responsesThrough": "2026-11-28"
+      "responsesThrough": "2026-12-05"
     },
     {
       "id": "perplexity",
       "name": "Perplexity",
-      "responsesThrough": "2026-11-28"
-    },
-    {
-      "id": "google-ai",
-      "name": "Gemini Search",
-      "responsesThrough": "2026-11-28"
+      "responsesThrough": "2026-12-05"
     }
   ],
   "counts": {
@@ -56,107 +56,107 @@
       "slug": "lakera",
       "url": "https://devtune.ai/verticals/llm-security-guardrails/lakera",
       "presence": {
-        "rate": 28.000000000000004,
+        "rate": 29.333333333333332,
         "rank": {
           "position": 1,
           "joint": false,
           "of": 7
         },
         "range90": {
-          "low": 20.352334069388775,
-          "high": 37.17991648647225
+          "low": 21.526363604809575,
+          "high": 38.57968994766594
         }
       },
       "brandMention": {
-        "rate": 66.66666666666666,
+        "rate": 60,
         "rank": {
           "position": 1,
           "joint": false,
           "of": 7
         },
         "range90": {
-          "low": 57.27018947123484,
-          "high": 74.9023479864462
+          "low": 50.50306880161667,
+          "high": 68.80045367299196
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 52,
-          "citedPrompts": 13
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 24,
-          "citedPrompts": 6
-        },
-        {
           "id": "google-ai",
           "presenceRate": 8,
           "citedPrompts": 2
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 60,
+          "citedPrompts": 15
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 20,
+          "citedPrompts": 5
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 68
+            "rate": 76
           },
           {
             "id": "perplexity",
-            "rate": 52
+            "rate": 40
           },
           {
             "id": "google-ai",
-            "rate": 80
+            "rate": 64
           }
         ],
-        "spread": 28
+        "spread": 36
       }
     },
     {
-      "name": "Guardrails AI",
-      "slug": "guardrails-ai",
-      "url": "https://devtune.ai/verticals/llm-security-guardrails/guardrails-ai",
+      "name": "HiddenLayer",
+      "slug": "hiddenlayer",
+      "url": "https://devtune.ai/verticals/llm-security-guardrails/hiddenlayer",
       "presence": {
-        "rate": 4,
+        "rate": 5.333333333333334,
         "rank": {
           "position": 2,
           "joint": true,
           "of": 7
         },
         "range90": {
-          "low": 1.6095998879448896,
-          "high": 9.594196728855417
+          "low": 2.4164777983612455,
+          "high": 11.361121815053547
         }
       },
       "brandMention": {
-        "rate": 17.333333333333336,
+        "rate": 16,
         "rank": {
           "position": 2,
           "joint": true,
           "of": 7
         },
         "range90": {
-          "low": 11.315996552902774,
-          "high": 25.625830030042373
+          "low": 10.241017220745253,
+          "high": 24.127006365585412
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 12,
-          "citedPrompts": 3
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
           "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 8,
+          "citedPrompts": 2
         }
       ],
       "mentionConsensus": {
@@ -167,20 +167,20 @@
           },
           {
             "id": "perplexity",
-            "rate": 4
+            "rate": 8
           },
           {
             "id": "google-ai",
-            "rate": 28.000000000000004
+            "rate": 20
           }
         ],
-        "spread": 24.000000000000004
+        "spread": 12
       }
     },
     {
-      "name": "HiddenLayer",
-      "slug": "hiddenlayer",
-      "url": "https://devtune.ai/verticals/llm-security-guardrails/hiddenlayer",
+      "name": "Guardrails AI",
+      "slug": "guardrails-ai",
+      "url": "https://devtune.ai/verticals/llm-security-guardrails/guardrails-ai",
       "presence": {
         "rate": 4,
         "rank": {
@@ -207,68 +207,10 @@
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
           "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 16
-          },
-          {
-            "id": "perplexity",
-            "rate": 4
-          },
-          {
-            "id": "google-ai",
-            "rate": 20
-          }
-        ],
-        "spread": 16
-      }
-    },
-    {
-      "name": "Prompt Security",
-      "slug": "prompt-security",
-      "url": "https://devtune.ai/verticals/llm-security-guardrails/prompt-security",
-      "presence": {
-        "rate": 4,
-        "rank": {
-          "position": 2,
-          "joint": true,
-          "of": 7
         },
-        "range90": {
-          "low": 1.6095998879448896,
-          "high": 9.594196728855417
-        }
-      },
-      "brandMention": {
-        "rate": 20,
-        "rank": {
-          "position": 2,
-          "joint": true,
-          "of": 7
-        },
-        "range90": {
-          "low": 13.507499682873695,
-          "high": 28.581932893300422
-        }
-      },
-      "platforms": [
         {
           "id": "chatgpt-search",
           "presenceRate": 12,
@@ -278,29 +220,24 @@
           "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 20
+            "rate": 16
           },
           {
             "id": "perplexity",
-            "rate": 16
+            "rate": 0
           },
           {
             "id": "google-ai",
             "rate": 24
           }
         ],
-        "spread": 8
+        "spread": 24
       }
     },
     {
@@ -320,39 +257,39 @@
         }
       },
       "brandMention": {
-        "rate": 8,
+        "rate": 4,
         "rank": {
-          "position": 2,
+          "position": 6,
           "joint": true,
           "of": 7
         },
         "range90": {
-          "low": 4.192917813240643,
-          "high": 14.732287793403115
+          "low": 1.6095998879448896,
+          "high": 9.594196728855417
         }
       },
       "platforms": [
         {
+          "id": "google-ai",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        },
+        {
           "id": "chatgpt-search",
-          "presenceRate": 8,
-          "citedPrompts": 2
+          "presenceRate": 0,
+          "citedPrompts": 0
         },
         {
           "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 4,
+          "citedPrompts": 1
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 16
+            "rate": 0
           },
           {
             "id": "perplexity",
@@ -360,10 +297,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 4
+            "rate": 8
           }
         ],
-        "spread": 12
+        "spread": 8
       }
     },
     {
@@ -385,7 +322,7 @@
       "brandMention": {
         "rate": 5.333333333333334,
         "rank": {
-          "position": 6,
+          "position": 2,
           "joint": true,
           "of": 7
         },
@@ -396,6 +333,11 @@
       },
       "platforms": [
         {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
           "id": "chatgpt-search",
           "presenceRate": 8,
           "citedPrompts": 2
@@ -404,9 +346,67 @@
           "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 8
+          },
+          {
+            "id": "perplexity",
+            "rate": 0
+          },
+          {
+            "id": "google-ai",
+            "rate": 8
+          }
+        ],
+        "spread": 8
+      }
+    },
+    {
+      "name": "Prompt Security",
+      "slug": "prompt-security",
+      "url": "https://devtune.ai/verticals/llm-security-guardrails/prompt-security",
+      "presence": {
+        "rate": 2.666666666666667,
+        "rank": {
+          "position": 2,
+          "joint": true,
+          "of": 7
         },
+        "range90": {
+          "low": 0.8863348533708175,
+          "high": 7.743658766815006
+        }
+      },
+      "brandMention": {
+        "rate": 17.333333333333336,
+        "rank": {
+          "position": 2,
+          "joint": true,
+          "of": 7
+        },
+        "range90": {
+          "low": 11.315996552902774,
+          "high": 25.625830030042373
+        }
+      },
+      "platforms": [
         {
           "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
         }
@@ -415,7 +415,7 @@
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 12
+            "rate": 24
           },
           {
             "id": "perplexity",
@@ -423,10 +423,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 4
+            "rate": 28.000000000000004
           }
         ],
-        "spread": 12
+        "spread": 28.000000000000004
       }
     },
     {
@@ -459,17 +459,17 @@
       },
       "platforms": [
         {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
           "id": "chatgpt-search",
           "presenceRate": 0,
           "citedPrompts": 0
         },
         {
           "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
         }

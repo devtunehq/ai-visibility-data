@@ -11,36 +11,36 @@
   },
   "dataUrl": "https://devtune.ai/verticals/design-systems-and-component-libraries/data.json",
   "dataWindow": {
-    "start": "2026-11-25",
-    "end": "2026-11-25"
+    "start": "2026-12-02",
+    "end": "2026-12-02"
   },
   "asOf": null,
-  "generatedAt": "2026-11-30T18:56:51.990Z",
+  "generatedAt": "2026-12-07T19:00:00.208Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "DevTune, Design Systems & Component Libraries AI Search Visibility Rankings, https://devtune.ai/verticals/design-systems-and-component-libraries, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
   },
   "citation": {
-    "text": "DevTune. (2026-11-25). Design Systems & Component Libraries AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/design-systems-and-component-libraries",
-    "html": "DevTune. (2026-11-25). <cite>Design Systems &amp; Component Libraries AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/design-systems-and-component-libraries\">https://devtune.ai/verticals/design-systems-and-component-libraries</a>",
-    "bibtex": "@misc{devtune-design-systems-and-component-libraries-2026,\n  author = {DevTune},\n  title = {{Design Systems \\& Component Libraries AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-11-25},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/design-systems-and-component-libraries},\n  note = {Licensed under CC BY 4.0}\n}"
+    "text": "DevTune. (2026-12-02). Design Systems & Component Libraries AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/design-systems-and-component-libraries",
+    "html": "DevTune. (2026-12-02). <cite>Design Systems &amp; Component Libraries AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/design-systems-and-component-libraries\">https://devtune.ai/verticals/design-systems-and-component-libraries</a>",
+    "bibtex": "@misc{devtune-design-systems-and-component-libraries-2026,\n  author = {DevTune},\n  title = {{Design Systems \\& Component Libraries AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-02},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/design-systems-and-component-libraries},\n  note = {Licensed under CC BY 4.0}\n}"
   },
   "platforms": [
     {
-      "id": "google-ai",
-      "name": "Gemini Search",
-      "responsesThrough": "2026-11-25"
-    },
-    {
       "id": "chatgpt-search",
       "name": "ChatGPT Search",
-      "responsesThrough": "2026-11-25"
+      "responsesThrough": "2026-12-02"
     },
     {
       "id": "perplexity",
       "name": "Perplexity",
-      "responsesThrough": "2026-11-25"
+      "responsesThrough": "2026-12-02"
+    },
+    {
+      "id": "google-ai",
+      "name": "Gemini Search",
+      "responsesThrough": "2026-12-02"
     }
   ],
   "counts": {
@@ -56,35 +56,30 @@
       "slug": "chromatic",
       "url": "https://devtune.ai/verticals/design-systems-and-component-libraries/chromatic",
       "presence": {
-        "rate": 41.333333333333336,
+        "rate": 44,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 32.44084213359225,
-          "high": 50.829438388413614
+          "low": 34.94343256402256,
+          "high": 53.474453951212276
         }
       },
       "brandMention": {
-        "rate": 28.000000000000004,
+        "rate": 36,
         "rank": {
           "position": 4,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 20.352334069388775,
-          "high": 37.17991648647225
+          "low": 27.516921101031134,
+          "high": 45.458147434516796
         }
       },
       "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
         {
           "id": "chatgpt-search",
           "presenceRate": 68,
@@ -94,6 +89,11 @@
           "id": "perplexity",
           "presenceRate": 52,
           "citedPrompts": 13
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 12,
+          "citedPrompts": 3
         }
       ],
       "mentionConsensus": {
@@ -108,10 +108,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 28.000000000000004
+            "rate": 52
           }
         ],
-        "spread": 24
+        "spread": 36
       }
     },
     {
@@ -119,35 +119,30 @@
       "slug": "zeroheight",
       "url": "https://devtune.ai/verticals/design-systems-and-component-libraries/zeroheight",
       "presence": {
-        "rate": 29.333333333333332,
+        "rate": 26.666666666666668,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 21.526363604809575,
-          "high": 38.57968994766594
+          "low": 19.18704229543285,
+          "high": 35.77140526381369
         }
       },
       "brandMention": {
-        "rate": 44,
+        "rate": 46.666666666666664,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 34.94343256402256,
-          "high": 53.474453951212276
+          "low": 37.47220206036117,
+          "high": 56.09329044810263
         }
       },
       "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        },
         {
           "id": "chatgpt-search",
           "presenceRate": 44,
@@ -155,8 +150,13 @@
         },
         {
           "id": "perplexity",
-          "presenceRate": 36,
-          "citedPrompts": 9
+          "presenceRate": 32,
+          "citedPrompts": 8
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 4,
+          "citedPrompts": 1
         }
       ],
       "mentionConsensus": {
@@ -171,10 +171,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 52
+            "rate": 60
           }
         ],
-        "spread": 20
+        "spread": 28
       }
     },
     {
@@ -182,15 +182,15 @@
       "slug": "supernova",
       "url": "https://devtune.ai/verticals/design-systems-and-component-libraries/supernova",
       "presence": {
-        "rate": 26.666666666666668,
+        "rate": 24,
         "rank": {
-          "position": 1,
+          "position": 3,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 19.18704229543285,
-          "high": 35.77140526381369
+          "low": 16.884290120190904,
+          "high": 32.92655144582667
         }
       },
       "brandMention": {
@@ -207,82 +207,19 @@
       },
       "platforms": [
         {
-          "id": "google-ai",
+          "id": "chatgpt-search",
+          "presenceRate": 64,
+          "citedPrompts": 16
+        },
+        {
+          "id": "perplexity",
           "presenceRate": 4,
           "citedPrompts": 1
         },
         {
-          "id": "chatgpt-search",
-          "presenceRate": 60,
-          "citedPrompts": 15
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 16,
-          "citedPrompts": 4
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 60
-          },
-          {
-            "id": "perplexity",
-            "rate": 28.000000000000004
-          },
-          {
-            "id": "google-ai",
-            "rate": 44
-          }
-        ],
-        "spread": 31.999999999999996
-      }
-    },
-    {
-      "name": "Figma",
-      "slug": "figma",
-      "url": "https://devtune.ai/verticals/design-systems-and-component-libraries/figma",
-      "presence": {
-        "rate": 16,
-        "rank": {
-          "position": 4,
-          "joint": true,
-          "of": 10
-        },
-        "range90": {
-          "low": 10.241017220745253,
-          "high": 24.127006365585412
-        }
-      },
-      "brandMention": {
-        "rate": 54.666666666666664,
-        "rank": {
-          "position": 1,
-          "joint": true,
-          "of": 10
-        },
-        "range90": {
-          "low": 45.21288439463637,
-          "high": 63.79542609351433
-        }
-      },
-      "platforms": [
-        {
           "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 32,
-          "citedPrompts": 8
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 16,
-          "citedPrompts": 4
+          "presenceRate": 4,
+          "citedPrompts": 1
         }
       ],
       "mentionConsensus": {
@@ -293,36 +230,24 @@
           },
           {
             "id": "perplexity",
-            "rate": 40
+            "rate": 8
           },
           {
             "id": "google-ai",
             "rate": 60
           }
         ],
-        "spread": 24
+        "spread": 56
       }
     },
     {
-      "name": "Knapsack",
-      "slug": "knapsack",
-      "url": "https://devtune.ai/verticals/design-systems-and-component-libraries/knapsack",
+      "name": "Figma",
+      "slug": "figma",
+      "url": "https://devtune.ai/verticals/design-systems-and-component-libraries/figma",
       "presence": {
-        "rate": 10.666666666666668,
-        "rank": {
-          "position": 4,
-          "joint": true,
-          "of": 10
-        },
-        "range90": {
-          "low": 6.1153020127592015,
-          "high": 17.957509587113528
-        }
-      },
-      "brandMention": {
         "rate": 20,
         "rank": {
-          "position": 4,
+          "position": 3,
           "joint": true,
           "of": 10
         },
@@ -331,19 +256,31 @@
           "high": 28.581932893300422
         }
       },
+      "brandMention": {
+        "rate": 58.666666666666664,
+        "rank": {
+          "position": 1,
+          "joint": true,
+          "of": 10
+        },
+        "range90": {
+          "low": 49.17056161158639,
+          "high": 67.55915786640776
+        }
+      },
       "platforms": [
         {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
           "id": "chatgpt-search",
-          "presenceRate": 32,
-          "citedPrompts": 8
+          "presenceRate": 36,
+          "citedPrompts": 9
         },
         {
           "id": "perplexity",
+          "presenceRate": 24,
+          "citedPrompts": 6
+        },
+        {
+          "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
         }
@@ -352,15 +289,78 @@
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 36
+            "rate": 72
           },
           {
             "id": "perplexity",
-            "rate": 0
+            "rate": 44
           },
           {
             "id": "google-ai",
-            "rate": 24
+            "rate": 60
+          }
+        ],
+        "spread": 28
+      }
+    },
+    {
+      "name": "Knapsack",
+      "slug": "knapsack",
+      "url": "https://devtune.ai/verticals/design-systems-and-component-libraries/knapsack",
+      "presence": {
+        "rate": 13.333333333333334,
+        "rank": {
+          "position": 3,
+          "joint": true,
+          "of": 10
+        },
+        "range90": {
+          "low": 8.139402460564105,
+          "high": 21.08101513253759
+        }
+      },
+      "brandMention": {
+        "rate": 26.666666666666668,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 10
+        },
+        "range90": {
+          "low": 19.18704229543285,
+          "high": 35.77140526381369
+        }
+      },
+      "platforms": [
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 40,
+          "citedPrompts": 10
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 40
+          },
+          {
+            "id": "perplexity",
+            "rate": 4
+          },
+          {
+            "id": "google-ai",
+            "rate": 36
           }
         ],
         "spread": 36
@@ -371,44 +371,44 @@
       "slug": "specify",
       "url": "https://devtune.ai/verticals/design-systems-and-component-libraries/specify",
       "presence": {
-        "rate": 8,
+        "rate": 9.333333333333334,
         "rank": {
-          "position": 4,
+          "position": 6,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 4.192917813240643,
-          "high": 14.732287793403115
+          "low": 5.139310171773201,
+          "high": 16.359698431485043
         }
       },
       "brandMention": {
-        "rate": 17.333333333333336,
+        "rate": 16,
         "rank": {
-          "position": 4,
-          "joint": true,
+          "position": 6,
+          "joint": false,
           "of": 10
         },
         "range90": {
-          "low": 11.315996552902774,
-          "high": 25.625830030042373
+          "low": 10.241017220745253,
+          "high": 24.127006365585412
         }
       },
       "platforms": [
         {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
           "id": "chatgpt-search",
-          "presenceRate": 16,
-          "citedPrompts": 4
+          "presenceRate": 20,
+          "citedPrompts": 5
         },
         {
           "id": "perplexity",
           "presenceRate": 8,
           "citedPrompts": 2
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
         }
       ],
       "mentionConsensus": {
@@ -419,14 +419,14 @@
           },
           {
             "id": "perplexity",
-            "rate": 16
+            "rate": 8
           },
           {
             "id": "google-ai",
-            "rate": 16
+            "rate": 20
           }
         ],
-        "spread": 4
+        "spread": 12
       }
     },
     {
@@ -434,15 +434,15 @@
       "slug": "bit",
       "url": "https://devtune.ai/verticals/design-systems-and-component-libraries/bit",
       "presence": {
-        "rate": 5.333333333333334,
+        "rate": 8,
         "rank": {
-          "position": 4,
+          "position": 6,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 2.4164777983612455,
-          "high": 11.361121815053547
+          "low": 4.192917813240643,
+          "high": 14.732287793403115
         }
       },
       "brandMention": {
@@ -459,19 +459,19 @@
       },
       "platforms": [
         {
-          "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
+          "id": "chatgpt-search",
+          "presenceRate": 16,
+          "citedPrompts": 4
         },
         {
-          "id": "chatgpt-search",
+          "id": "perplexity",
           "presenceRate": 8,
           "citedPrompts": 2
         },
         {
-          "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
         }
       ],
       "mentionConsensus": {
@@ -497,21 +497,9 @@
       "slug": "style-dictionary",
       "url": "https://devtune.ai/verticals/design-systems-and-component-libraries/style-dictionary",
       "presence": {
-        "rate": 4,
-        "rank": {
-          "position": 8,
-          "joint": true,
-          "of": 10
-        },
-        "range90": {
-          "low": 1.6095998879448896,
-          "high": 9.594196728855417
-        }
-      },
-      "brandMention": {
         "rate": 5.333333333333334,
         "rank": {
-          "position": 7,
+          "position": 6,
           "joint": true,
           "of": 10
         },
@@ -520,21 +508,33 @@
           "high": 11.361121815053547
         }
       },
+      "brandMention": {
+        "rate": 4,
+        "rank": {
+          "position": 7,
+          "joint": true,
+          "of": 10
+        },
+        "range90": {
+          "low": 1.6095998879448896,
+          "high": 9.594196728855417
+        }
+      },
       "platforms": [
         {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
           "id": "chatgpt-search",
-          "presenceRate": 8,
-          "citedPrompts": 2
+          "presenceRate": 12,
+          "citedPrompts": 3
         },
         {
           "id": "perplexity",
           "presenceRate": 4,
           "citedPrompts": 1
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
         }
       ],
       "mentionConsensus": {
@@ -549,10 +549,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 16
+            "rate": 12
           }
         ],
-        "spread": 16
+        "spread": 12
       }
     },
     {
@@ -560,21 +560,9 @@
       "slug": "react-cosmos",
       "url": "https://devtune.ai/verticals/design-systems-and-component-libraries/react-cosmos",
       "presence": {
-        "rate": 1.3333333333333335,
-        "rank": {
-          "position": 8,
-          "joint": true,
-          "of": 10
-        },
-        "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
-        }
-      },
-      "brandMention": {
         "rate": 2.666666666666667,
         "rank": {
-          "position": 7,
+          "position": 6,
           "joint": true,
           "of": 10
         },
@@ -583,21 +571,33 @@
           "high": 7.743658766815006
         }
       },
+      "brandMention": {
+        "rate": 4,
+        "rank": {
+          "position": 7,
+          "joint": true,
+          "of": 10
+        },
+        "range90": {
+          "low": 1.6095998879448896,
+          "high": 9.594196728855417
+        }
+      },
       "platforms": [
         {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
           "id": "chatgpt-search",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 4,
+          "citedPrompts": 1
         },
         {
           "id": "perplexity",
           "presenceRate": 4,
           "citedPrompts": 1
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
         }
       ],
       "mentionConsensus": {
@@ -612,10 +612,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 0
+            "rate": 4
           }
         ],
-        "spread": 4
+        "spread": 0
       }
     },
     {
@@ -623,21 +623,9 @@
       "slug": "uxpin",
       "url": "https://devtune.ai/verticals/design-systems-and-component-libraries/uxpin",
       "presence": {
-        "rate": 1.3333333333333335,
-        "rank": {
-          "position": 8,
-          "joint": true,
-          "of": 10
-        },
-        "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
-        }
-      },
-      "brandMention": {
         "rate": 2.666666666666667,
         "rank": {
-          "position": 7,
+          "position": 6,
           "joint": true,
           "of": 10
         },
@@ -646,19 +634,31 @@
           "high": 7.743658766815006
         }
       },
+      "brandMention": {
+        "rate": 4,
+        "rank": {
+          "position": 7,
+          "joint": true,
+          "of": 10
+        },
+        "range90": {
+          "low": 1.6095998879448896,
+          "high": 9.594196728855417
+        }
+      },
       "platforms": [
         {
-          "id": "google-ai",
+          "id": "chatgpt-search",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
         },
         {
-          "id": "chatgpt-search",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "perplexity",
+          "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
         }
@@ -667,18 +667,18 @@
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 4
+            "rate": 8
           },
           {
             "id": "perplexity",
-            "rate": 4
+            "rate": 0
           },
           {
             "id": "google-ai",
-            "rate": 0
+            "rate": 4
           }
         ],
-        "spread": 4
+        "spread": 8
       }
     }
   ],

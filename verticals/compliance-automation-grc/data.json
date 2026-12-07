@@ -11,36 +11,36 @@
   },
   "dataUrl": "https://devtune.ai/verticals/compliance-automation-grc/data.json",
   "dataWindow": {
-    "start": "2026-11-29",
-    "end": "2026-11-29"
+    "start": "2026-12-06",
+    "end": "2026-12-06"
   },
   "asOf": null,
-  "generatedAt": "2026-11-30T18:56:41.685Z",
+  "generatedAt": "2026-12-07T18:59:52.793Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "DevTune, Compliance Automation & GRC AI Search Visibility Rankings, https://devtune.ai/verticals/compliance-automation-grc, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
   },
   "citation": {
-    "text": "DevTune. (2026-11-29). Compliance Automation & GRC AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/compliance-automation-grc",
-    "html": "DevTune. (2026-11-29). <cite>Compliance Automation &amp; GRC AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/compliance-automation-grc\">https://devtune.ai/verticals/compliance-automation-grc</a>",
-    "bibtex": "@misc{devtune-compliance-automation-grc-2026,\n  author = {DevTune},\n  title = {{Compliance Automation \\& GRC AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-11-29},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/compliance-automation-grc},\n  note = {Licensed under CC BY 4.0}\n}"
+    "text": "DevTune. (2026-12-06). Compliance Automation & GRC AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/compliance-automation-grc",
+    "html": "DevTune. (2026-12-06). <cite>Compliance Automation &amp; GRC AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/compliance-automation-grc\">https://devtune.ai/verticals/compliance-automation-grc</a>",
+    "bibtex": "@misc{devtune-compliance-automation-grc-2026,\n  author = {DevTune},\n  title = {{Compliance Automation \\& GRC AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-06},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/compliance-automation-grc},\n  note = {Licensed under CC BY 4.0}\n}"
   },
   "platforms": [
     {
       "id": "chatgpt-search",
       "name": "ChatGPT Search",
-      "responsesThrough": "2026-11-29"
+      "responsesThrough": "2026-12-06"
     },
     {
       "id": "perplexity",
       "name": "Perplexity",
-      "responsesThrough": "2026-11-29"
+      "responsesThrough": "2026-12-06"
     },
     {
       "id": "google-ai",
       "name": "Gemini Search",
-      "responsesThrough": "2026-11-29"
+      "responsesThrough": "2026-12-06"
     }
   ],
   "counts": {
@@ -56,62 +56,62 @@
       "slug": "vanta",
       "url": "https://devtune.ai/verticals/compliance-automation-grc/vanta",
       "presence": {
-        "rate": 58.666666666666664,
+        "rate": 57.333333333333336,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 49.17056161158639,
-          "high": 67.55915786640776
+          "low": 47.844748807752744,
+          "high": 66.31116767362691
         }
       },
       "brandMention": {
-        "rate": 94.66666666666667,
+        "rate": 96,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 88.63887818494646,
-          "high": 97.58352220163876
+          "low": 90.40580327114458,
+          "high": 98.3904001120551
         }
       },
       "platforms": [
         {
           "id": "chatgpt-search",
-          "presenceRate": 96,
-          "citedPrompts": 24
+          "presenceRate": 80,
+          "citedPrompts": 20
         },
         {
           "id": "perplexity",
-          "presenceRate": 72,
-          "citedPrompts": 18
+          "presenceRate": 64,
+          "citedPrompts": 16
         },
         {
           "id": "google-ai",
-          "presenceRate": 8,
-          "citedPrompts": 2
+          "presenceRate": 28.000000000000004,
+          "citedPrompts": 7
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 96
-          },
-          {
-            "id": "perplexity",
             "rate": 92
           },
           {
-            "id": "google-ai",
+            "id": "perplexity",
             "rate": 96
+          },
+          {
+            "id": "google-ai",
+            "rate": 100
           }
         ],
-        "spread": 4
+        "spread": 8
       }
     },
     {
@@ -119,34 +119,34 @@
       "slug": "drata",
       "url": "https://devtune.ai/verticals/compliance-automation-grc/drata",
       "presence": {
-        "rate": 56.00000000000001,
+        "rate": 52,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 46.52554604878774,
-          "high": 65.05656743597746
+          "low": 42.60698129172405,
+          "high": 61.25372320319769
         }
       },
       "brandMention": {
-        "rate": 92,
+        "rate": 90.66666666666666,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 85.2677122065969,
-          "high": 95.80708218675936
+          "low": 83.64030156851496,
+          "high": 94.8606898282268
         }
       },
       "platforms": [
         {
           "id": "chatgpt-search",
-          "presenceRate": 96,
-          "citedPrompts": 24
+          "presenceRate": 80,
+          "citedPrompts": 20
         },
         {
           "id": "perplexity",
@@ -155,15 +155,15 @@
         },
         {
           "id": "google-ai",
-          "presenceRate": 16,
-          "citedPrompts": 4
+          "presenceRate": 20,
+          "citedPrompts": 5
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 96
+            "rate": 92
           },
           {
             "id": "perplexity",
@@ -182,62 +182,62 @@
       "slug": "sprinto",
       "url": "https://devtune.ai/verticals/compliance-automation-grc/sprinto",
       "presence": {
-        "rate": 40,
-        "rank": {
-          "position": 1,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 31.199546327008047,
-          "high": 49.496931198383336
-        }
-      },
-      "brandMention": {
-        "rate": 54.666666666666664,
+        "rate": 36,
         "rank": {
           "position": 3,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 45.21288439463637,
-          "high": 63.79542609351433
+          "low": 27.516921101031134,
+          "high": 45.458147434516796
+        }
+      },
+      "brandMention": {
+        "rate": 56.00000000000001,
+        "rank": {
+          "position": 4,
+          "joint": false,
+          "of": 8
+        },
+        "range90": {
+          "low": 46.52554604878774,
+          "high": 65.05656743597746
         }
       },
       "platforms": [
         {
           "id": "chatgpt-search",
-          "presenceRate": 68,
-          "citedPrompts": 17
+          "presenceRate": 56.00000000000001,
+          "citedPrompts": 14
         },
         {
           "id": "perplexity",
-          "presenceRate": 48,
-          "citedPrompts": 12
+          "presenceRate": 36,
+          "citedPrompts": 9
         },
         {
           "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
+          "presenceRate": 16,
+          "citedPrompts": 4
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 60
+            "rate": 64
           },
           {
             "id": "perplexity",
-            "rate": 36
+            "rate": 32
           },
           {
             "id": "google-ai",
-            "rate": 68
+            "rate": 72
           }
         ],
-        "spread": 32
+        "spread": 40
       }
     },
     {
@@ -245,39 +245,39 @@
       "slug": "secureframe",
       "url": "https://devtune.ai/verticals/compliance-automation-grc/secureframe",
       "presence": {
-        "rate": 34.66666666666667,
-        "rank": {
-          "position": 4,
-          "joint": false,
-          "of": 8
-        },
-        "range90": {
-          "low": 26.3035922373613,
-          "high": 44.097673301572144
-        }
-      },
-      "brandMention": {
-        "rate": 70.66666666666667,
+        "rate": 30.666666666666664,
         "rank": {
           "position": 3,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 61.420310052334074,
-          "high": 78.47363639519044
+          "low": 22.708788096045012,
+          "high": 39.97106845304497
+        }
+      },
+      "brandMention": {
+        "rate": 78.66666666666666,
+        "rank": {
+          "position": 3,
+          "joint": false,
+          "of": 8
+        },
+        "range90": {
+          "low": 69.95872756059237,
+          "high": 85.37803686661904
         }
       },
       "platforms": [
         {
           "id": "chatgpt-search",
-          "presenceRate": 80,
-          "citedPrompts": 20
+          "presenceRate": 72,
+          "citedPrompts": 18
         },
         {
           "id": "perplexity",
-          "presenceRate": 24,
-          "citedPrompts": 6
+          "presenceRate": 20,
+          "citedPrompts": 5
         },
         {
           "id": "google-ai",
@@ -289,18 +289,18 @@
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 80
+            "rate": 88
           },
           {
             "id": "perplexity",
-            "rate": 64
+            "rate": 68
           },
           {
             "id": "google-ai",
-            "rate": 68
+            "rate": 80
           }
         ],
-        "spread": 16
+        "spread": 20
       }
     },
     {
@@ -308,34 +308,34 @@
       "slug": "thoropass",
       "url": "https://devtune.ai/verticals/compliance-automation-grc/thoropass",
       "presence": {
-        "rate": 13.333333333333334,
+        "rate": 12,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 8.139402460564105,
-          "high": 21.08101513253759
+          "low": 7.116443714576798,
+          "high": 19.530170881910415
         }
       },
       "brandMention": {
-        "rate": 26.666666666666668,
+        "rate": 25.333333333333336,
         "rank": {
           "position": 5,
-          "joint": false,
+          "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 19.18704229543285,
-          "high": 35.77140526381369
+          "low": 18.030878865079046,
+          "high": 34.353765697553015
         }
       },
       "platforms": [
         {
           "id": "chatgpt-search",
-          "presenceRate": 32,
-          "citedPrompts": 8
+          "presenceRate": 24,
+          "citedPrompts": 6
         },
         {
           "id": "perplexity",
@@ -344,8 +344,8 @@
         },
         {
           "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 4,
+          "citedPrompts": 1
         }
       ],
       "mentionConsensus": {
@@ -356,14 +356,14 @@
           },
           {
             "id": "perplexity",
-            "rate": 20
+            "rate": 16
           },
           {
             "id": "google-ai",
             "rate": 28.000000000000004
           }
         ],
-        "spread": 12
+        "spread": 16
       }
     },
     {
@@ -371,84 +371,9 @@
       "slug": "scrut",
       "url": "https://devtune.ai/verticals/compliance-automation-grc/scrut",
       "presence": {
-        "rate": 5.333333333333334,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 2.4164777983612455,
-          "high": 11.361121815053547
-        }
-      },
-      "brandMention": {
-        "rate": 9.333333333333334,
-        "rank": {
-          "position": 6,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 5.139310171773201,
-          "high": 16.359698431485043
-        }
-      },
-      "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 16
-          },
-          {
-            "id": "perplexity",
-            "rate": 4
-          },
-          {
-            "id": "google-ai",
-            "rate": 8
-          }
-        ],
-        "spread": 12
-      }
-    },
-    {
-      "name": "Oneleet",
-      "slug": "oneleet",
-      "url": "https://devtune.ai/verticals/compliance-automation-grc/oneleet",
-      "presence": {
-        "rate": 4,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 1.6095998879448896,
-          "high": 9.594196728855417
-        }
-      },
-      "brandMention": {
         "rate": 6.666666666666667,
         "rank": {
-          "position": 6,
+          "position": 5,
           "joint": true,
           "of": 8
         },
@@ -457,28 +382,103 @@
           "high": 13.069102496269716
         }
       },
+      "brandMention": {
+        "rate": 10.666666666666668,
+        "rank": {
+          "position": 7,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 6.1153020127592015,
+          "high": 17.957509587113528
+        }
+      },
       "platforms": [
         {
           "id": "chatgpt-search",
-          "presenceRate": 4,
-          "citedPrompts": 1
+          "presenceRate": 8,
+          "citedPrompts": 2
         },
         {
           "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 12,
+          "citedPrompts": 3
         },
         {
           "id": "google-ai",
-          "presenceRate": 8,
-          "citedPrompts": 2
+          "presenceRate": 0,
+          "citedPrompts": 0
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
+            "rate": 12
+          },
+          {
+            "id": "perplexity",
+            "rate": 12
+          },
+          {
+            "id": "google-ai",
             "rate": 8
+          }
+        ],
+        "spread": 4
+      }
+    },
+    {
+      "name": "Oneleet",
+      "slug": "oneleet",
+      "url": "https://devtune.ai/verticals/compliance-automation-grc/oneleet",
+      "presence": {
+        "rate": 2.666666666666667,
+        "rank": {
+          "position": 5,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 0.8863348533708175,
+          "high": 7.743658766815006
+        }
+      },
+      "brandMention": {
+        "rate": 2.666666666666667,
+        "rank": {
+          "position": 7,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 0.8863348533708175,
+          "high": 7.743658766815006
+        }
+      },
+      "platforms": [
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 0
           },
           {
             "id": "perplexity",
@@ -486,7 +486,7 @@
           },
           {
             "id": "google-ai",
-            "rate": 8
+            "rate": 4
           }
         ],
         "spread": 4
@@ -509,15 +509,15 @@
         }
       },
       "brandMention": {
-        "rate": 5.333333333333334,
+        "rate": 20,
         "rank": {
-          "position": 6,
+          "position": 5,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 2.4164777983612455,
-          "high": 11.361121815053547
+          "low": 13.507499682873695,
+          "high": 28.581932893300422
         }
       },
       "platforms": [
@@ -541,18 +541,18 @@
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 4
+            "rate": 8
           },
           {
             "id": "perplexity",
-            "rate": 0
+            "rate": 24
           },
           {
             "id": "google-ai",
-            "rate": 12
+            "rate": 28.000000000000004
           }
         ],
-        "spread": 12
+        "spread": 20.000000000000004
       }
     }
   ],
