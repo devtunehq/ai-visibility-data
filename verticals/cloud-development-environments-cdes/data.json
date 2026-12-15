@@ -11,11 +11,11 @@
   },
   "dataUrl": "https://devtune.ai/verticals/cloud-development-environments-cdes/data.json",
   "dataWindow": {
-    "start": "2026-11-30",
+    "start": "2026-12-07",
     "end": "2026-12-07"
   },
   "asOf": null,
-  "generatedAt": "2026-12-07T19:00:01.282Z",
+  "generatedAt": "2026-12-15T01:19:29.751Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -28,19 +28,19 @@
   },
   "platforms": [
     {
-      "id": "chatgpt-search",
-      "name": "ChatGPT Search",
-      "responsesThrough": "2026-12-07"
-    },
-    {
       "id": "google-ai",
       "name": "Gemini Search",
-      "responsesThrough": "2026-11-30"
+      "responsesThrough": "2026-12-07"
     },
     {
       "id": "perplexity",
       "name": "Perplexity",
-      "responsesThrough": "2026-11-30"
+      "responsesThrough": "2026-12-07"
+    },
+    {
+      "id": "chatgpt-search",
+      "name": "ChatGPT Search",
+      "responsesThrough": "2026-12-07"
     }
   ],
   "counts": {
@@ -56,15 +56,15 @@
       "slug": "github-codespaces",
       "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/github-codespaces",
       "presence": {
-        "rate": 61.33333333333333,
+        "rate": 62.66666666666667,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 51.8423710673667,
-          "high": 70.0349544038564
+          "low": 53.18858661147089,
+          "high": 71.26254185636672
         }
       },
       "brandMention": {
@@ -81,19 +81,19 @@
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 100,
-          "citedPrompts": 25
-        },
-        {
           "id": "google-ai",
-          "presenceRate": 16,
-          "citedPrompts": 4
+          "presenceRate": 28.000000000000004,
+          "citedPrompts": 7
         },
         {
           "id": "perplexity",
-          "presenceRate": 68,
-          "citedPrompts": 17
+          "presenceRate": 60,
+          "citedPrompts": 15
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 100,
+          "citedPrompts": 25
         }
       ],
       "mentionConsensus": {
@@ -119,44 +119,44 @@
       "slug": "coder",
       "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/coder",
       "presence": {
-        "rate": 52,
+        "rate": 61.33333333333333,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 42.60698129172405,
-          "high": 61.25372320319769
+          "low": 51.8423710673667,
+          "high": 70.0349544038564
         }
       },
       "brandMention": {
-        "rate": 80,
+        "rate": 81.33333333333333,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 71.41806710669958,
-          "high": 86.49250031712631
+          "low": 72.88956751017965,
+          "high": 87.59480291026073
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 84,
-          "citedPrompts": 21
-        },
-        {
           "id": "google-ai",
-          "presenceRate": 20,
-          "citedPrompts": 5
+          "presenceRate": 40,
+          "citedPrompts": 10
         },
         {
           "id": "perplexity",
-          "presenceRate": 52,
-          "citedPrompts": 13
+          "presenceRate": 60,
+          "citedPrompts": 15
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 84,
+          "citedPrompts": 21
         }
       ],
       "mentionConsensus": {
@@ -167,14 +167,14 @@
           },
           {
             "id": "perplexity",
-            "rate": 60
+            "rate": 64
           },
           {
             "id": "google-ai",
             "rate": 92
           }
         ],
-        "spread": 32
+        "spread": 28
       }
     },
     {
@@ -182,125 +182,62 @@
       "slug": "devpod",
       "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/devpod",
       "presence": {
-        "rate": 12,
+        "rate": 17.333333333333336,
         "rank": {
           "position": 3,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 7.116443714576798,
-          "high": 19.530170881910415
+          "low": 11.315996552902774,
+          "high": 25.625830030042373
         }
       },
       "brandMention": {
-        "rate": 1.3333333333333335,
+        "rate": 2.666666666666667,
         "rank": {
           "position": 8,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
+          "low": 0.8863348533708175,
+          "high": 7.743658766815006
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 32,
-          "citedPrompts": 8
-        },
-        {
           "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 16,
+          "citedPrompts": 4
         },
         {
           "id": "perplexity",
           "presenceRate": 4,
           "citedPrompts": 1
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 0
-          },
-          {
-            "id": "perplexity",
-            "rate": 0
-          },
-          {
-            "id": "google-ai",
-            "rate": 4
-          }
-        ],
-        "spread": 4
-      }
-    },
-    {
-      "name": "Gitpod",
-      "slug": "gitpod",
-      "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/gitpod",
-      "presence": {
-        "rate": 10.666666666666668,
-        "rank": {
-          "position": 3,
-          "joint": true,
-          "of": 11
         },
-        "range90": {
-          "low": 6.1153020127592015,
-          "high": 17.957509587113528
-        }
-      },
-      "brandMention": {
-        "rate": 77.33333333333333,
-        "rank": {
-          "position": 1,
-          "joint": true,
-          "of": 11
-        },
-        "range90": {
-          "low": 68.5107495429468,
-          "high": 84.2522118876501
-        }
-      },
-      "platforms": [
         {
           "id": "chatgpt-search",
-          "presenceRate": 20,
-          "citedPrompts": 5
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 12,
-          "citedPrompts": 3
+          "presenceRate": 32,
+          "citedPrompts": 8
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 84
+            "rate": 0
           },
           {
             "id": "perplexity",
-            "rate": 68
+            "rate": 0
           },
           {
             "id": "google-ai",
-            "rate": 80
+            "rate": 8
           }
         ],
-        "spread": 16
+        "spread": 8
       }
     },
     {
@@ -320,23 +257,18 @@
         }
       },
       "brandMention": {
-        "rate": 12,
+        "rate": 13.333333333333334,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 7.116443714576798,
-          "high": 19.530170881910415
+          "low": 8.139402460564105,
+          "high": 21.08101513253759
         }
       },
       "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 20,
-          "citedPrompts": 5
-        },
         {
           "id": "google-ai",
           "presenceRate": 4,
@@ -346,6 +278,11 @@
           "id": "perplexity",
           "presenceRate": 8,
           "citedPrompts": 2
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 20,
+          "citedPrompts": 5
         }
       ],
       "mentionConsensus": {
@@ -360,10 +297,73 @@
           },
           {
             "id": "google-ai",
-            "rate": 8
+            "rate": 12
           }
         ],
         "spread": 12
+      }
+    },
+    {
+      "name": "Gitpod",
+      "slug": "gitpod",
+      "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/gitpod",
+      "presence": {
+        "rate": 9.333333333333334,
+        "rank": {
+          "position": 3,
+          "joint": true,
+          "of": 11
+        },
+        "range90": {
+          "low": 5.139310171773201,
+          "high": 16.359698431485043
+        }
+      },
+      "brandMention": {
+        "rate": 73.33333333333333,
+        "rank": {
+          "position": 1,
+          "joint": true,
+          "of": 11
+        },
+        "range90": {
+          "low": 64.22859473618631,
+          "high": 80.81295770456714
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 20,
+          "citedPrompts": 5
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 84
+          },
+          {
+            "id": "perplexity",
+            "rate": 52
+          },
+          {
+            "id": "google-ai",
+            "rate": 84
+          }
+        ],
+        "spread": 32
       }
     },
     {
@@ -371,15 +371,15 @@
       "slug": "codesandbox",
       "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/codesandbox",
       "presence": {
-        "rate": 5.333333333333334,
+        "rate": 8,
         "rank": {
           "position": 3,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 2.4164777983612455,
-          "high": 11.361121815053547
+          "low": 4.192917813240643,
+          "high": 14.732287793403115
         }
       },
       "brandMention": {
@@ -396,19 +396,82 @@
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 16,
-          "citedPrompts": 4
-        },
-        {
           "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
         },
         {
           "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 16,
+          "citedPrompts": 4
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 16
+          },
+          {
+            "id": "perplexity",
+            "rate": 8
+          },
+          {
+            "id": "google-ai",
+            "rate": 16
+          }
+        ],
+        "spread": 8
+      }
+    },
+    {
+      "name": "StackBlitz",
+      "slug": "stackblitz",
+      "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/stackblitz",
+      "presence": {
+        "rate": 8,
+        "rank": {
+          "position": 3,
+          "joint": true,
+          "of": 11
+        },
+        "range90": {
+          "low": 4.192917813240643,
+          "high": 14.732287793403115
+        }
+      },
+      "brandMention": {
+        "rate": 12,
+        "rank": {
+          "position": 5,
+          "joint": true,
+          "of": 11
+        },
+        "range90": {
+          "low": 7.116443714576798,
+          "high": 19.530170881910415
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 16,
+          "citedPrompts": 4
         }
       ],
       "mentionConsensus": {
@@ -423,73 +486,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 20
-          }
-        ],
-        "spread": 16
-      }
-    },
-    {
-      "name": "StackBlitz",
-      "slug": "stackblitz",
-      "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/stackblitz",
-      "presence": {
-        "rate": 5.333333333333334,
-        "rank": {
-          "position": 3,
-          "joint": true,
-          "of": 11
-        },
-        "range90": {
-          "low": 2.4164777983612455,
-          "high": 11.361121815053547
-        }
-      },
-      "brandMention": {
-        "rate": 9.333333333333334,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 11
-        },
-        "range90": {
-          "low": 5.139310171773201,
-          "high": 16.359698431485043
-        }
-      },
-      "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 16,
-          "citedPrompts": 4
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
             "rate": 16
-          },
-          {
-            "id": "perplexity",
-            "rate": 0
-          },
-          {
-            "id": "google-ai",
-            "rate": 12
           }
         ],
-        "spread": 16
+        "spread": 12
       }
     },
     {
@@ -497,44 +497,44 @@
       "slug": "firebase-studio",
       "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/firebase-studio",
       "presence": {
-        "rate": 1.3333333333333335,
+        "rate": 2.666666666666667,
         "rank": {
           "position": 8,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
+          "low": 0.8863348533708175,
+          "high": 7.743658766815006
         }
       },
       "brandMention": {
-        "rate": 50.66666666666667,
+        "rate": 40,
         "rank": {
           "position": 3,
-          "joint": false,
+          "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 41.31367302541308,
-          "high": 59.97322847289417
+          "low": 31.199546327008047,
+          "high": 49.496931198383336
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
+          "id": "google-ai",
           "presenceRate": 4,
           "citedPrompts": 1
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
         },
         {
           "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 4,
+          "citedPrompts": 1
         }
       ],
       "mentionConsensus": {
@@ -545,14 +545,14 @@
           },
           {
             "id": "perplexity",
-            "rate": 32
+            "rate": 16
           },
           {
             "id": "google-ai",
-            "rate": 60
+            "rate": 44
           }
         ],
-        "spread": 28
+        "spread": 44
       }
     },
     {
@@ -585,17 +585,17 @@
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
           "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
         },
         {
           "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "chatgpt-search",
           "presenceRate": 0,
           "citedPrompts": 0
         }
@@ -635,23 +635,18 @@
         }
       },
       "brandMention": {
-        "rate": 30.666666666666664,
+        "rate": 28.000000000000004,
         "rank": {
-          "position": 4,
-          "joint": false,
+          "position": 3,
+          "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 22.708788096045012,
-          "high": 39.97106845304497
+          "low": 20.352334069388775,
+          "high": 37.17991648647225
         }
       },
       "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
         {
           "id": "google-ai",
           "presenceRate": 0,
@@ -659,6 +654,11 @@
         },
         {
           "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "chatgpt-search",
           "presenceRate": 0,
           "citedPrompts": 0
         }
@@ -671,14 +671,14 @@
           },
           {
             "id": "perplexity",
-            "rate": 0
+            "rate": 4
           },
           {
             "id": "google-ai",
-            "rate": 56.00000000000001
+            "rate": 44
           }
         ],
-        "spread": 56.00000000000001
+        "spread": 40
       }
     },
     {
@@ -698,23 +698,18 @@
         }
       },
       "brandMention": {
-        "rate": 1.3333333333333335,
+        "rate": 0,
         "rank": {
           "position": 8,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
+          "low": 0,
+          "high": 3.4823876269568546
         }
       },
       "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
         {
           "id": "google-ai",
           "presenceRate": 0,
@@ -722,6 +717,11 @@
         },
         {
           "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "chatgpt-search",
           "presenceRate": 0,
           "citedPrompts": 0
         }
@@ -738,17 +738,17 @@
           },
           {
             "id": "google-ai",
-            "rate": 4
+            "rate": 0
           }
         ],
-        "spread": 4
+        "spread": 0
       }
     }
   ],
   "fields": {
     "schemaVersion": "Version of this file's layout. It changes only when a field is renamed, removed or changes meaning. Version 2 counts only answered prompt × platform pairs in counts.promptPlatformPairs and every rate, and lets brands[].platforms[].presenceRate be null. Version 3 counts only the prompts each platform answered in brands[].mentionConsensus rates, so a platform that answered some prompts has a rate rather than null.",
     "publisher": "Who publishes the data.",
-    "vertical": "The category: slug, name and the page the figures come from.",
+    "vertical": "The vertical: slug, name and the page the figures come from.",
     "dataUrl": "This file.",
     "dataWindow": "The oldest and newest logical report days of the latest run on each platform, YYYY-MM-DD. Every figure comes from those runs.",
     "asOf": "null on the live file. On a file recomputed for a past date, that date, YYYY-MM-DD: its figures are recomputed with the current method from each platform's latest stored run on or before that date, over the prompts those runs asked and the brands on the page today that were listed by that date.",
@@ -761,14 +761,14 @@
     "counts.answers": "AI answers behind the figures: successful responses, with their brand mentions recorded, to the prompts in counts.prompts in each platform's latest run, one per answered pair, so it equals promptPlatformPairs. null when the page's figures are unavailable.",
     "counts.brands": "Brands listed on the page.",
     "counts.brandsRanked": "Brands ranked by presence rate.",
-    "brands": "Every brand on the page, in the order of its presence rate leaderboard.",
+    "brands": "Every brand on the page, in the order of its presence rate ranking.",
     "brands[].url": "The brand's report page.",
     "brands[].presence.rate": "Presence rate: the share of answered prompt × platform pairs whose AI answer cites a URL on the brand's own domain, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
-    "brands[].presence.rank": "The brand's place on the page's presence rate leaderboard: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
-    "brands[].presence.range90": "The 90% likely range of the rate, 0–100, that the leaderboard draws and ranks on. null without a rank.",
+    "brands[].presence.rank": "The brand's place on the page's presence rate ranking: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
+    "brands[].presence.range90": "The 90% likely range of the rate, 0–100, that the page's ranking draws and ranks on. null without a rank.",
     "brands[].brandMention.rate": "Brand mention rate: the share of answered prompt × platform pairs whose AI answer names the brand, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
-    "brands[].brandMention.rank": "The brand's place on the page's brand mention rate leaderboard: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
-    "brands[].brandMention.range90": "The 90% likely range of the rate, 0–100, that the leaderboard draws and ranks on. null without a rank.",
+    "brands[].brandMention.rank": "The brand's place on the page's brand mention rate ranking: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
+    "brands[].brandMention.range90": "The 90% likely range of the rate, 0–100, that the page's ranking draws and ranks on. null without a rank.",
     "brands[].platforms": "The brand report's platform breakdown: per platform, the prompts whose answer cites the brand's own domain (citedPrompts) and their share of the prompts that platform's latest run answered (presenceRate, 0–100; null where the page shows Unmeasured because the run answered none). null where the page shows no breakdown.",
     "brands[].mentionConsensus": "The page's mention consensus chart: per platform, the share of the prompts that platform's latest run answered whose answer names the brand (rate, 0–100, unrounded), and spread, the highest platform rate minus the lowest. A prompt a platform didn't answer isn't counted. A rate is null where the platform has no retained run or its run answered none; spread is null with fewer than two rates. null for a brand the chart doesn't show."
   }

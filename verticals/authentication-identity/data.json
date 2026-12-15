@@ -11,11 +11,11 @@
   },
   "dataUrl": "https://devtune.ai/verticals/authentication-identity/data.json",
   "dataWindow": {
-    "start": "2026-11-30",
+    "start": "2026-12-07",
     "end": "2026-12-07"
   },
   "asOf": null,
-  "generatedAt": "2026-12-07T18:59:56.782Z",
+  "generatedAt": "2026-12-15T01:19:26.977Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -28,6 +28,11 @@
   },
   "platforms": [
     {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "responsesThrough": "2026-12-07"
+    },
+    {
       "id": "google-ai",
       "name": "Gemini Search",
       "responsesThrough": "2026-12-07"
@@ -36,11 +41,6 @@
       "id": "chatgpt-search",
       "name": "ChatGPT Search",
       "responsesThrough": "2026-12-07"
-    },
-    {
-      "id": "perplexity",
-      "name": "Perplexity",
-      "responsesThrough": "2026-11-30"
     }
   ],
   "counts": {
@@ -56,30 +56,35 @@
       "slug": "auth0",
       "url": "https://devtune.ai/verticals/authentication-identity/auth0",
       "presence": {
-        "rate": 54.666666666666664,
+        "rate": 56.00000000000001,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 45.21288439463637,
-          "high": 63.79542609351433
+          "low": 46.52554604878774,
+          "high": 65.05656743597746
         }
       },
       "brandMention": {
-        "rate": 89.33333333333333,
+        "rate": 92,
         "rank": {
           "position": 1,
           "joint": false,
           "of": 9
         },
         "range90": {
-          "low": 82.04249041288647,
-          "high": 93.8846979872408
+          "low": 85.2677122065969,
+          "high": 95.80708218675936
         }
       },
       "platforms": [
+        {
+          "id": "perplexity",
+          "presenceRate": 60,
+          "citedPrompts": 15
+        },
         {
           "id": "google-ai",
           "presenceRate": 16,
@@ -89,11 +94,6 @@
           "id": "chatgpt-search",
           "presenceRate": 92,
           "citedPrompts": 23
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 56.00000000000001,
-          "citedPrompts": 14
         }
       ],
       "mentionConsensus": {
@@ -104,14 +104,14 @@
           },
           {
             "id": "perplexity",
-            "rate": 76
+            "rate": 84
           },
           {
             "id": "google-ai",
             "rate": 96
           }
         ],
-        "spread": 20
+        "spread": 12
       }
     },
     {
@@ -119,30 +119,35 @@
       "slug": "clerk",
       "url": "https://devtune.ai/verticals/authentication-identity/clerk",
       "presence": {
-        "rate": 44,
+        "rate": 41.333333333333336,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 34.94343256402256,
-          "high": 53.474453951212276
+          "low": 32.44084213359225,
+          "high": 50.829438388413614
         }
       },
       "brandMention": {
-        "rate": 57.333333333333336,
+        "rate": 56.00000000000001,
         "rank": {
           "position": 2,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 47.844748807752744,
-          "high": 66.31116767362691
+          "low": 46.52554604878774,
+          "high": 65.05656743597746
         }
       },
       "platforms": [
+        {
+          "id": "perplexity",
+          "presenceRate": 44,
+          "citedPrompts": 11
+        },
         {
           "id": "google-ai",
           "presenceRate": 16,
@@ -152,11 +157,6 @@
           "id": "chatgpt-search",
           "presenceRate": 64,
           "citedPrompts": 16
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 52,
-          "citedPrompts": 13
         }
       ],
       "mentionConsensus": {
@@ -167,14 +167,14 @@
           },
           {
             "id": "perplexity",
-            "rate": 44
+            "rate": 40
           },
           {
             "id": "google-ai",
             "rate": 68
           }
         ],
-        "spread": 24
+        "spread": 28
       }
     },
     {
@@ -182,30 +182,35 @@
       "slug": "workos",
       "url": "https://devtune.ai/verticals/authentication-identity/workos",
       "presence": {
-        "rate": 28.000000000000004,
+        "rate": 30.666666666666664,
         "rank": {
           "position": 3,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 20.352334069388775,
-          "high": 37.17991648647225
+          "low": 22.708788096045012,
+          "high": 39.97106845304497
         }
       },
       "brandMention": {
-        "rate": 40,
+        "rate": 44,
         "rank": {
           "position": 2,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 31.199546327008047,
-          "high": 49.496931198383336
+          "low": 34.94343256402256,
+          "high": 53.474453951212276
         }
       },
       "platforms": [
+        {
+          "id": "perplexity",
+          "presenceRate": 36,
+          "citedPrompts": 9
+        },
         {
           "id": "google-ai",
           "presenceRate": 8,
@@ -215,11 +220,6 @@
           "id": "chatgpt-search",
           "presenceRate": 48,
           "citedPrompts": 12
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 28.000000000000004,
-          "citedPrompts": 7
         }
       ],
       "mentionConsensus": {
@@ -230,14 +230,14 @@
           },
           {
             "id": "perplexity",
-            "rate": 28.000000000000004
+            "rate": 40
           },
           {
             "id": "google-ai",
             "rate": 48
           }
         ],
-        "spread": 19.999999999999996
+        "spread": 8
       }
     },
     {
@@ -245,30 +245,35 @@
       "slug": "descope",
       "url": "https://devtune.ai/verticals/authentication-identity/descope",
       "presence": {
-        "rate": 24,
+        "rate": 22.666666666666664,
         "rank": {
           "position": 3,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 16.884290120190904,
-          "high": 32.92655144582667
+          "low": 15.747788112349886,
+          "high": 31.489250457053192
         }
       },
       "brandMention": {
-        "rate": 25.333333333333336,
+        "rate": 26.666666666666668,
         "rank": {
           "position": 4,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 18.030878865079046,
-          "high": 34.353765697553015
+          "low": 19.18704229543285,
+          "high": 35.77140526381369
         }
       },
       "platforms": [
+        {
+          "id": "perplexity",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
         {
           "id": "google-ai",
           "presenceRate": 20,
@@ -278,74 +283,6 @@
           "id": "chatgpt-search",
           "presenceRate": 40,
           "citedPrompts": 10
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 12,
-          "citedPrompts": 3
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 36
-          },
-          {
-            "id": "perplexity",
-            "rate": 8
-          },
-          {
-            "id": "google-ai",
-            "rate": 32
-          }
-        ],
-        "spread": 28
-      }
-    },
-    {
-      "name": "Stytch",
-      "slug": "stytch",
-      "url": "https://devtune.ai/verticals/authentication-identity/stytch",
-      "presence": {
-        "rate": 14.666666666666666,
-        "rank": {
-          "position": 3,
-          "joint": true,
-          "of": 9
-        },
-        "range90": {
-          "low": 9.18160530019725,
-          "high": 22.612615289518928
-        }
-      },
-      "brandMention": {
-        "rate": 25.333333333333336,
-        "rank": {
-          "position": 4,
-          "joint": true,
-          "of": 9
-        },
-        "range90": {
-          "low": 18.030878865079046,
-          "high": 34.353765697553015
-        }
-      },
-      "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 28.000000000000004,
-          "citedPrompts": 7
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 8,
-          "citedPrompts": 2
         }
       ],
       "mentionConsensus": {
@@ -360,10 +297,73 @@
           },
           {
             "id": "google-ai",
-            "rate": 28.000000000000004
+            "rate": 32
           }
         ],
         "spread": 24
+      }
+    },
+    {
+      "name": "Stytch",
+      "slug": "stytch",
+      "url": "https://devtune.ai/verticals/authentication-identity/stytch",
+      "presence": {
+        "rate": 12,
+        "rank": {
+          "position": 5,
+          "joint": true,
+          "of": 9
+        },
+        "range90": {
+          "low": 7.116443714576798,
+          "high": 19.530170881910415
+        }
+      },
+      "brandMention": {
+        "rate": 22.666666666666664,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 9
+        },
+        "range90": {
+          "low": 15.747788112349886,
+          "high": 31.489250457053192
+        }
+      },
+      "platforms": [
+        {
+          "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "google-ai",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 28.000000000000004,
+          "citedPrompts": 7
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 36
+          },
+          {
+            "id": "perplexity",
+            "rate": 4
+          },
+          {
+            "id": "google-ai",
+            "rate": 28.000000000000004
+          }
+        ],
+        "spread": 32
       }
     },
     {
@@ -371,15 +371,15 @@
       "slug": "keycloak",
       "url": "https://devtune.ai/verticals/authentication-identity/keycloak",
       "presence": {
-        "rate": 13.333333333333334,
+        "rate": 10.666666666666668,
         "rank": {
-          "position": 3,
+          "position": 5,
           "joint": true,
           "of": 9
         },
         "range90": {
-          "low": 8.139402460564105,
-          "high": 21.08101513253759
+          "low": 6.1153020127592015,
+          "high": 17.957509587113528
         }
       },
       "brandMention": {
@@ -396,17 +396,17 @@
       },
       "platforms": [
         {
+          "id": "perplexity",
+          "presenceRate": 12,
+          "citedPrompts": 3
+        },
+        {
           "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
         },
         {
           "id": "chatgpt-search",
-          "presenceRate": 20,
-          "citedPrompts": 5
-        },
-        {
-          "id": "perplexity",
           "presenceRate": 20,
           "citedPrompts": 5
         }
@@ -436,7 +436,7 @@
       "presence": {
         "rate": 5.333333333333334,
         "rank": {
-          "position": 7,
+          "position": 5,
           "joint": true,
           "of": 9
         },
@@ -459,6 +459,11 @@
       },
       "platforms": [
         {
+          "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
           "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
@@ -467,11 +472,6 @@
           "id": "chatgpt-search",
           "presenceRate": 16,
           "citedPrompts": 4
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
         }
       ],
       "mentionConsensus": {
@@ -499,7 +499,7 @@
       "presence": {
         "rate": 4,
         "rank": {
-          "position": 7,
+          "position": 5,
           "joint": true,
           "of": 9
         },
@@ -522,6 +522,11 @@
       },
       "platforms": [
         {
+          "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
           "id": "google-ai",
           "presenceRate": 8,
           "citedPrompts": 2
@@ -530,11 +535,6 @@
           "id": "chatgpt-search",
           "presenceRate": 4,
           "citedPrompts": 1
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
         }
       ],
       "mentionConsensus": {
@@ -562,8 +562,8 @@
       "presence": {
         "rate": 1.3333333333333335,
         "rank": {
-          "position": 7,
-          "joint": true,
+          "position": 9,
+          "joint": false,
           "of": 9
         },
         "range90": {
@@ -585,17 +585,17 @@
       },
       "platforms": [
         {
+          "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
           "id": "google-ai",
           "presenceRate": 4,
           "citedPrompts": 1
         },
         {
           "id": "chatgpt-search",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
         }
@@ -622,7 +622,7 @@
   "fields": {
     "schemaVersion": "Version of this file's layout. It changes only when a field is renamed, removed or changes meaning. Version 2 counts only answered prompt × platform pairs in counts.promptPlatformPairs and every rate, and lets brands[].platforms[].presenceRate be null. Version 3 counts only the prompts each platform answered in brands[].mentionConsensus rates, so a platform that answered some prompts has a rate rather than null.",
     "publisher": "Who publishes the data.",
-    "vertical": "The category: slug, name and the page the figures come from.",
+    "vertical": "The vertical: slug, name and the page the figures come from.",
     "dataUrl": "This file.",
     "dataWindow": "The oldest and newest logical report days of the latest run on each platform, YYYY-MM-DD. Every figure comes from those runs.",
     "asOf": "null on the live file. On a file recomputed for a past date, that date, YYYY-MM-DD: its figures are recomputed with the current method from each platform's latest stored run on or before that date, over the prompts those runs asked and the brands on the page today that were listed by that date.",
@@ -635,14 +635,14 @@
     "counts.answers": "AI answers behind the figures: successful responses, with their brand mentions recorded, to the prompts in counts.prompts in each platform's latest run, one per answered pair, so it equals promptPlatformPairs. null when the page's figures are unavailable.",
     "counts.brands": "Brands listed on the page.",
     "counts.brandsRanked": "Brands ranked by presence rate.",
-    "brands": "Every brand on the page, in the order of its presence rate leaderboard.",
+    "brands": "Every brand on the page, in the order of its presence rate ranking.",
     "brands[].url": "The brand's report page.",
     "brands[].presence.rate": "Presence rate: the share of answered prompt × platform pairs whose AI answer cites a URL on the brand's own domain, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
-    "brands[].presence.rank": "The brand's place on the page's presence rate leaderboard: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
-    "brands[].presence.range90": "The 90% likely range of the rate, 0–100, that the leaderboard draws and ranks on. null without a rank.",
+    "brands[].presence.rank": "The brand's place on the page's presence rate ranking: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
+    "brands[].presence.range90": "The 90% likely range of the rate, 0–100, that the page's ranking draws and ranks on. null without a rank.",
     "brands[].brandMention.rate": "Brand mention rate: the share of answered prompt × platform pairs whose AI answer names the brand, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
-    "brands[].brandMention.rank": "The brand's place on the page's brand mention rate leaderboard: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
-    "brands[].brandMention.range90": "The 90% likely range of the rate, 0–100, that the leaderboard draws and ranks on. null without a rank.",
+    "brands[].brandMention.rank": "The brand's place on the page's brand mention rate ranking: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
+    "brands[].brandMention.range90": "The 90% likely range of the rate, 0–100, that the page's ranking draws and ranks on. null without a rank.",
     "brands[].platforms": "The brand report's platform breakdown: per platform, the prompts whose answer cites the brand's own domain (citedPrompts) and their share of the prompts that platform's latest run answered (presenceRate, 0–100; null where the page shows Unmeasured because the run answered none). null where the page shows no breakdown.",
     "brands[].mentionConsensus": "The page's mention consensus chart: per platform, the share of the prompts that platform's latest run answered whose answer names the brand (rate, 0–100, unrounded), and spread, the highest platform rate minus the lowest. A prompt a platform didn't answer isn't counted. A rate is null where the platform has no retained run or its run answered none; spread is null with fewer than two rates. null for a brand the chart doesn't show."
   }

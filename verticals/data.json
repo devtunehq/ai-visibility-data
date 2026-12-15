@@ -16,10 +16,10 @@
       "url": "https://devtune.ai/verticals/cloud-cost-management-finops",
       "dataUrl": "https://devtune.ai/verticals/cloud-cost-management-finops/data.json",
       "dataWindow": {
-        "start": "2026-12-01",
-        "end": "2026-12-01"
+        "start": "2026-12-08",
+        "end": "2026-12-08"
       },
-      "generatedAt": "2026-12-07T18:59:47.028Z"
+      "generatedAt": "2026-12-15T01:19:22.718Z"
     },
     {
       "slug": "compliance-automation-grc",
@@ -27,10 +27,10 @@
       "url": "https://devtune.ai/verticals/compliance-automation-grc",
       "dataUrl": "https://devtune.ai/verticals/compliance-automation-grc/data.json",
       "dataWindow": {
-        "start": "2026-12-06",
-        "end": "2026-12-06"
+        "start": "2026-12-13",
+        "end": "2026-12-13"
       },
-      "generatedAt": "2026-12-07T18:59:47.673Z"
+      "generatedAt": "2026-12-15T01:19:22.726Z"
     },
     {
       "slug": "identity-verification-kyc-apis",
@@ -38,10 +38,10 @@
       "url": "https://devtune.ai/verticals/identity-verification-kyc-apis",
       "dataUrl": "https://devtune.ai/verticals/identity-verification-kyc-apis/data.json",
       "dataWindow": {
-        "start": "2026-12-04",
-        "end": "2026-12-04"
+        "start": "2026-12-11",
+        "end": "2026-12-11"
       },
-      "generatedAt": "2026-12-07T18:59:47.542Z"
+      "generatedAt": "2026-12-15T01:19:22.747Z"
     },
     {
       "slug": "llm-security-guardrails",
@@ -49,10 +49,10 @@
       "url": "https://devtune.ai/verticals/llm-security-guardrails",
       "dataUrl": "https://devtune.ai/verticals/llm-security-guardrails/data.json",
       "dataWindow": {
-        "start": "2026-12-05",
-        "end": "2026-12-05"
+        "start": "2026-12-12",
+        "end": "2026-12-12"
       },
-      "generatedAt": "2026-12-07T18:59:47.581Z"
+      "generatedAt": "2026-12-15T01:19:22.740Z"
     },
     {
       "slug": "maps-location-apis",
@@ -60,10 +60,10 @@
       "url": "https://devtune.ai/verticals/maps-location-apis",
       "dataUrl": "https://devtune.ai/verticals/maps-location-apis/data.json",
       "dataWindow": {
-        "start": "2026-12-03",
-        "end": "2026-12-03"
+        "start": "2026-12-10",
+        "end": "2026-12-10"
       },
-      "generatedAt": "2026-12-07T18:59:47.567Z"
+      "generatedAt": "2026-12-15T01:19:22.766Z"
     },
     {
       "slug": "software-engineering-intelligence",
@@ -71,10 +71,10 @@
       "url": "https://devtune.ai/verticals/software-engineering-intelligence",
       "dataUrl": "https://devtune.ai/verticals/software-engineering-intelligence/data.json",
       "dataWindow": {
-        "start": "2026-12-02",
-        "end": "2026-12-02"
+        "start": "2026-12-09",
+        "end": "2026-12-09"
       },
-      "generatedAt": "2026-12-07T18:59:48.097Z"
+      "generatedAt": "2026-12-15T01:19:22.783Z"
     },
     {
       "slug": "messaging-event-streaming",
@@ -82,10 +82,10 @@
       "url": "https://devtune.ai/verticals/messaging-event-streaming",
       "dataUrl": "https://devtune.ai/verticals/messaging-event-streaming/data.json",
       "dataWindow": {
-        "start": "2026-12-01",
-        "end": "2026-12-01"
+        "start": "2026-12-08",
+        "end": "2026-12-08"
       },
-      "generatedAt": "2026-12-07T18:59:48.297Z"
+      "generatedAt": "2026-12-15T01:19:22.802Z"
     },
     {
       "slug": "ai-code-sandboxes-agent-runtimes",
@@ -93,10 +93,10 @@
       "url": "https://devtune.ai/verticals/ai-code-sandboxes-agent-runtimes",
       "dataUrl": "https://devtune.ai/verticals/ai-code-sandboxes-agent-runtimes/data.json",
       "dataWindow": {
-        "start": "2026-12-05",
-        "end": "2026-12-05"
+        "start": "2026-12-12",
+        "end": "2026-12-12"
       },
-      "generatedAt": "2026-12-07T18:59:47.605Z"
+      "generatedAt": "2026-12-15T01:19:22.824Z"
     },
     {
       "slug": "error-tracking-crash-reporting",
@@ -104,10 +104,10 @@
       "url": "https://devtune.ai/verticals/error-tracking-crash-reporting",
       "dataUrl": "https://devtune.ai/verticals/error-tracking-crash-reporting/data.json",
       "dataWindow": {
-        "start": "2026-12-03",
-        "end": "2026-12-03"
+        "start": "2026-12-10",
+        "end": "2026-12-10"
       },
-      "generatedAt": "2026-12-07T18:59:48.001Z"
+      "generatedAt": "2026-12-15T01:19:22.839Z"
     },
     {
       "slug": "search-vector-databases",
@@ -115,10 +115,10 @@
       "url": "https://devtune.ai/verticals/search-vector-databases",
       "dataUrl": "https://devtune.ai/verticals/search-vector-databases/data.json",
       "dataWindow": {
-        "start": "2026-12-04",
-        "end": "2026-12-04"
+        "start": "2026-12-11",
+        "end": "2026-12-11"
       },
-      "generatedAt": "2026-12-07T18:59:48.269Z"
+      "generatedAt": "2026-12-15T01:19:22.881Z"
     },
     {
       "slug": "developer-analytics-product-analytics",
@@ -126,10 +126,10 @@
       "url": "https://devtune.ai/verticals/developer-analytics-product-analytics",
       "dataUrl": "https://devtune.ai/verticals/developer-analytics-product-analytics/data.json",
       "dataWindow": {
-        "start": "2026-12-05",
-        "end": "2026-12-05"
+        "start": "2026-12-12",
+        "end": "2026-12-12"
       },
-      "generatedAt": "2026-12-07T18:59:48.461Z"
+      "generatedAt": "2026-12-15T01:19:22.903Z"
     },
     {
       "slug": "infrastructure-as-code",
@@ -137,10 +137,10 @@
       "url": "https://devtune.ai/verticals/infrastructure-as-code",
       "dataUrl": "https://devtune.ai/verticals/infrastructure-as-code/data.json",
       "dataWindow": {
-        "start": "2026-12-06",
-        "end": "2026-12-06"
+        "start": "2026-12-13",
+        "end": "2026-12-13"
       },
-      "generatedAt": "2026-12-07T18:59:48.113Z"
+      "generatedAt": "2026-12-15T01:19:22.940Z"
     },
     {
       "slug": "aiml-infrastructure-llm-tools",
@@ -148,10 +148,10 @@
       "url": "https://devtune.ai/verticals/aiml-infrastructure-llm-tools",
       "dataUrl": "https://devtune.ai/verticals/aiml-infrastructure-llm-tools/data.json",
       "dataWindow": {
-        "start": "2026-11-30",
+        "start": "2026-12-07",
         "end": "2026-12-07"
       },
-      "generatedAt": "2026-12-07T18:59:48.811Z"
+      "generatedAt": "2026-12-15T01:19:22.964Z"
     },
     {
       "slug": "api-development-management",
@@ -159,10 +159,10 @@
       "url": "https://devtune.ai/verticals/api-development-management",
       "dataUrl": "https://devtune.ai/verticals/api-development-management/data.json",
       "dataWindow": {
-        "start": "2026-12-01",
-        "end": "2026-12-01"
+        "start": "2026-12-08",
+        "end": "2026-12-08"
       },
-      "generatedAt": "2026-12-07T18:59:48.876Z"
+      "generatedAt": "2026-12-15T01:19:22.983Z"
     },
     {
       "slug": "testing-qa",
@@ -170,10 +170,10 @@
       "url": "https://devtune.ai/verticals/testing-qa",
       "dataUrl": "https://devtune.ai/verticals/testing-qa/data.json",
       "dataWindow": {
-        "start": "2026-12-02",
-        "end": "2026-12-02"
+        "start": "2026-12-09",
+        "end": "2026-12-09"
       },
-      "generatedAt": "2026-12-07T18:59:48.959Z"
+      "generatedAt": "2026-12-15T01:19:23.018Z"
     },
     {
       "slug": "devsecops-application-security",
@@ -181,10 +181,10 @@
       "url": "https://devtune.ai/verticals/devsecops-application-security",
       "dataUrl": "https://devtune.ai/verticals/devsecops-application-security/data.json",
       "dataWindow": {
-        "start": "2026-12-03",
-        "end": "2026-12-03"
+        "start": "2026-12-10",
+        "end": "2026-12-10"
       },
-      "generatedAt": "2026-12-07T18:59:48.511Z"
+      "generatedAt": "2026-12-15T01:19:23.045Z"
     },
     {
       "slug": "documentation-developer-portals",
@@ -192,10 +192,10 @@
       "url": "https://devtune.ai/verticals/documentation-developer-portals",
       "dataUrl": "https://devtune.ai/verticals/documentation-developer-portals/data.json",
       "dataWindow": {
-        "start": "2026-12-04",
-        "end": "2026-12-04"
+        "start": "2026-12-11",
+        "end": "2026-12-11"
       },
-      "generatedAt": "2026-12-07T18:59:48.552Z"
+      "generatedAt": "2026-12-15T01:19:23.065Z"
     },
     {
       "slug": "open-source-commercial-oss-infrastructure",
@@ -203,10 +203,10 @@
       "url": "https://devtune.ai/verticals/open-source-commercial-oss-infrastructure",
       "dataUrl": "https://devtune.ai/verticals/open-source-commercial-oss-infrastructure/data.json",
       "dataWindow": {
-        "start": "2026-12-05",
-        "end": "2026-12-05"
+        "start": "2026-12-12",
+        "end": "2026-12-12"
       },
-      "generatedAt": "2026-12-07T18:59:49.245Z"
+      "generatedAt": "2026-12-15T01:19:23.127Z"
     },
     {
       "slug": "internal-developer-platforms",
@@ -214,10 +214,10 @@
       "url": "https://devtune.ai/verticals/internal-developer-platforms",
       "dataUrl": "https://devtune.ai/verticals/internal-developer-platforms/data.json",
       "dataWindow": {
-        "start": "2026-12-06",
-        "end": "2026-12-06"
+        "start": "2026-12-13",
+        "end": "2026-12-13"
       },
-      "generatedAt": "2026-12-07T18:59:48.852Z"
+      "generatedAt": "2026-12-15T01:19:23.147Z"
     },
     {
       "slug": "authentication-identity",
@@ -225,10 +225,10 @@
       "url": "https://devtune.ai/verticals/authentication-identity",
       "dataUrl": "https://devtune.ai/verticals/authentication-identity/data.json",
       "dataWindow": {
-        "start": "2026-11-30",
+        "start": "2026-12-07",
         "end": "2026-12-07"
       },
-      "generatedAt": "2026-12-07T18:59:49.275Z"
+      "generatedAt": "2026-12-15T01:19:23.141Z"
     },
     {
       "slug": "cloud-infrastructure-paas",
@@ -236,10 +236,10 @@
       "url": "https://devtune.ai/verticals/cloud-infrastructure-paas",
       "dataUrl": "https://devtune.ai/verticals/cloud-infrastructure-paas/data.json",
       "dataWindow": {
-        "start": "2026-12-01",
-        "end": "2026-12-01"
+        "start": "2026-12-08",
+        "end": "2026-12-08"
       },
-      "generatedAt": "2026-12-07T18:59:48.908Z"
+      "generatedAt": "2026-12-15T01:19:23.163Z"
     },
     {
       "slug": "observability-monitoring",
@@ -247,10 +247,10 @@
       "url": "https://devtune.ai/verticals/observability-monitoring",
       "dataUrl": "https://devtune.ai/verticals/observability-monitoring/data.json",
       "dataWindow": {
-        "start": "2026-12-02",
-        "end": "2026-12-02"
+        "start": "2026-12-09",
+        "end": "2026-12-09"
       },
-      "generatedAt": "2026-12-07T18:59:49.416Z"
+      "generatedAt": "2026-12-15T01:19:23.184Z"
     },
     {
       "slug": "version-control-code-collaboration",
@@ -258,10 +258,10 @@
       "url": "https://devtune.ai/verticals/version-control-code-collaboration",
       "dataUrl": "https://devtune.ai/verticals/version-control-code-collaboration/data.json",
       "dataWindow": {
-        "start": "2026-12-03",
-        "end": "2026-12-03"
+        "start": "2026-12-10",
+        "end": "2026-12-10"
       },
-      "generatedAt": "2026-12-07T18:59:49.309Z"
+      "generatedAt": "2026-12-15T01:19:23.168Z"
     },
     {
       "slug": "headless-cms-content-platforms",
@@ -269,10 +269,10 @@
       "url": "https://devtune.ai/verticals/headless-cms-content-platforms",
       "dataUrl": "https://devtune.ai/verticals/headless-cms-content-platforms/data.json",
       "dataWindow": {
-        "start": "2026-12-04",
-        "end": "2026-12-04"
+        "start": "2026-12-11",
+        "end": "2026-12-11"
       },
-      "generatedAt": "2026-12-07T18:59:49.713Z"
+      "generatedAt": "2026-12-15T01:19:23.204Z"
     },
     {
       "slug": "cicd-build-systems",
@@ -280,10 +280,10 @@
       "url": "https://devtune.ai/verticals/cicd-build-systems",
       "dataUrl": "https://devtune.ai/verticals/cicd-build-systems/data.json",
       "dataWindow": {
-        "start": "2026-12-05",
-        "end": "2026-12-05"
+        "start": "2026-12-12",
+        "end": "2026-12-12"
       },
-      "generatedAt": "2026-12-07T18:59:49.869Z"
+      "generatedAt": "2026-12-15T01:19:23.223Z"
     },
     {
       "slug": "databases-data-infrastructure",
@@ -291,10 +291,10 @@
       "url": "https://devtune.ai/verticals/databases-data-infrastructure",
       "dataUrl": "https://devtune.ai/verticals/databases-data-infrastructure/data.json",
       "dataWindow": {
-        "start": "2026-12-06",
-        "end": "2026-12-06"
+        "start": "2026-12-13",
+        "end": "2026-12-13"
       },
-      "generatedAt": "2026-12-07T18:59:49.989Z"
+      "generatedAt": "2026-12-15T01:19:23.238Z"
     },
     {
       "slug": "ides-code-editors",
@@ -302,10 +302,10 @@
       "url": "https://devtune.ai/verticals/ides-code-editors",
       "dataUrl": "https://devtune.ai/verticals/ides-code-editors/data.json",
       "dataWindow": {
-        "start": "2026-11-30",
-        "end": "2026-11-30"
+        "start": "2026-12-07",
+        "end": "2026-12-07"
       },
-      "generatedAt": "2026-12-07T18:59:49.754Z"
+      "generatedAt": "2026-12-15T01:19:23.246Z"
     },
     {
       "slug": "feature-flags-experimentation",
@@ -313,10 +313,10 @@
       "url": "https://devtune.ai/verticals/feature-flags-experimentation",
       "dataUrl": "https://devtune.ai/verticals/feature-flags-experimentation/data.json",
       "dataWindow": {
-        "start": "2026-12-01",
-        "end": "2026-12-01"
+        "start": "2026-12-08",
+        "end": "2026-12-08"
       },
-      "generatedAt": "2026-12-07T18:59:49.734Z"
+      "generatedAt": "2026-12-15T01:19:23.262Z"
     },
     {
       "slug": "containers-orchestration",
@@ -324,10 +324,10 @@
       "url": "https://devtune.ai/verticals/containers-orchestration",
       "dataUrl": "https://devtune.ai/verticals/containers-orchestration/data.json",
       "dataWindow": {
-        "start": "2026-12-02",
-        "end": "2026-12-02"
+        "start": "2026-12-09",
+        "end": "2026-12-09"
       },
-      "generatedAt": "2026-12-07T18:59:49.786Z"
+      "generatedAt": "2026-12-15T01:19:23.279Z"
     },
     {
       "slug": "communications-apis",
@@ -335,10 +335,10 @@
       "url": "https://devtune.ai/verticals/communications-apis",
       "dataUrl": "https://devtune.ai/verticals/communications-apis/data.json",
       "dataWindow": {
-        "start": "2026-12-03",
-        "end": "2026-12-03"
+        "start": "2026-12-10",
+        "end": "2026-12-10"
       },
-      "generatedAt": "2026-12-07T18:59:49.810Z"
+      "generatedAt": "2026-12-15T01:19:23.299Z"
     },
     {
       "slug": "salesforce-devops",
@@ -346,10 +346,10 @@
       "url": "https://devtune.ai/verticals/salesforce-devops",
       "dataUrl": "https://devtune.ai/verticals/salesforce-devops/data.json",
       "dataWindow": {
-        "start": "2026-12-04",
-        "end": "2026-12-04"
+        "start": "2026-12-11",
+        "end": "2026-12-11"
       },
-      "generatedAt": "2026-12-07T18:59:50.487Z"
+      "generatedAt": "2026-12-15T01:19:23.319Z"
     },
     {
       "slug": "secrets-management-and-vault",
@@ -357,10 +357,10 @@
       "url": "https://devtune.ai/verticals/secrets-management-and-vault",
       "dataUrl": "https://devtune.ai/verticals/secrets-management-and-vault/data.json",
       "dataWindow": {
-        "start": "2026-12-05",
-        "end": "2026-12-05"
+        "start": "2026-12-12",
+        "end": "2026-12-12"
       },
-      "generatedAt": "2026-12-07T18:59:50.278Z"
+      "generatedAt": "2026-12-15T01:19:23.342Z"
     },
     {
       "slug": "issue-tracking-and-project-management",
@@ -368,10 +368,10 @@
       "url": "https://devtune.ai/verticals/issue-tracking-and-project-management",
       "dataUrl": "https://devtune.ai/verticals/issue-tracking-and-project-management/data.json",
       "dataWindow": {
-        "start": "2026-12-06",
-        "end": "2026-12-06"
+        "start": "2026-12-13",
+        "end": "2026-12-13"
       },
-      "generatedAt": "2026-12-07T18:59:50.453Z"
+      "generatedAt": "2026-12-15T01:19:23.348Z"
     },
     {
       "slug": "transactional-email-and-developer-email-apis",
@@ -379,10 +379,10 @@
       "url": "https://devtune.ai/verticals/transactional-email-and-developer-email-apis",
       "dataUrl": "https://devtune.ai/verticals/transactional-email-and-developer-email-apis/data.json",
       "dataWindow": {
-        "start": "2026-11-30",
+        "start": "2026-12-07",
         "end": "2026-12-07"
       },
-      "generatedAt": "2026-12-07T18:59:50.391Z"
+      "generatedAt": "2026-12-15T01:19:23.361Z"
     },
     {
       "slug": "data-engineering-and-etl-elt-pipelines",
@@ -390,10 +390,10 @@
       "url": "https://devtune.ai/verticals/data-engineering-and-etl-elt-pipelines",
       "dataUrl": "https://devtune.ai/verticals/data-engineering-and-etl-elt-pipelines/data.json",
       "dataWindow": {
-        "start": "2026-12-01",
-        "end": "2026-12-01"
+        "start": "2026-12-08",
+        "end": "2026-12-08"
       },
-      "generatedAt": "2026-12-07T18:59:50.616Z"
+      "generatedAt": "2026-12-15T01:19:23.385Z"
     },
     {
       "slug": "design-systems-and-component-libraries",
@@ -401,10 +401,10 @@
       "url": "https://devtune.ai/verticals/design-systems-and-component-libraries",
       "dataUrl": "https://devtune.ai/verticals/design-systems-and-component-libraries/data.json",
       "dataWindow": {
-        "start": "2026-12-02",
-        "end": "2026-12-02"
+        "start": "2026-12-09",
+        "end": "2026-12-09"
       },
-      "generatedAt": "2026-12-07T18:59:50.972Z"
+      "generatedAt": "2026-12-15T01:19:23.387Z"
     },
     {
       "slug": "workflow-orchestration-and-durable-execution",
@@ -412,10 +412,10 @@
       "url": "https://devtune.ai/verticals/workflow-orchestration-and-durable-execution",
       "dataUrl": "https://devtune.ai/verticals/workflow-orchestration-and-durable-execution/data.json",
       "dataWindow": {
-        "start": "2026-12-03",
-        "end": "2026-12-03"
+        "start": "2026-12-10",
+        "end": "2026-12-10"
       },
-      "generatedAt": "2026-12-07T18:59:50.991Z"
+      "generatedAt": "2026-12-15T01:19:23.406Z"
     },
     {
       "slug": "deployment-and-hosting-platforms",
@@ -423,10 +423,10 @@
       "url": "https://devtune.ai/verticals/deployment-and-hosting-platforms",
       "dataUrl": "https://devtune.ai/verticals/deployment-and-hosting-platforms/data.json",
       "dataWindow": {
-        "start": "2026-12-04",
-        "end": "2026-12-04"
+        "start": "2026-12-11",
+        "end": "2026-12-11"
       },
-      "generatedAt": "2026-12-07T18:59:50.900Z"
+      "generatedAt": "2026-12-15T01:19:23.425Z"
     },
     {
       "slug": "incident-management-and-on-call",
@@ -434,10 +434,10 @@
       "url": "https://devtune.ai/verticals/incident-management-and-on-call",
       "dataUrl": "https://devtune.ai/verticals/incident-management-and-on-call/data.json",
       "dataWindow": {
-        "start": "2026-12-05",
-        "end": "2026-12-05"
+        "start": "2026-12-12",
+        "end": "2026-12-12"
       },
-      "generatedAt": "2026-12-07T18:59:50.646Z"
+      "generatedAt": "2026-12-15T01:19:23.445Z"
     },
     {
       "slug": "ai-code-review-and-code-quality",
@@ -445,10 +445,10 @@
       "url": "https://devtune.ai/verticals/ai-code-review-and-code-quality",
       "dataUrl": "https://devtune.ai/verticals/ai-code-review-and-code-quality/data.json",
       "dataWindow": {
-        "start": "2026-12-06",
-        "end": "2026-12-06"
+        "start": "2026-12-13",
+        "end": "2026-12-13"
       },
-      "generatedAt": "2026-12-07T18:59:51.056Z"
+      "generatedAt": "2026-12-15T01:19:23.461Z"
     },
     {
       "slug": "cloud-development-environments-cdes",
@@ -456,10 +456,10 @@
       "url": "https://devtune.ai/verticals/cloud-development-environments-cdes",
       "dataUrl": "https://devtune.ai/verticals/cloud-development-environments-cdes/data.json",
       "dataWindow": {
-        "start": "2026-11-30",
+        "start": "2026-12-07",
         "end": "2026-12-07"
       },
-      "generatedAt": "2026-12-07T18:59:50.950Z"
+      "generatedAt": "2026-12-15T01:19:23.468Z"
     },
     {
       "slug": "mobile-development-platforms-and-cross-platform",
@@ -467,10 +467,10 @@
       "url": "https://devtune.ai/verticals/mobile-development-platforms-and-cross-platform",
       "dataUrl": "https://devtune.ai/verticals/mobile-development-platforms-and-cross-platform/data.json",
       "dataWindow": {
-        "start": "2026-12-01",
-        "end": "2026-12-01"
+        "start": "2026-12-08",
+        "end": "2026-12-08"
       },
-      "generatedAt": "2026-12-07T18:59:51.370Z"
+      "generatedAt": "2026-12-15T01:19:23.486Z"
     },
     {
       "slug": "agent-authentication-identity-for-ai",
@@ -478,10 +478,10 @@
       "url": "https://devtune.ai/verticals/agent-authentication-identity-for-ai",
       "dataUrl": "https://devtune.ai/verticals/agent-authentication-identity-for-ai/data.json",
       "dataWindow": {
-        "start": "2026-12-02",
-        "end": "2026-12-02"
+        "start": "2026-12-09",
+        "end": "2026-12-09"
       },
-      "generatedAt": "2026-12-07T18:59:51.009Z"
+      "generatedAt": "2026-12-15T01:19:23.522Z"
     },
     {
       "slug": "api-mocking-service-virtualization",
@@ -489,10 +489,10 @@
       "url": "https://devtune.ai/verticals/api-mocking-service-virtualization",
       "dataUrl": "https://devtune.ai/verticals/api-mocking-service-virtualization/data.json",
       "dataWindow": {
-        "start": "2026-12-06",
-        "end": "2026-12-06"
+        "start": "2026-12-13",
+        "end": "2026-12-13"
       },
-      "generatedAt": "2026-12-07T18:59:51.410Z"
+      "generatedAt": "2026-12-15T01:19:23.502Z"
     },
     {
       "slug": "ai-browser-infrastructure",
@@ -500,10 +500,10 @@
       "url": "https://devtune.ai/verticals/ai-browser-infrastructure",
       "dataUrl": "https://devtune.ai/verticals/ai-browser-infrastructure/data.json",
       "dataWindow": {
-        "start": "2026-12-03",
-        "end": "2026-12-03"
+        "start": "2026-12-10",
+        "end": "2026-12-10"
       },
-      "generatedAt": "2026-12-07T18:59:51.425Z"
+      "generatedAt": "2026-12-15T01:19:23.538Z"
     },
     {
       "slug": "ai-data-curation-and-dataset-versioning",
@@ -511,10 +511,10 @@
       "url": "https://devtune.ai/verticals/ai-data-curation-and-dataset-versioning",
       "dataUrl": "https://devtune.ai/verticals/ai-data-curation-and-dataset-versioning/data.json",
       "dataWindow": {
-        "start": "2026-12-04",
-        "end": "2026-12-04"
+        "start": "2026-12-11",
+        "end": "2026-12-11"
       },
-      "generatedAt": "2026-12-07T18:59:51.250Z"
+      "generatedAt": "2026-12-15T01:19:23.545Z"
     },
     {
       "slug": "backend-as-a-service-realtime",
@@ -525,7 +525,7 @@
         "start": "2026-12-07",
         "end": "2026-12-07"
       },
-      "generatedAt": "2026-12-07T18:59:51.292Z"
+      "generatedAt": "2026-12-15T01:19:23.563Z"
     },
     {
       "slug": "llm-inference-serverless-gpu",
@@ -533,10 +533,10 @@
       "url": "https://devtune.ai/verticals/llm-inference-serverless-gpu",
       "dataUrl": "https://devtune.ai/verticals/llm-inference-serverless-gpu/data.json",
       "dataWindow": {
-        "start": "2026-11-30",
+        "start": "2026-12-07",
         "end": "2026-12-07"
       },
-      "generatedAt": "2026-12-07T18:59:51.662Z"
+      "generatedAt": "2026-12-15T01:19:23.569Z"
     },
     {
       "slug": "llm-observability-evals-gateways",
@@ -544,10 +544,10 @@
       "url": "https://devtune.ai/verticals/llm-observability-evals-gateways",
       "dataUrl": "https://devtune.ai/verticals/llm-observability-evals-gateways/data.json",
       "dataWindow": {
-        "start": "2026-12-03",
-        "end": "2026-12-03"
+        "start": "2026-12-10",
+        "end": "2026-12-10"
       },
-      "generatedAt": "2026-12-07T18:59:51.858Z"
+      "generatedAt": "2026-12-15T01:19:23.600Z"
     },
     {
       "slug": "mlops-experiment-tracking",
@@ -555,10 +555,10 @@
       "url": "https://devtune.ai/verticals/mlops-experiment-tracking",
       "dataUrl": "https://devtune.ai/verticals/mlops-experiment-tracking/data.json",
       "dataWindow": {
-        "start": "2026-12-02",
-        "end": "2026-12-02"
+        "start": "2026-12-09",
+        "end": "2026-12-09"
       },
-      "generatedAt": "2026-12-07T18:59:51.450Z"
+      "generatedAt": "2026-12-15T01:19:23.583Z"
     },
     {
       "slug": "web-data-infrastructure-for-ai",
@@ -566,10 +566,10 @@
       "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai",
       "dataUrl": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/data.json",
       "dataWindow": {
-        "start": "2026-12-04",
-        "end": "2026-12-04"
+        "start": "2026-12-11",
+        "end": "2026-12-11"
       },
-      "generatedAt": "2026-12-07T18:59:51.886Z"
+      "generatedAt": "2026-12-15T01:19:23.667Z"
     },
     {
       "slug": "payments-fintech-apis",
@@ -577,10 +577,10 @@
       "url": "https://devtune.ai/verticals/payments-fintech-apis",
       "dataUrl": "https://devtune.ai/verticals/payments-fintech-apis/data.json",
       "dataWindow": {
-        "start": "2026-12-02",
-        "end": "2026-12-02"
+        "start": "2026-12-09",
+        "end": "2026-12-09"
       },
-      "generatedAt": "2026-12-07T18:59:51.734Z"
+      "generatedAt": "2026-12-15T01:19:23.639Z"
     },
     {
       "slug": "developer-tunnels-localhost-ingress",
@@ -588,10 +588,10 @@
       "url": "https://devtune.ai/verticals/developer-tunnels-localhost-ingress",
       "dataUrl": "https://devtune.ai/verticals/developer-tunnels-localhost-ingress/data.json",
       "dataWindow": {
-        "start": "2026-12-01",
-        "end": "2026-12-01"
+        "start": "2026-12-08",
+        "end": "2026-12-08"
       },
-      "generatedAt": "2026-12-07T18:59:52.067Z"
+      "generatedAt": "2026-12-15T01:19:23.623Z"
     },
     {
       "slug": "autonomous-coding-agents",
@@ -599,10 +599,10 @@
       "url": "https://devtune.ai/verticals/autonomous-coding-agents",
       "dataUrl": "https://devtune.ai/verticals/autonomous-coding-agents/data.json",
       "dataWindow": {
-        "start": "2026-12-05",
-        "end": "2026-12-05"
+        "start": "2026-12-12",
+        "end": "2026-12-12"
       },
-      "generatedAt": "2026-12-07T18:59:52.108Z"
+      "generatedAt": "2026-12-15T01:19:23.687Z"
     },
     {
       "slug": "coding-agent-orchestration",
@@ -610,10 +610,10 @@
       "url": "https://devtune.ai/verticals/coding-agent-orchestration",
       "dataUrl": "https://devtune.ai/verticals/coding-agent-orchestration/data.json",
       "dataWindow": {
-        "start": "2026-12-06",
-        "end": "2026-12-06"
+        "start": "2026-12-13",
+        "end": "2026-12-13"
       },
-      "generatedAt": "2026-12-07T18:59:52.225Z"
+      "generatedAt": "2026-12-15T01:19:23.680Z"
     },
     {
       "slug": "embeddable-email-content-editor-sdks",
@@ -621,10 +621,10 @@
       "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks",
       "dataUrl": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/data.json",
       "dataWindow": {
-        "start": "2026-11-30",
+        "start": "2026-12-07",
         "end": "2026-12-07"
       },
-      "generatedAt": "2026-12-07T18:59:52.244Z"
+      "generatedAt": "2026-12-15T01:19:23.683Z"
     }
   ],
   "fields": {

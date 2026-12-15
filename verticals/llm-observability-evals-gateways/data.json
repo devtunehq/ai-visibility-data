@@ -11,167 +11,167 @@
   },
   "dataUrl": "https://devtune.ai/verticals/llm-observability-evals-gateways/data.json",
   "dataWindow": {
-    "start": "2026-12-03",
-    "end": "2026-12-03"
+    "start": "2026-12-10",
+    "end": "2026-12-10"
   },
   "asOf": null,
-  "generatedAt": "2026-12-07T19:00:03.911Z",
+  "generatedAt": "2026-12-15T01:19:30.702Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "DevTune, LLM Observability Evals & Gateways AI Search Visibility Rankings, https://devtune.ai/verticals/llm-observability-evals-gateways, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
   },
   "citation": {
-    "text": "DevTune. (2026-12-03). LLM Observability Evals & Gateways AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/llm-observability-evals-gateways",
-    "html": "DevTune. (2026-12-03). <cite>LLM Observability Evals &amp; Gateways AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/llm-observability-evals-gateways\">https://devtune.ai/verticals/llm-observability-evals-gateways</a>",
-    "bibtex": "@misc{devtune-llm-observability-evals-gateways-2026,\n  author = {DevTune},\n  title = {{LLM Observability Evals \\& Gateways AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-03},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/llm-observability-evals-gateways},\n  note = {Licensed under CC BY 4.0}\n}"
+    "text": "DevTune. (2026-12-10). LLM Observability Evals & Gateways AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/llm-observability-evals-gateways",
+    "html": "DevTune. (2026-12-10). <cite>LLM Observability Evals &amp; Gateways AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/llm-observability-evals-gateways\">https://devtune.ai/verticals/llm-observability-evals-gateways</a>",
+    "bibtex": "@misc{devtune-llm-observability-evals-gateways-2026,\n  author = {DevTune},\n  title = {{LLM Observability Evals \\& Gateways AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-10},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/llm-observability-evals-gateways},\n  note = {Licensed under CC BY 4.0}\n}"
   },
   "platforms": [
     {
-      "id": "chatgpt-search",
-      "name": "ChatGPT Search",
-      "responsesThrough": "2026-12-03"
-    },
-    {
       "id": "google-ai",
       "name": "Gemini Search",
-      "responsesThrough": "2026-12-03"
+      "responsesThrough": "2026-12-10"
+    },
+    {
+      "id": "chatgpt-search",
+      "name": "ChatGPT Search",
+      "responsesThrough": "2026-12-10"
     },
     {
       "id": "perplexity",
       "name": "Perplexity",
-      "responsesThrough": "2026-12-03"
+      "responsesThrough": "2026-12-10"
     }
   ],
   "counts": {
     "prompts": 25,
-    "promptPlatformPairs": 73,
-    "answers": 73,
+    "promptPlatformPairs": 75,
+    "answers": 75,
     "brands": 10,
     "brandsRanked": 10
   },
   "brands": [
     {
+      "name": "Braintrust",
+      "slug": "braintrust",
+      "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/braintrust",
+      "presence": {
+        "rate": 48,
+        "rank": {
+          "position": 1,
+          "joint": true,
+          "of": 10
+        },
+        "range90": {
+          "low": 38.74627679680233,
+          "high": 57.39301870827595
+        }
+      },
+      "brandMention": {
+        "rate": 61.33333333333333,
+        "rank": {
+          "position": 1,
+          "joint": true,
+          "of": 10
+        },
+        "range90": {
+          "low": 51.8423710673667,
+          "high": 70.0349544038564
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 36,
+          "citedPrompts": 9
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 72,
+          "citedPrompts": 18
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 36,
+          "citedPrompts": 9
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 68
+          },
+          {
+            "id": "perplexity",
+            "rate": 40
+          },
+          {
+            "id": "google-ai",
+            "rate": 76
+          }
+        ],
+        "spread": 36
+      }
+    },
+    {
       "name": "Langfuse",
       "slug": "langfuse",
       "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/langfuse",
       "presence": {
-        "rate": 42.465753424657535,
+        "rate": 44,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 33.38609068134169,
-          "high": 52.084022166347765
+          "low": 34.94343256402256,
+          "high": 53.474453951212276
         }
       },
       "brandMention": {
-        "rate": 64.38356164383562,
+        "rate": 64,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 54.80141578969068,
-          "high": 72.93745968290216
+          "low": 54.541852565483204,
+          "high": 72.48307889896888
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 76,
-          "citedPrompts": 19
+          "id": "google-ai",
+          "presenceRate": 12,
+          "citedPrompts": 3
         },
         {
-          "id": "google-ai",
-          "presenceRate": 4.3478260869565215,
-          "citedPrompts": 1
+          "id": "chatgpt-search",
+          "presenceRate": 80,
+          "citedPrompts": 20
         },
         {
           "id": "perplexity",
-          "presenceRate": 44,
-          "citedPrompts": 11
+          "presenceRate": 40,
+          "citedPrompts": 10
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 76
+            "rate": 80
           },
           {
             "id": "perplexity",
-            "rate": 56.00000000000001
+            "rate": 40
           },
           {
             "id": "google-ai",
-            "rate": 60.86956521739131
-          }
-        ],
-        "spread": 19.999999999999993
-      }
-    },
-    {
-      "name": "LangChain",
-      "slug": "langchain",
-      "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/langchain",
-      "presence": {
-        "rate": 41.0958904109589,
-        "rank": {
-          "position": 1,
-          "joint": true,
-          "of": 10
-        },
-        "range90": {
-          "low": 32.10679278270218,
-          "high": 50.721522400930816
-        }
-      },
-      "brandMention": {
-        "rate": 47.94520547945205,
-        "rank": {
-          "position": 1,
-          "joint": true,
-          "of": 10
-        },
-        "range90": {
-          "low": 38.57332968729911,
-          "high": 57.463973816616196
-        }
-      },
-      "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 60,
-          "citedPrompts": 15
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 17.391304347826086,
-          "citedPrompts": 4
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 44,
-          "citedPrompts": 11
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
             "rate": 72
-          },
-          {
-            "id": "perplexity",
-            "rate": 32
-          },
-          {
-            "id": "google-ai",
-            "rate": 39.130434782608695
           }
         ],
         "spread": 40
@@ -182,39 +182,39 @@
       "slug": "arize-ai",
       "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/arize-ai",
       "presence": {
-        "rate": 35.61643835616438,
+        "rate": 40,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 27.062540317097834,
-          "high": 45.19858421030933
+          "low": 31.199546327008047,
+          "high": 49.496931198383336
         }
       },
       "brandMention": {
-        "rate": 2.73972602739726,
+        "rate": 5.333333333333334,
         "rank": {
           "position": 7,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 0.9107303253674432,
-          "high": 7.947250264684669
+          "low": 2.4164777983612455,
+          "high": 11.361121815053547
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 72,
-          "citedPrompts": 18
+          "id": "google-ai",
+          "presenceRate": 16,
+          "citedPrompts": 4
         },
         {
-          "id": "google-ai",
-          "presenceRate": 4.3478260869565215,
-          "citedPrompts": 1
+          "id": "chatgpt-search",
+          "presenceRate": 76,
+          "citedPrompts": 19
         },
         {
           "id": "perplexity",
@@ -226,7 +226,7 @@
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 8
+            "rate": 0
           },
           {
             "id": "perplexity",
@@ -234,73 +234,136 @@
           },
           {
             "id": "google-ai",
-            "rate": 0
+            "rate": 16
           }
         ],
-        "spread": 8
+        "spread": 16
       }
     },
     {
-      "name": "Braintrust",
-      "slug": "braintrust",
-      "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/braintrust",
+      "name": "LangChain",
+      "slug": "langchain",
+      "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/langchain",
       "presence": {
-        "rate": 31.506849315068493,
+        "rate": 40,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 23.36035207550415,
-          "high": 40.97537945973364
+          "low": 31.199546327008047,
+          "high": 49.496931198383336
         }
       },
       "brandMention": {
-        "rate": 53.42465753424658,
+        "rate": 46.666666666666664,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 43.87062993434169,
-          "high": 62.73386422579945
+          "low": 37.47220206036117,
+          "high": 56.09329044810263
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 52,
-          "citedPrompts": 13
+          "id": "google-ai",
+          "presenceRate": 12,
+          "citedPrompts": 3
         },
         {
-          "id": "google-ai",
-          "presenceRate": 21.73913043478261,
-          "citedPrompts": 5
+          "id": "chatgpt-search",
+          "presenceRate": 60,
+          "citedPrompts": 15
         },
         {
           "id": "perplexity",
-          "presenceRate": 20,
-          "citedPrompts": 5
+          "presenceRate": 48,
+          "citedPrompts": 12
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 56.00000000000001
+            "rate": 72
           },
           {
             "id": "perplexity",
-            "rate": 36
+            "rate": 24
           },
           {
             "id": "google-ai",
-            "rate": 69.56521739130434
+            "rate": 44
           }
         ],
-        "spread": 33.565217391304344
+        "spread": 48
+      }
+    },
+    {
+      "name": "Confident AI",
+      "slug": "confident-ai",
+      "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/confident-ai",
+      "presence": {
+        "rate": 16,
+        "rank": {
+          "position": 5,
+          "joint": true,
+          "of": 10
+        },
+        "range90": {
+          "low": 10.241017220745253,
+          "high": 24.127006365585412
+        }
+      },
+      "brandMention": {
+        "rate": 18.666666666666668,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 10
+        },
+        "range90": {
+          "low": 12.405197089739277,
+          "high": 27.11043248982035
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 28.000000000000004,
+          "citedPrompts": 7
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 12,
+          "citedPrompts": 3
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 12
+          },
+          {
+            "id": "perplexity",
+            "rate": 12
+          },
+          {
+            "id": "google-ai",
+            "rate": 32
+          }
+        ],
+        "spread": 20
       }
     },
     {
@@ -308,15 +371,15 @@
       "slug": "litellm",
       "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/litellm",
       "presence": {
-        "rate": 15.068493150684931,
+        "rate": 16,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 9.43931941967972,
-          "high": 23.194840146880537
+          "low": 10.241017220745253,
+          "high": 24.127006365585412
         }
       },
       "brandMention": {
@@ -328,19 +391,19 @@
         },
         "range90": {
           "low": 0,
-          "high": 3.574385261939191
+          "high": 3.4823876269568546
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 24,
-          "citedPrompts": 6
+          "id": "google-ai",
+          "presenceRate": 8,
+          "citedPrompts": 2
         },
         {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "id": "chatgpt-search",
+          "presenceRate": 20,
+          "citedPrompts": 5
         },
         {
           "id": "perplexity",
@@ -371,44 +434,44 @@
       "slug": "portkey",
       "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/portkey",
       "presence": {
-        "rate": 12.32876712328767,
+        "rate": 16,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 7.315419369221117,
-          "high": 20.03514486922622
+          "low": 10.241017220745253,
+          "high": 24.127006365585412
         }
       },
       "brandMention": {
-        "rate": 24.65753424657534,
+        "rate": 25.333333333333336,
         "rank": {
           "position": 4,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 17.36434602049213,
-          "high": 33.762397194463354
+          "low": 18.030878865079046,
+          "high": 34.353765697553015
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 16,
-          "citedPrompts": 4
+          "id": "google-ai",
+          "presenceRate": 12,
+          "citedPrompts": 3
         },
         {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "id": "chatgpt-search",
+          "presenceRate": 20,
+          "citedPrompts": 5
         },
         {
           "id": "perplexity",
-          "presenceRate": 20,
-          "citedPrompts": 5
+          "presenceRate": 16,
+          "citedPrompts": 4
         }
       ],
       "mentionConsensus": {
@@ -423,10 +486,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 26.08695652173913
+            "rate": 28.000000000000004
           }
         ],
-        "spread": 2.086956521739129
+        "spread": 4.0000000000000036
       }
     },
     {
@@ -434,114 +497,51 @@
       "slug": "helicone",
       "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/helicone",
       "presence": {
-        "rate": 9.58904109589041,
+        "rate": 9.333333333333334,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 5.282423080465142,
-          "high": 16.784545829869273
+          "low": 5.139310171773201,
+          "high": 16.359698431485043
         }
       },
       "brandMention": {
-        "rate": 20.54794520547945,
+        "rate": 22.666666666666664,
         "rank": {
           "position": 4,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 13.889461657565766,
-          "high": 29.311888565220336
+          "low": 15.747788112349886,
+          "high": 31.489250457053192
         }
       },
       "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 24,
-          "citedPrompts": 6
-        },
         {
           "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
         },
         {
-          "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 28.000000000000004
-          },
-          {
-            "id": "perplexity",
-            "rate": 8
-          },
-          {
-            "id": "google-ai",
-            "rate": 26.08695652173913
-          }
-        ],
-        "spread": 20.000000000000004
-      }
-    },
-    {
-      "name": "Confident AI",
-      "slug": "confident-ai",
-      "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/confident-ai",
-      "presence": {
-        "rate": 8.21917808219178,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 10
-        },
-        "range90": {
-          "low": 4.309428850213446,
-          "high": 15.11574239606451
-        }
-      },
-      "brandMention": {
-        "rate": 10.95890410958904,
-        "rank": {
-          "position": 4,
-          "joint": true,
-          "of": 10
-        },
-        "range90": {
-          "low": 6.285943842197272,
-          "high": 18.422822732193602
-        }
-      },
-      "platforms": [
-        {
           "id": "chatgpt-search",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 8.695652173913043,
-          "citedPrompts": 2
+          "presenceRate": 24,
+          "citedPrompts": 6
         },
         {
           "id": "perplexity",
-          "presenceRate": 12,
-          "citedPrompts": 3
+          "presenceRate": 4,
+          "citedPrompts": 1
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 16
+            "rate": 32
           },
           {
             "id": "perplexity",
@@ -549,49 +549,49 @@
           },
           {
             "id": "google-ai",
-            "rate": 13.043478260869565
+            "rate": 32
           }
         ],
-        "spread": 12
+        "spread": 28
       }
     },
     {
-      "name": "Traceloop",
-      "slug": "traceloop",
-      "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/traceloop",
+      "name": "Galileo",
+      "slug": "galileo",
+      "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/galileo",
       "presence": {
-        "rate": 2.73972602739726,
+        "rate": 1.3333333333333335,
         "rank": {
           "position": 9,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 0.9107303253674432,
-          "high": 7.947250264684669
+          "low": 0.29798678777994864,
+          "high": 5.75820383579139
         }
       },
       "brandMention": {
-        "rate": 2.73972602739726,
+        "rate": 4,
         "rank": {
           "position": 7,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 0.9107303253674432,
-          "high": 7.947250264684669
+          "low": 1.6095998879448896,
+          "high": 9.594196728855417
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 4,
-          "citedPrompts": 1
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
         },
         {
-          "id": "google-ai",
-          "presenceRate": 4.3478260869565215,
+          "id": "chatgpt-search",
+          "presenceRate": 4,
           "citedPrompts": 1
         },
         {
@@ -612,16 +612,16 @@
           },
           {
             "id": "google-ai",
-            "rate": 4.3478260869565215
+            "rate": 8
           }
         ],
-        "spread": 4.3478260869565215
+        "spread": 8
       }
     },
     {
-      "name": "Galileo",
-      "slug": "galileo",
-      "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/galileo",
+      "name": "Traceloop",
+      "slug": "traceloop",
+      "url": "https://devtune.ai/verticals/llm-observability-evals-gateways/traceloop",
       "presence": {
         "rate": 0,
         "rank": {
@@ -631,29 +631,29 @@
         },
         "range90": {
           "low": 0,
-          "high": 3.574385261939191
+          "high": 3.4823876269568546
         }
       },
       "brandMention": {
-        "rate": 5.47945205479452,
+        "rate": 4,
         "rank": {
           "position": 7,
           "joint": true,
           "of": 10
         },
         "range90": {
-          "low": 2.4833229635784395,
-          "high": 11.658252954586594
+          "low": 1.6095998879448896,
+          "high": 9.594196728855417
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
+          "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
         },
         {
-          "id": "google-ai",
+          "id": "chatgpt-search",
           "presenceRate": 0,
           "citedPrompts": 0
         },
@@ -667,7 +667,7 @@
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 0
+            "rate": 4
           },
           {
             "id": "perplexity",
@@ -675,17 +675,17 @@
           },
           {
             "id": "google-ai",
-            "rate": 17.391304347826086
+            "rate": 8
           }
         ],
-        "spread": 17.391304347826086
+        "spread": 8
       }
     }
   ],
   "fields": {
     "schemaVersion": "Version of this file's layout. It changes only when a field is renamed, removed or changes meaning. Version 2 counts only answered prompt × platform pairs in counts.promptPlatformPairs and every rate, and lets brands[].platforms[].presenceRate be null. Version 3 counts only the prompts each platform answered in brands[].mentionConsensus rates, so a platform that answered some prompts has a rate rather than null.",
     "publisher": "Who publishes the data.",
-    "vertical": "The category: slug, name and the page the figures come from.",
+    "vertical": "The vertical: slug, name and the page the figures come from.",
     "dataUrl": "This file.",
     "dataWindow": "The oldest and newest logical report days of the latest run on each platform, YYYY-MM-DD. Every figure comes from those runs.",
     "asOf": "null on the live file. On a file recomputed for a past date, that date, YYYY-MM-DD: its figures are recomputed with the current method from each platform's latest stored run on or before that date, over the prompts those runs asked and the brands on the page today that were listed by that date.",
@@ -698,14 +698,14 @@
     "counts.answers": "AI answers behind the figures: successful responses, with their brand mentions recorded, to the prompts in counts.prompts in each platform's latest run, one per answered pair, so it equals promptPlatformPairs. null when the page's figures are unavailable.",
     "counts.brands": "Brands listed on the page.",
     "counts.brandsRanked": "Brands ranked by presence rate.",
-    "brands": "Every brand on the page, in the order of its presence rate leaderboard.",
+    "brands": "Every brand on the page, in the order of its presence rate ranking.",
     "brands[].url": "The brand's report page.",
     "brands[].presence.rate": "Presence rate: the share of answered prompt × platform pairs whose AI answer cites a URL on the brand's own domain, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
-    "brands[].presence.rank": "The brand's place on the page's presence rate leaderboard: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
-    "brands[].presence.range90": "The 90% likely range of the rate, 0–100, that the leaderboard draws and ranks on. null without a rank.",
+    "brands[].presence.rank": "The brand's place on the page's presence rate ranking: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
+    "brands[].presence.range90": "The 90% likely range of the rate, 0–100, that the page's ranking draws and ranks on. null without a rank.",
     "brands[].brandMention.rate": "Brand mention rate: the share of answered prompt × platform pairs whose AI answer names the brand, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
-    "brands[].brandMention.rank": "The brand's place on the page's brand mention rate leaderboard: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
-    "brands[].brandMention.range90": "The 90% likely range of the rate, 0–100, that the leaderboard draws and ranks on. null without a rank.",
+    "brands[].brandMention.rank": "The brand's place on the page's brand mention rate ranking: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
+    "brands[].brandMention.range90": "The 90% likely range of the rate, 0–100, that the page's ranking draws and ranks on. null without a rank.",
     "brands[].platforms": "The brand report's platform breakdown: per platform, the prompts whose answer cites the brand's own domain (citedPrompts) and their share of the prompts that platform's latest run answered (presenceRate, 0–100; null where the page shows Unmeasured because the run answered none). null where the page shows no breakdown.",
     "brands[].mentionConsensus": "The page's mention consensus chart: per platform, the share of the prompts that platform's latest run answered whose answer names the brand (rate, 0–100, unrounded), and spread, the highest platform rate minus the lowest. A prompt a platform didn't answer isn't counted. A rate is null where the platform has no retained run or its run answered none; spread is null with fewer than two rates. null for a brand the chart doesn't show."
   }

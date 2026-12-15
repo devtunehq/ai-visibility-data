@@ -11,36 +11,36 @@
   },
   "dataUrl": "https://devtune.ai/verticals/compliance-automation-grc/data.json",
   "dataWindow": {
-    "start": "2026-12-06",
-    "end": "2026-12-06"
+    "start": "2026-12-13",
+    "end": "2026-12-13"
   },
   "asOf": null,
-  "generatedAt": "2026-12-07T18:59:52.793Z",
+  "generatedAt": "2026-12-15T01:19:24.260Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "DevTune, Compliance Automation & GRC AI Search Visibility Rankings, https://devtune.ai/verticals/compliance-automation-grc, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
   },
   "citation": {
-    "text": "DevTune. (2026-12-06). Compliance Automation & GRC AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/compliance-automation-grc",
-    "html": "DevTune. (2026-12-06). <cite>Compliance Automation &amp; GRC AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/compliance-automation-grc\">https://devtune.ai/verticals/compliance-automation-grc</a>",
-    "bibtex": "@misc{devtune-compliance-automation-grc-2026,\n  author = {DevTune},\n  title = {{Compliance Automation \\& GRC AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-06},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/compliance-automation-grc},\n  note = {Licensed under CC BY 4.0}\n}"
+    "text": "DevTune. (2026-12-13). Compliance Automation & GRC AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/compliance-automation-grc",
+    "html": "DevTune. (2026-12-13). <cite>Compliance Automation &amp; GRC AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/compliance-automation-grc\">https://devtune.ai/verticals/compliance-automation-grc</a>",
+    "bibtex": "@misc{devtune-compliance-automation-grc-2026,\n  author = {DevTune},\n  title = {{Compliance Automation \\& GRC AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-13},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/compliance-automation-grc},\n  note = {Licensed under CC BY 4.0}\n}"
   },
   "platforms": [
     {
-      "id": "chatgpt-search",
-      "name": "ChatGPT Search",
-      "responsesThrough": "2026-12-06"
-    },
-    {
       "id": "perplexity",
       "name": "Perplexity",
-      "responsesThrough": "2026-12-06"
+      "responsesThrough": "2026-12-13"
     },
     {
       "id": "google-ai",
       "name": "Gemini Search",
-      "responsesThrough": "2026-12-06"
+      "responsesThrough": "2026-12-13"
+    },
+    {
+      "id": "chatgpt-search",
+      "name": "ChatGPT Search",
+      "responsesThrough": "2026-12-13"
     }
   ],
   "counts": {
@@ -56,51 +56,51 @@
       "slug": "vanta",
       "url": "https://devtune.ai/verticals/compliance-automation-grc/vanta",
       "presence": {
-        "rate": 57.333333333333336,
+        "rate": 64,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 47.844748807752744,
-          "high": 66.31116767362691
+          "low": 54.541852565483204,
+          "high": 72.48307889896888
         }
       },
       "brandMention": {
-        "rate": 96,
+        "rate": 97.33333333333334,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 90.40580327114458,
-          "high": 98.3904001120551
+          "low": 92.256341233185,
+          "high": 99.11366514662919
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 80,
-          "citedPrompts": 20
-        },
-        {
           "id": "perplexity",
-          "presenceRate": 64,
-          "citedPrompts": 16
+          "presenceRate": 84,
+          "citedPrompts": 21
         },
         {
           "id": "google-ai",
-          "presenceRate": 28.000000000000004,
-          "citedPrompts": 7
+          "presenceRate": 20,
+          "citedPrompts": 5
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 88,
+          "citedPrompts": 22
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 92
+            "rate": 100
           },
           {
             "id": "perplexity",
@@ -108,10 +108,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 100
+            "rate": 96
           }
         ],
-        "spread": 8
+        "spread": 4
       }
     },
     {
@@ -131,23 +131,18 @@
         }
       },
       "brandMention": {
-        "rate": 90.66666666666666,
+        "rate": 93.33333333333333,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 83.64030156851496,
-          "high": 94.8606898282268
+          "low": 86.9308975037303,
+          "high": 96.71769988624044
         }
       },
       "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 80,
-          "citedPrompts": 20
-        },
         {
           "id": "perplexity",
           "presenceRate": 56.00000000000001,
@@ -157,24 +152,29 @@
           "id": "google-ai",
           "presenceRate": 20,
           "citedPrompts": 5
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 80,
+          "citedPrompts": 20
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 92
+            "rate": 96
           },
           {
             "id": "perplexity",
-            "rate": 84
+            "rate": 88
           },
           {
             "id": "google-ai",
             "rate": 96
           }
         ],
-        "spread": 12
+        "spread": 8
       }
     },
     {
@@ -182,51 +182,51 @@
       "slug": "sprinto",
       "url": "https://devtune.ai/verticals/compliance-automation-grc/sprinto",
       "presence": {
-        "rate": 36,
+        "rate": 40,
         "rank": {
           "position": 3,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 27.516921101031134,
-          "high": 45.458147434516796
+          "low": 31.199546327008047,
+          "high": 49.496931198383336
         }
       },
       "brandMention": {
-        "rate": 56.00000000000001,
+        "rate": 58.666666666666664,
         "rank": {
-          "position": 4,
-          "joint": false,
+          "position": 3,
+          "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 46.52554604878774,
-          "high": 65.05656743597746
+          "low": 49.17056161158639,
+          "high": 67.55915786640776
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 56.00000000000001,
-          "citedPrompts": 14
-        },
-        {
           "id": "perplexity",
-          "presenceRate": 36,
-          "citedPrompts": 9
+          "presenceRate": 44,
+          "citedPrompts": 11
         },
         {
           "id": "google-ai",
-          "presenceRate": 16,
-          "citedPrompts": 4
+          "presenceRate": 12,
+          "citedPrompts": 3
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 64,
+          "citedPrompts": 16
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 64
+            "rate": 76
           },
           {
             "id": "perplexity",
@@ -234,10 +234,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 72
+            "rate": 68
           }
         ],
-        "spread": 40
+        "spread": 44
       }
     },
     {
@@ -257,50 +257,50 @@
         }
       },
       "brandMention": {
-        "rate": 78.66666666666666,
+        "rate": 72,
         "rank": {
           "position": 3,
-          "joint": false,
+          "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 69.95872756059237,
-          "high": 85.37803686661904
+          "low": 62.82008351352775,
+          "high": 79.64766593061124
         }
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 72,
-          "citedPrompts": 18
-        },
-        {
           "id": "perplexity",
-          "presenceRate": 20,
-          "citedPrompts": 5
+          "presenceRate": 8,
+          "citedPrompts": 2
         },
         {
           "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 76,
+          "citedPrompts": 19
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 88
+            "rate": 92
           },
           {
             "id": "perplexity",
-            "rate": 68
+            "rate": 48
           },
           {
             "id": "google-ai",
-            "rate": 80
+            "rate": 76
           }
         ],
-        "spread": 20
+        "spread": 44
       }
     },
     {
@@ -308,35 +308,30 @@
       "slug": "thoropass",
       "url": "https://devtune.ai/verticals/compliance-automation-grc/thoropass",
       "presence": {
-        "rate": 12,
+        "rate": 14.666666666666666,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 7.116443714576798,
-          "high": 19.530170881910415
+          "low": 9.18160530019725,
+          "high": 22.612615289518928
         }
       },
       "brandMention": {
-        "rate": 25.333333333333336,
+        "rate": 26.666666666666668,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 18.030878865079046,
-          "high": 34.353765697553015
+          "low": 19.18704229543285,
+          "high": 35.77140526381369
         }
       },
       "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 24,
-          "citedPrompts": 6
-        },
         {
           "id": "perplexity",
           "presenceRate": 8,
@@ -346,40 +341,45 @@
           "id": "google-ai",
           "presenceRate": 4,
           "citedPrompts": 1
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 32,
+          "citedPrompts": 8
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 32
+            "rate": 36
           },
           {
             "id": "perplexity",
-            "rate": 16
+            "rate": 12
           },
           {
             "id": "google-ai",
-            "rate": 28.000000000000004
+            "rate": 32
           }
         ],
-        "spread": 16
+        "spread": 24
       }
     },
     {
-      "name": "Scrut",
-      "slug": "scrut",
-      "url": "https://devtune.ai/verticals/compliance-automation-grc/scrut",
+      "name": "Oneleet",
+      "slug": "oneleet",
+      "url": "https://devtune.ai/verticals/compliance-automation-grc/oneleet",
       "presence": {
-        "rate": 6.666666666666667,
+        "rate": 8,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 3.2823001137595558,
-          "high": 13.069102496269716
+          "low": 4.192917813240643,
+          "high": 14.732287793403115
         }
       },
       "brandMention": {
@@ -396,26 +396,26 @@
       },
       "platforms": [
         {
-          "id": "chatgpt-search",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        },
-        {
           "id": "perplexity",
           "presenceRate": 12,
           "citedPrompts": 3
         },
         {
           "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 4,
+          "citedPrompts": 1
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 12
+            "rate": 4
           },
           {
             "id": "perplexity",
@@ -423,46 +423,41 @@
           },
           {
             "id": "google-ai",
-            "rate": 8
+            "rate": 16
           }
         ],
-        "spread": 4
+        "spread": 12
       }
     },
     {
-      "name": "Oneleet",
-      "slug": "oneleet",
-      "url": "https://devtune.ai/verticals/compliance-automation-grc/oneleet",
+      "name": "Scrut",
+      "slug": "scrut",
+      "url": "https://devtune.ai/verticals/compliance-automation-grc/scrut",
       "presence": {
-        "rate": 2.666666666666667,
+        "rate": 5.333333333333334,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 0.8863348533708175,
-          "high": 7.743658766815006
+          "low": 2.4164777983612455,
+          "high": 11.361121815053547
         }
       },
       "brandMention": {
-        "rate": 2.666666666666667,
+        "rate": 9.333333333333334,
         "rank": {
           "position": 7,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 0.8863348533708175,
-          "high": 7.743658766815006
+          "low": 5.139310171773201,
+          "high": 16.359698431485043
         }
       },
       "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
         {
           "id": "perplexity",
           "presenceRate": 4,
@@ -472,13 +467,18 @@
           "id": "google-ai",
           "presenceRate": 4,
           "citedPrompts": 1
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 8,
+          "citedPrompts": 2
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 0
+            "rate": 16
           },
           {
             "id": "perplexity",
@@ -486,10 +486,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 4
+            "rate": 8
           }
         ],
-        "spread": 4
+        "spread": 12
       }
     },
     {
@@ -509,23 +509,18 @@
         }
       },
       "brandMention": {
-        "rate": 20,
+        "rate": 14.666666666666666,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 13.507499682873695,
-          "high": 28.581932893300422
+          "low": 9.18160530019725,
+          "high": 22.612615289518928
         }
       },
       "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
         {
           "id": "perplexity",
           "presenceRate": 0,
@@ -533,6 +528,11 @@
         },
         {
           "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "chatgpt-search",
           "presenceRate": 0,
           "citedPrompts": 0
         }
@@ -545,21 +545,21 @@
           },
           {
             "id": "perplexity",
-            "rate": 24
+            "rate": 16
           },
           {
             "id": "google-ai",
-            "rate": 28.000000000000004
+            "rate": 20
           }
         ],
-        "spread": 20.000000000000004
+        "spread": 12
       }
     }
   ],
   "fields": {
     "schemaVersion": "Version of this file's layout. It changes only when a field is renamed, removed or changes meaning. Version 2 counts only answered prompt × platform pairs in counts.promptPlatformPairs and every rate, and lets brands[].platforms[].presenceRate be null. Version 3 counts only the prompts each platform answered in brands[].mentionConsensus rates, so a platform that answered some prompts has a rate rather than null.",
     "publisher": "Who publishes the data.",
-    "vertical": "The category: slug, name and the page the figures come from.",
+    "vertical": "The vertical: slug, name and the page the figures come from.",
     "dataUrl": "This file.",
     "dataWindow": "The oldest and newest logical report days of the latest run on each platform, YYYY-MM-DD. Every figure comes from those runs.",
     "asOf": "null on the live file. On a file recomputed for a past date, that date, YYYY-MM-DD: its figures are recomputed with the current method from each platform's latest stored run on or before that date, over the prompts those runs asked and the brands on the page today that were listed by that date.",
@@ -572,14 +572,14 @@
     "counts.answers": "AI answers behind the figures: successful responses, with their brand mentions recorded, to the prompts in counts.prompts in each platform's latest run, one per answered pair, so it equals promptPlatformPairs. null when the page's figures are unavailable.",
     "counts.brands": "Brands listed on the page.",
     "counts.brandsRanked": "Brands ranked by presence rate.",
-    "brands": "Every brand on the page, in the order of its presence rate leaderboard.",
+    "brands": "Every brand on the page, in the order of its presence rate ranking.",
     "brands[].url": "The brand's report page.",
     "brands[].presence.rate": "Presence rate: the share of answered prompt × platform pairs whose AI answer cites a URL on the brand's own domain, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
-    "brands[].presence.rank": "The brand's place on the page's presence rate leaderboard: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
-    "brands[].presence.range90": "The 90% likely range of the rate, 0–100, that the leaderboard draws and ranks on. null without a rank.",
+    "brands[].presence.rank": "The brand's place on the page's presence rate ranking: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
+    "brands[].presence.range90": "The 90% likely range of the rate, 0–100, that the page's ranking draws and ranks on. null without a rank.",
     "brands[].brandMention.rate": "Brand mention rate: the share of answered prompt × platform pairs whose AI answer names the brand, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
-    "brands[].brandMention.rank": "The brand's place on the page's brand mention rate leaderboard: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
-    "brands[].brandMention.range90": "The 90% likely range of the rate, 0–100, that the leaderboard draws and ranks on. null without a rank.",
+    "brands[].brandMention.rank": "The brand's place on the page's brand mention rate ranking: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
+    "brands[].brandMention.range90": "The 90% likely range of the rate, 0–100, that the page's ranking draws and ranks on. null without a rank.",
     "brands[].platforms": "The brand report's platform breakdown: per platform, the prompts whose answer cites the brand's own domain (citedPrompts) and their share of the prompts that platform's latest run answered (presenceRate, 0–100; null where the page shows Unmeasured because the run answered none). null where the page shows no breakdown.",
     "brands[].mentionConsensus": "The page's mention consensus chart: per platform, the share of the prompts that platform's latest run answered whose answer names the brand (rate, 0–100, unrounded), and spread, the highest platform rate minus the lowest. A prompt a platform didn't answer isn't counted. A rate is null where the platform has no retained run or its run answered none; spread is null with fewer than two rates. null for a brand the chart doesn't show."
   }

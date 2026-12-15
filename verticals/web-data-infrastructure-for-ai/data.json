@@ -11,36 +11,36 @@
   },
   "dataUrl": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/data.json",
   "dataWindow": {
-    "start": "2026-12-04",
-    "end": "2026-12-04"
+    "start": "2026-12-11",
+    "end": "2026-12-11"
   },
   "asOf": null,
-  "generatedAt": "2026-12-07T19:00:04.369Z",
+  "generatedAt": "2026-12-15T01:19:30.988Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "DevTune, Web Data Infrastructure for AI AI Search Visibility Rankings, https://devtune.ai/verticals/web-data-infrastructure-for-ai, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
   },
   "citation": {
-    "text": "DevTune. (2026-12-04). Web Data Infrastructure for AI AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/web-data-infrastructure-for-ai",
-    "html": "DevTune. (2026-12-04). <cite>Web Data Infrastructure for AI AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/web-data-infrastructure-for-ai\">https://devtune.ai/verticals/web-data-infrastructure-for-ai</a>",
-    "bibtex": "@misc{devtune-web-data-infrastructure-for-ai-2026,\n  author = {DevTune},\n  title = {{Web Data Infrastructure for AI AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-04},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/web-data-infrastructure-for-ai},\n  note = {Licensed under CC BY 4.0}\n}"
+    "text": "DevTune. (2026-12-11). Web Data Infrastructure for AI AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/web-data-infrastructure-for-ai",
+    "html": "DevTune. (2026-12-11). <cite>Web Data Infrastructure for AI AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/web-data-infrastructure-for-ai\">https://devtune.ai/verticals/web-data-infrastructure-for-ai</a>",
+    "bibtex": "@misc{devtune-web-data-infrastructure-for-ai-2026,\n  author = {DevTune},\n  title = {{Web Data Infrastructure for AI AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-11},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/web-data-infrastructure-for-ai},\n  note = {Licensed under CC BY 4.0}\n}"
   },
   "platforms": [
     {
+      "id": "google-ai",
+      "name": "Gemini Search",
+      "responsesThrough": "2026-12-11"
+    },
+    {
       "id": "chatgpt-search",
       "name": "ChatGPT Search",
-      "responsesThrough": "2026-12-04"
+      "responsesThrough": "2026-12-11"
     },
     {
       "id": "perplexity",
       "name": "Perplexity",
-      "responsesThrough": "2026-12-04"
-    },
-    {
-      "id": "google-ai",
-      "name": "Gemini Search",
-      "responsesThrough": "2026-12-04"
+      "responsesThrough": "2026-12-11"
     }
   ],
   "counts": {
@@ -56,30 +56,35 @@
       "slug": "firecrawl",
       "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/firecrawl",
       "presence": {
-        "rate": 50.66666666666667,
+        "rate": 60,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 41.31367302541308,
-          "high": 59.97322847289417
+          "low": 50.50306880161667,
+          "high": 68.80045367299196
         }
       },
       "brandMention": {
-        "rate": 70.66666666666667,
+        "rate": 73.33333333333333,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 61.420310052334074,
-          "high": 78.47363639519044
+          "low": 64.22859473618631,
+          "high": 80.81295770456714
         }
       },
       "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 48,
+          "citedPrompts": 12
+        },
         {
           "id": "chatgpt-search",
           "presenceRate": 68,
@@ -87,13 +92,8 @@
         },
         {
           "id": "perplexity",
-          "presenceRate": 60,
-          "citedPrompts": 15
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 24,
-          "citedPrompts": 6
+          "presenceRate": 64,
+          "citedPrompts": 16
         }
       ],
       "mentionConsensus": {
@@ -108,10 +108,10 @@
           },
           {
             "id": "google-ai",
-            "rate": 76
+            "rate": 84
           }
         ],
-        "spread": 12
+        "spread": 20
       }
     },
     {
@@ -119,30 +119,35 @@
       "slug": "apify",
       "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/apify",
       "presence": {
-        "rate": 38.666666666666664,
+        "rate": 41.333333333333336,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 29.965045596143597,
-          "high": 48.157628932633294
+          "low": 32.44084213359225,
+          "high": 50.829438388413614
         }
       },
       "brandMention": {
-        "rate": 65.33333333333333,
+        "rate": 64,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 55.90232669842785,
-          "high": 73.6964077626387
+          "low": 54.541852565483204,
+          "high": 72.48307889896888
         }
       },
       "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
         {
           "id": "chatgpt-search",
           "presenceRate": 76,
@@ -150,13 +155,8 @@
         },
         {
           "id": "perplexity",
-          "presenceRate": 36,
-          "citedPrompts": 9
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
+          "presenceRate": 40,
+          "citedPrompts": 10
         }
       ],
       "mentionConsensus": {
@@ -171,7 +171,7 @@
           },
           {
             "id": "google-ai",
-            "rate": 68
+            "rate": 64
           }
         ],
         "spread": 32
@@ -182,62 +182,62 @@
       "slug": "bright-data",
       "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/bright-data",
       "presence": {
-        "rate": 38.666666666666664,
+        "rate": 37.333333333333336,
         "rank": {
-          "position": 1,
+          "position": 3,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 29.965045596143597,
-          "high": 48.157628932633294
+          "low": 28.737458143633287,
+          "high": 46.81141338852913
         }
       },
       "brandMention": {
-        "rate": 62.66666666666667,
+        "rate": 58.666666666666664,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 53.18858661147089,
-          "high": 71.26254185636672
+          "low": 49.17056161158639,
+          "high": 67.55915786640776
         }
       },
       "platforms": [
         {
+          "id": "google-ai",
+          "presenceRate": 12,
+          "citedPrompts": 3
+        },
+        {
           "id": "chatgpt-search",
-          "presenceRate": 80,
-          "citedPrompts": 20
+          "presenceRate": 64,
+          "citedPrompts": 16
         },
         {
           "id": "perplexity",
-          "presenceRate": 20,
-          "citedPrompts": 5
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 16,
-          "citedPrompts": 4
+          "presenceRate": 36,
+          "citedPrompts": 9
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 76
+            "rate": 64
           },
           {
             "id": "perplexity",
-            "rate": 36
+            "rate": 44
           },
           {
             "id": "google-ai",
-            "rate": 76
+            "rate": 68
           }
         ],
-        "spread": 40
+        "spread": 24
       }
     },
     {
@@ -247,7 +247,7 @@
       "presence": {
         "rate": 22.666666666666664,
         "rank": {
-          "position": 4,
+          "position": 3,
           "joint": true,
           "of": 18
         },
@@ -257,18 +257,23 @@
         }
       },
       "brandMention": {
-        "rate": 33.33333333333333,
+        "rate": 38.666666666666664,
         "rank": {
           "position": 4,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 25.097652013553795,
-          "high": 42.729810528765164
+          "low": 29.965045596143597,
+          "high": 48.157628932633294
         }
       },
       "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        },
         {
           "id": "chatgpt-search",
           "presenceRate": 48,
@@ -276,13 +281,8 @@
         },
         {
           "id": "perplexity",
-          "presenceRate": 20,
-          "citedPrompts": 5
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 16,
+          "citedPrompts": 4
         }
       ],
       "mentionConsensus": {
@@ -293,14 +293,14 @@
           },
           {
             "id": "perplexity",
-            "rate": 20
+            "rate": 28.000000000000004
           },
           {
             "id": "google-ai",
-            "rate": 32
+            "rate": 40
           }
         ],
-        "spread": 28
+        "spread": 19.999999999999996
       }
     },
     {
@@ -308,30 +308,35 @@
       "slug": "jina-ai",
       "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/jina-ai",
       "presence": {
-        "rate": 20,
+        "rate": 17.333333333333336,
         "rank": {
-          "position": 4,
+          "position": 5,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 13.507499682873695,
-          "high": 28.581932893300422
+          "low": 11.315996552902774,
+          "high": 25.625830030042373
         }
       },
       "brandMention": {
-        "rate": 12,
+        "rate": 10.666666666666668,
         "rank": {
-          "position": 9,
+          "position": 8,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 7.116443714576798,
-          "high": 19.530170881910415
+          "low": 6.1153020127592015,
+          "high": 17.957509587113528
         }
       },
       "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        },
         {
           "id": "chatgpt-search",
           "presenceRate": 32,
@@ -339,41 +344,36 @@
         },
         {
           "id": "perplexity",
-          "presenceRate": 28.000000000000004,
-          "citedPrompts": 7
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 16,
+          "citedPrompts": 4
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 16
+            "rate": 20
           },
           {
             "id": "perplexity",
-            "rate": 4
+            "rate": 8
           },
           {
             "id": "google-ai",
-            "rate": 16
+            "rate": 4
           }
         ],
-        "spread": 12
+        "spread": 16
       }
     },
     {
-      "name": "Crawl4AI",
-      "slug": "crawl4ai",
-      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/crawl4ai",
+      "name": "Context",
+      "slug": "context",
+      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/context",
       "presence": {
         "rate": 16,
         "rank": {
-          "position": 4,
+          "position": 5,
           "joint": true,
           "of": 18
         },
@@ -383,18 +383,23 @@
         }
       },
       "brandMention": {
-        "rate": 32,
+        "rate": 18.666666666666668,
         "rank": {
-          "position": 4,
+          "position": 8,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 23.899306050357115,
-          "high": 41.35435349534736
+          "low": 12.405197089739277,
+          "high": 27.11043248982035
         }
       },
       "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
         {
           "id": "chatgpt-search",
           "presenceRate": 28.000000000000004,
@@ -402,13 +407,8 @@
         },
         {
           "id": "perplexity",
-          "presenceRate": 20,
-          "citedPrompts": 5
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 12,
+          "citedPrompts": 3
         }
       ],
       "mentionConsensus": {
@@ -419,14 +419,77 @@
           },
           {
             "id": "perplexity",
+            "rate": 4
+          },
+          {
+            "id": "google-ai",
             "rate": 24
+          }
+        ],
+        "spread": 24.000000000000004
+      }
+    },
+    {
+      "name": "Crawl4AI",
+      "slug": "crawl4ai",
+      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/crawl4ai",
+      "presence": {
+        "rate": 14.666666666666666,
+        "rank": {
+          "position": 5,
+          "joint": true,
+          "of": 18
+        },
+        "range90": {
+          "low": 9.18160530019725,
+          "high": 22.612615289518928
+        }
+      },
+      "brandMention": {
+        "rate": 30.666666666666664,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 18
+        },
+        "range90": {
+          "low": 22.708788096045012,
+          "high": 39.97106845304497
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 24,
+          "citedPrompts": 6
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 16,
+          "citedPrompts": 4
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 28.000000000000004
+          },
+          {
+            "id": "perplexity",
+            "rate": 20
           },
           {
             "id": "google-ai",
             "rate": 44
           }
         ],
-        "spread": 20
+        "spread": 24
       }
     },
     {
@@ -434,15 +497,15 @@
       "slug": "oxylabs",
       "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/oxylabs",
       "presence": {
-        "rate": 13.333333333333334,
+        "rate": 14.666666666666666,
         "rank": {
-          "position": 4,
+          "position": 5,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 8.139402460564105,
-          "high": 21.08101513253759
+          "low": 9.18160530019725,
+          "high": 22.612615289518928
         }
       },
       "brandMention": {
@@ -459,19 +522,19 @@
       },
       "platforms": [
         {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
           "id": "chatgpt-search",
           "presenceRate": 32,
           "citedPrompts": 8
         },
         {
           "id": "perplexity",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 12,
+          "citedPrompts": 3
         }
       ],
       "mentionConsensus": {
@@ -482,45 +545,50 @@
           },
           {
             "id": "perplexity",
-            "rate": 24
+            "rate": 32
           },
           {
             "id": "google-ai",
-            "rate": 44
+            "rate": 36
           }
         ],
-        "spread": 20
+        "spread": 4
       }
     },
     {
-      "name": "Context",
-      "slug": "context",
-      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/context",
+      "name": "ScrapingBee",
+      "slug": "scrapingbee",
+      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/scrapingbee",
       "presence": {
-        "rate": 12,
+        "rate": 14.666666666666666,
         "rank": {
-          "position": 4,
+          "position": 5,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 7.116443714576798,
-          "high": 19.530170881910415
+          "low": 9.18160530019725,
+          "high": 22.612615289518928
         }
       },
       "brandMention": {
-        "rate": 25.333333333333336,
+        "rate": 26.666666666666668,
         "rank": {
           "position": 4,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 18.030878865079046,
-          "high": 34.353765697553015
+          "low": 19.18704229543285,
+          "high": 35.77140526381369
         }
       },
       "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 12,
+          "citedPrompts": 3
+        },
         {
           "id": "chatgpt-search",
           "presenceRate": 24,
@@ -530,72 +598,67 @@
           "id": "perplexity",
           "presenceRate": 8,
           "citedPrompts": 2
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 40
+            "rate": 36
           },
           {
             "id": "perplexity",
-            "rate": 8
+            "rate": 16
           },
           {
             "id": "google-ai",
             "rate": 28.000000000000004
           }
         ],
-        "spread": 32
+        "spread": 20
       }
     },
     {
-      "name": "ScrapingBee",
-      "slug": "scrapingbee",
-      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/scrapingbee",
+      "name": "Diffbot",
+      "slug": "diffbot",
+      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/diffbot",
       "presence": {
-        "rate": 10.666666666666668,
+        "rate": 13.333333333333334,
         "rank": {
-          "position": 4,
+          "position": 5,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 6.1153020127592015,
-          "high": 17.957509587113528
+          "low": 8.139402460564105,
+          "high": 21.08101513253759
         }
       },
       "brandMention": {
-        "rate": 20,
+        "rate": 16,
         "rank": {
-          "position": 4,
+          "position": 8,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 13.507499682873695,
-          "high": 28.581932893300422
+          "low": 10.241017220745253,
+          "high": 24.127006365585412
         }
       },
       "platforms": [
         {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
           "id": "chatgpt-search",
-          "presenceRate": 12,
-          "citedPrompts": 3
+          "presenceRate": 32,
+          "citedPrompts": 8
         },
         {
           "id": "perplexity",
-          "presenceRate": 12,
-          "citedPrompts": 3
-        },
-        {
-          "id": "google-ai",
           "presenceRate": 8,
           "citedPrompts": 2
         }
@@ -604,28 +667,28 @@
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 24
+            "rate": 36
           },
           {
             "id": "perplexity",
-            "rate": 16
+            "rate": 8
           },
           {
             "id": "google-ai",
-            "rate": 20
+            "rate": 4
           }
         ],
-        "spread": 8
+        "spread": 32
       }
     },
     {
-      "name": "Diffbot",
-      "slug": "diffbot",
-      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/diffbot",
+      "name": "Scrapfly",
+      "slug": "scrapfly",
+      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/scrapfly",
       "presence": {
         "rate": 6.666666666666667,
         "rank": {
-          "position": 10,
+          "position": 5,
           "joint": true,
           "of": 18
         },
@@ -635,284 +698,32 @@
         }
       },
       "brandMention": {
-        "rate": 17.333333333333336,
+        "rate": 10.666666666666668,
         "rank": {
-          "position": 9,
+          "position": 8,
           "joint": true,
           "of": 18
         },
         "range90": {
-          "low": 11.315996552902774,
-          "high": 25.625830030042373
+          "low": 6.1153020127592015,
+          "high": 17.957509587113528
         }
       },
       "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 20,
-          "citedPrompts": 5
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
         {
           "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 28.000000000000004
-          },
-          {
-            "id": "perplexity",
-            "rate": 8
-          },
-          {
-            "id": "google-ai",
-            "rate": 16
-          }
-        ],
-        "spread": 20.000000000000004
-      }
-    },
-    {
-      "name": "Crawlee",
-      "slug": "crawlee",
-      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/crawlee",
-      "presence": {
-        "rate": 2.666666666666667,
-        "rank": {
-          "position": 10,
-          "joint": true,
-          "of": 18
-        },
-        "range90": {
-          "low": 0.8863348533708175,
-          "high": 7.743658766815006
-        }
-      },
-      "brandMention": {
-        "rate": 0,
-        "rank": {
-          "position": 12,
-          "joint": true,
-          "of": 18
-        },
-        "range90": {
-          "low": 0,
-          "high": 3.4823876269568546
-        }
-      },
-      "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 0
-          },
-          {
-            "id": "perplexity",
-            "rate": 0
-          },
-          {
-            "id": "google-ai",
-            "rate": 0
-          }
-        ],
-        "spread": 0
-      }
-    },
-    {
-      "name": "Nimbleway",
-      "slug": "nimbleway",
-      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/nimbleway",
-      "presence": {
-        "rate": 2.666666666666667,
-        "rank": {
-          "position": 10,
-          "joint": true,
-          "of": 18
-        },
-        "range90": {
-          "low": 0.8863348533708175,
-          "high": 7.743658766815006
-        }
-      },
-      "brandMention": {
-        "rate": 1.3333333333333335,
-        "rank": {
-          "position": 12,
-          "joint": true,
-          "of": 18
-        },
-        "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
-        }
-      },
-      "platforms": [
-        {
-          "id": "chatgpt-search",
           "presenceRate": 4,
           "citedPrompts": 1
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 12,
+          "citedPrompts": 3
         },
         {
           "id": "perplexity",
           "presenceRate": 4,
           "citedPrompts": 1
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 4
-          },
-          {
-            "id": "perplexity",
-            "rate": 0
-          },
-          {
-            "id": "google-ai",
-            "rate": 0
-          }
-        ],
-        "spread": 4
-      }
-    },
-    {
-      "name": "Olostep",
-      "slug": "olostep",
-      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/olostep",
-      "presence": {
-        "rate": 2.666666666666667,
-        "rank": {
-          "position": 10,
-          "joint": true,
-          "of": 18
-        },
-        "range90": {
-          "low": 0.8863348533708175,
-          "high": 7.743658766815006
-        }
-      },
-      "brandMention": {
-        "rate": 1.3333333333333335,
-        "rank": {
-          "position": 12,
-          "joint": true,
-          "of": 18
-        },
-        "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
-        }
-      },
-      "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 0
-          },
-          {
-            "id": "perplexity",
-            "rate": 0
-          },
-          {
-            "id": "google-ai",
-            "rate": 4
-          }
-        ],
-        "spread": 4
-      }
-    },
-    {
-      "name": "Scrapfly",
-      "slug": "scrapfly",
-      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/scrapfly",
-      "presence": {
-        "rate": 2.666666666666667,
-        "rank": {
-          "position": 10,
-          "joint": true,
-          "of": 18
-        },
-        "range90": {
-          "low": 0.8863348533708175,
-          "high": 7.743658766815006
-        }
-      },
-      "brandMention": {
-        "rate": 5.333333333333334,
-        "rank": {
-          "position": 9,
-          "joint": true,
-          "of": 18
-        },
-        "range90": {
-          "low": 2.4164777983612455,
-          "high": 11.361121815053547
-        }
-      },
-      "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
         }
       ],
       "mentionConsensus": {
@@ -923,6 +734,69 @@
           },
           {
             "id": "perplexity",
+            "rate": 8
+          },
+          {
+            "id": "google-ai",
+            "rate": 12
+          }
+        ],
+        "spread": 4
+      }
+    },
+    {
+      "name": "Scrapeless",
+      "slug": "scrapeless",
+      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/scrapeless",
+      "presence": {
+        "rate": 5.333333333333334,
+        "rank": {
+          "position": 5,
+          "joint": true,
+          "of": 18
+        },
+        "range90": {
+          "low": 2.4164777983612455,
+          "high": 11.361121815053547
+        }
+      },
+      "brandMention": {
+        "rate": 1.3333333333333335,
+        "rank": {
+          "position": 13,
+          "joint": true,
+          "of": 18
+        },
+        "range90": {
+          "low": 0.29798678777994864,
+          "high": 5.75820383579139
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 12,
+          "citedPrompts": 3
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 0
+          },
+          {
+            "id": "perplexity",
             "rate": 4
           },
           {
@@ -930,17 +804,206 @@
             "rate": 0
           }
         ],
-        "spread": 12
+        "spread": 4
       }
     },
     {
-      "name": "Cloro",
-      "slug": "cloro",
-      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/cloro",
+      "name": "Nimbleway",
+      "slug": "nimbleway",
+      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/nimbleway",
+      "presence": {
+        "rate": 4,
+        "rank": {
+          "position": 13,
+          "joint": true,
+          "of": 18
+        },
+        "range90": {
+          "low": 1.6095998879448896,
+          "high": 9.594196728855417
+        }
+      },
+      "brandMention": {
+        "rate": 2.666666666666667,
+        "rank": {
+          "position": 13,
+          "joint": true,
+          "of": 18
+        },
+        "range90": {
+          "low": 0.8863348533708175,
+          "high": 7.743658766815006
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 0
+          },
+          {
+            "id": "perplexity",
+            "rate": 0
+          },
+          {
+            "id": "google-ai",
+            "rate": 8
+          }
+        ],
+        "spread": 8
+      }
+    },
+    {
+      "name": "Olostep",
+      "slug": "olostep",
+      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/olostep",
+      "presence": {
+        "rate": 4,
+        "rank": {
+          "position": 13,
+          "joint": true,
+          "of": 18
+        },
+        "range90": {
+          "low": 1.6095998879448896,
+          "high": 9.594196728855417
+        }
+      },
+      "brandMention": {
+        "rate": 6.666666666666667,
+        "rank": {
+          "position": 8,
+          "joint": true,
+          "of": 18
+        },
+        "range90": {
+          "low": 3.2823001137595558,
+          "high": 13.069102496269716
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 12,
+          "citedPrompts": 3
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 0
+          },
+          {
+            "id": "perplexity",
+            "rate": 0
+          },
+          {
+            "id": "google-ai",
+            "rate": 20
+          }
+        ],
+        "spread": 20
+      }
+    },
+    {
+      "name": "Firescraper",
+      "slug": "firescraper",
+      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/firescraper",
+      "presence": {
+        "rate": 2.666666666666667,
+        "rank": {
+          "position": 13,
+          "joint": true,
+          "of": 18
+        },
+        "range90": {
+          "low": 0.8863348533708175,
+          "high": 7.743658766815006
+        }
+      },
+      "brandMention": {
+        "rate": 2.666666666666667,
+        "rank": {
+          "position": 13,
+          "joint": true,
+          "of": 18
+        },
+        "range90": {
+          "low": 0.8863348533708175,
+          "high": 7.743658766815006
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 0
+          },
+          {
+            "id": "perplexity",
+            "rate": 0
+          },
+          {
+            "id": "google-ai",
+            "rate": 8
+          }
+        ],
+        "spread": 8
+      }
+    },
+    {
+      "name": "Octoparse",
+      "slug": "octoparse",
+      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/octoparse",
       "presence": {
         "rate": 1.3333333333333335,
         "rank": {
-          "position": 10,
+          "position": 13,
           "joint": true,
           "of": 18
         },
@@ -950,9 +1013,72 @@
         }
       },
       "brandMention": {
+        "rate": 1.3333333333333335,
+        "rank": {
+          "position": 13,
+          "joint": true,
+          "of": 18
+        },
+        "range90": {
+          "low": 0.29798678777994864,
+          "high": 5.75820383579139
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 0
+          },
+          {
+            "id": "perplexity",
+            "rate": 4
+          },
+          {
+            "id": "google-ai",
+            "rate": 0
+          }
+        ],
+        "spread": 4
+      }
+    },
+    {
+      "name": "Cloro",
+      "slug": "cloro",
+      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/cloro",
+      "presence": {
         "rate": 0,
         "rank": {
-          "position": 12,
+          "position": 13,
+          "joint": true,
+          "of": 18
+        },
+        "range90": {
+          "low": 0,
+          "high": 3.4823876269568546
+        }
+      },
+      "brandMention": {
+        "rate": 0,
+        "rank": {
+          "position": 13,
           "joint": true,
           "of": 18
         },
@@ -963,6 +1089,11 @@
       },
       "platforms": [
         {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
           "id": "chatgpt-search",
           "presenceRate": 0,
           "citedPrompts": 0
@@ -971,11 +1102,6 @@
           "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
         }
       ],
       "mentionConsensus": {
@@ -997,139 +1123,13 @@
       }
     },
     {
-      "name": "Octoparse",
-      "slug": "octoparse",
-      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/octoparse",
-      "presence": {
-        "rate": 1.3333333333333335,
-        "rank": {
-          "position": 10,
-          "joint": true,
-          "of": 18
-        },
-        "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
-        }
-      },
-      "brandMention": {
-        "rate": 1.3333333333333335,
-        "rank": {
-          "position": 12,
-          "joint": true,
-          "of": 18
-        },
-        "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
-        }
-      },
-      "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 0
-          },
-          {
-            "id": "perplexity",
-            "rate": 4
-          },
-          {
-            "id": "google-ai",
-            "rate": 0
-          }
-        ],
-        "spread": 4
-      }
-    },
-    {
-      "name": "Scrapeless",
-      "slug": "scrapeless",
-      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/scrapeless",
-      "presence": {
-        "rate": 1.3333333333333335,
-        "rank": {
-          "position": 10,
-          "joint": true,
-          "of": 18
-        },
-        "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
-        }
-      },
-      "brandMention": {
-        "rate": 1.3333333333333335,
-        "rank": {
-          "position": 12,
-          "joint": true,
-          "of": 18
-        },
-        "range90": {
-          "low": 0.29798678777994864,
-          "high": 5.75820383579139
-        }
-      },
-      "platforms": [
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 4
-          },
-          {
-            "id": "perplexity",
-            "rate": 0
-          },
-          {
-            "id": "google-ai",
-            "rate": 0
-          }
-        ],
-        "spread": 4
-      }
-    },
-    {
-      "name": "Firescraper",
-      "slug": "firescraper",
-      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/firescraper",
+      "name": "Crawlee",
+      "slug": "crawlee",
+      "url": "https://devtune.ai/verticals/web-data-infrastructure-for-ai/crawlee",
       "presence": {
         "rate": 0,
         "rank": {
-          "position": 10,
+          "position": 13,
           "joint": true,
           "of": 18
         },
@@ -1141,7 +1141,7 @@
       "brandMention": {
         "rate": 0,
         "rank": {
-          "position": 12,
+          "position": 13,
           "joint": true,
           "of": 18
         },
@@ -1152,17 +1152,17 @@
       },
       "platforms": [
         {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
           "id": "chatgpt-search",
           "presenceRate": 0,
           "citedPrompts": 0
         },
         {
           "id": "perplexity",
-          "presenceRate": 0,
-          "citedPrompts": 0
-        },
-        {
-          "id": "google-ai",
           "presenceRate": 0,
           "citedPrompts": 0
         }
@@ -1189,7 +1189,7 @@
   "fields": {
     "schemaVersion": "Version of this file's layout. It changes only when a field is renamed, removed or changes meaning. Version 2 counts only answered prompt × platform pairs in counts.promptPlatformPairs and every rate, and lets brands[].platforms[].presenceRate be null. Version 3 counts only the prompts each platform answered in brands[].mentionConsensus rates, so a platform that answered some prompts has a rate rather than null.",
     "publisher": "Who publishes the data.",
-    "vertical": "The category: slug, name and the page the figures come from.",
+    "vertical": "The vertical: slug, name and the page the figures come from.",
     "dataUrl": "This file.",
     "dataWindow": "The oldest and newest logical report days of the latest run on each platform, YYYY-MM-DD. Every figure comes from those runs.",
     "asOf": "null on the live file. On a file recomputed for a past date, that date, YYYY-MM-DD: its figures are recomputed with the current method from each platform's latest stored run on or before that date, over the prompts those runs asked and the brands on the page today that were listed by that date.",
@@ -1202,14 +1202,14 @@
     "counts.answers": "AI answers behind the figures: successful responses, with their brand mentions recorded, to the prompts in counts.prompts in each platform's latest run, one per answered pair, so it equals promptPlatformPairs. null when the page's figures are unavailable.",
     "counts.brands": "Brands listed on the page.",
     "counts.brandsRanked": "Brands ranked by presence rate.",
-    "brands": "Every brand on the page, in the order of its presence rate leaderboard.",
+    "brands": "Every brand on the page, in the order of its presence rate ranking.",
     "brands[].url": "The brand's report page.",
     "brands[].presence.rate": "Presence rate: the share of answered prompt × platform pairs whose AI answer cites a URL on the brand's own domain, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
-    "brands[].presence.rank": "The brand's place on the page's presence rate leaderboard: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
-    "brands[].presence.range90": "The 90% likely range of the rate, 0–100, that the leaderboard draws and ranks on. null without a rank.",
+    "brands[].presence.rank": "The brand's place on the page's presence rate ranking: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
+    "brands[].presence.range90": "The 90% likely range of the rate, 0–100, that the page's ranking draws and ranks on. null without a rank.",
     "brands[].brandMention.rate": "Brand mention rate: the share of answered prompt × platform pairs whose AI answer names the brand, 0–100, unrounded (the page prints one decimal). null where the page shows Unmeasured.",
-    "brands[].brandMention.rank": "The brand's place on the page's brand mention rate leaderboard: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
-    "brands[].brandMention.range90": "The 90% likely range of the rate, 0–100, that the leaderboard draws and ranks on. null without a rank.",
+    "brands[].brandMention.rank": "The brand's place on the page's brand mention rate ranking: position, joint (true when it shares the position because its 90% range overlaps the top brand's at that position) and of (brands ranked). null for an unranked brand.",
+    "brands[].brandMention.range90": "The 90% likely range of the rate, 0–100, that the page's ranking draws and ranks on. null without a rank.",
     "brands[].platforms": "The brand report's platform breakdown: per platform, the prompts whose answer cites the brand's own domain (citedPrompts) and their share of the prompts that platform's latest run answered (presenceRate, 0–100; null where the page shows Unmeasured because the run answered none). null where the page shows no breakdown.",
     "brands[].mentionConsensus": "The page's mention consensus chart: per platform, the share of the prompts that platform's latest run answered whose answer names the brand (rate, 0–100, unrounded), and spread, the highest platform rate minus the lowest. A prompt a platform didn't answer isn't counted. A rate is null where the platform has no retained run or its run answered none; spread is null with fewer than two rates. null for a brand the chart doesn't show."
   }
