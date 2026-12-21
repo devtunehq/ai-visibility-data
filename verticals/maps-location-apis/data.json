@@ -11,36 +11,36 @@
   },
   "dataUrl": "https://devtune.ai/verticals/maps-location-apis/data.json",
   "dataWindow": {
-    "start": "2026-12-10",
-    "end": "2026-12-10"
+    "start": "2026-12-17",
+    "end": "2026-12-17"
   },
   "asOf": null,
-  "generatedAt": "2026-12-15T01:19:24.640Z",
+  "generatedAt": "2026-12-21T14:51:29.417Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "DevTune, Maps & Location APIs AI Search Visibility Rankings, https://devtune.ai/verticals/maps-location-apis, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
   },
   "citation": {
-    "text": "DevTune. (2026-12-10). Maps & Location APIs AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/maps-location-apis",
-    "html": "DevTune. (2026-12-10). <cite>Maps &amp; Location APIs AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/maps-location-apis\">https://devtune.ai/verticals/maps-location-apis</a>",
-    "bibtex": "@misc{devtune-maps-location-apis-2026,\n  author = {DevTune},\n  title = {{Maps \\& Location APIs AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-10},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/maps-location-apis},\n  note = {Licensed under CC BY 4.0}\n}"
+    "text": "DevTune. (2026-12-17). Maps & Location APIs AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/maps-location-apis",
+    "html": "DevTune. (2026-12-17). <cite>Maps &amp; Location APIs AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/maps-location-apis\">https://devtune.ai/verticals/maps-location-apis</a>",
+    "bibtex": "@misc{devtune-maps-location-apis-2026,\n  author = {DevTune},\n  title = {{Maps \\& Location APIs AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-17},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/maps-location-apis},\n  note = {Licensed under CC BY 4.0}\n}"
   },
   "platforms": [
     {
       "id": "google-ai",
       "name": "Gemini Search",
-      "responsesThrough": "2026-12-10"
+      "responsesThrough": "2026-12-17"
     },
     {
       "id": "perplexity",
       "name": "Perplexity",
-      "responsesThrough": "2026-12-10"
+      "responsesThrough": "2026-12-17"
     },
     {
       "id": "chatgpt-search",
       "name": "ChatGPT Search",
-      "responsesThrough": "2026-12-10"
+      "responsesThrough": "2026-12-17"
     }
   ],
   "counts": {
@@ -56,204 +56,15 @@
       "slug": "mapbox",
       "url": "https://devtune.ai/verticals/maps-location-apis/mapbox",
       "presence": {
-        "rate": 58.666666666666664,
+        "rate": 57.333333333333336,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 49.17056161158639,
-          "high": 67.55915786640776
-        }
-      },
-      "brandMention": {
-        "rate": 88,
-        "rank": {
-          "position": 1,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 80.46982911808959,
-          "high": 92.88355628542321
-        }
-      },
-      "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 24,
-          "citedPrompts": 6
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 64,
-          "citedPrompts": 16
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 88,
-          "citedPrompts": 22
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 92
-          },
-          {
-            "id": "perplexity",
-            "rate": 72
-          },
-          {
-            "id": "google-ai",
-            "rate": 100
-          }
-        ],
-        "spread": 28
-      }
-    },
-    {
-      "name": "HERE",
-      "slug": "here",
-      "url": "https://devtune.ai/verticals/maps-location-apis/here",
-      "presence": {
-        "rate": 46.666666666666664,
-        "rank": {
-          "position": 1,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 37.47220206036117,
-          "high": 56.09329044810263
-        }
-      },
-      "brandMention": {
-        "rate": 78.66666666666666,
-        "rank": {
-          "position": 1,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 69.95872756059237,
-          "high": 85.37803686661904
-        }
-      },
-      "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 12,
-          "citedPrompts": 3
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 52,
-          "citedPrompts": 13
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 76,
-          "citedPrompts": 19
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 96
-          },
-          {
-            "id": "perplexity",
-            "rate": 64
-          },
-          {
-            "id": "google-ai",
-            "rate": 76
-          }
-        ],
-        "spread": 32
-      }
-    },
-    {
-      "name": "TomTom",
-      "slug": "tomtom",
-      "url": "https://devtune.ai/verticals/maps-location-apis/tomtom",
-      "presence": {
-        "rate": 26.666666666666668,
-        "rank": {
-          "position": 3,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 19.18704229543285,
-          "high": 35.77140526381369
-        }
-      },
-      "brandMention": {
-        "rate": 45.33333333333333,
-        "rank": {
-          "position": 4,
-          "joint": false,
-          "of": 8
-        },
-        "range90": {
-          "low": 36.204573906485685,
-          "high": 54.78711560536363
-        }
-      },
-      "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 64,
-          "citedPrompts": 16
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 72
-          },
-          {
-            "id": "perplexity",
-            "rate": 16
-          },
-          {
-            "id": "google-ai",
-            "rate": 48
-          }
-        ],
-        "spread": 56
-      }
-    },
-    {
-      "name": "Google Maps Platform",
-      "slug": "google-maps-platform",
-      "url": "https://devtune.ai/verticals/maps-location-apis/google-maps-platform",
-      "presence": {
-        "rate": 12,
-        "rank": {
-          "position": 3,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 7.116443714576798,
-          "high": 19.530170881910415
+          "low": 47.844748807752744,
+          "high": 66.31116767362691
         }
       },
       "brandMention": {
@@ -271,13 +82,328 @@
       "platforms": [
         {
           "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "presenceRate": 24,
+          "citedPrompts": 6
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 64,
+          "citedPrompts": 16
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 84,
+          "citedPrompts": 21
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 92
+          },
+          {
+            "id": "perplexity",
+            "rate": 72
+          },
+          {
+            "id": "google-ai",
+            "rate": 92
+          }
+        ],
+        "spread": 20
+      }
+    },
+    {
+      "name": "HERE",
+      "slug": "here",
+      "url": "https://devtune.ai/verticals/maps-location-apis/here",
+      "presence": {
+        "rate": 41.333333333333336,
+        "rank": {
+          "position": 1,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 32.44084213359225,
+          "high": 50.829438388413614
+        }
+      },
+      "brandMention": {
+        "rate": 66.66666666666666,
+        "rank": {
+          "position": 3,
+          "joint": false,
+          "of": 8
+        },
+        "range90": {
+          "low": 57.27018947123484,
+          "high": 74.9023479864462
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 12,
+          "citedPrompts": 3
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 36,
+          "citedPrompts": 9
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 76,
+          "citedPrompts": 19
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 80
+          },
+          {
+            "id": "perplexity",
+            "rate": 52
+          },
+          {
+            "id": "google-ai",
+            "rate": 68
+          }
+        ],
+        "spread": 28
+      }
+    },
+    {
+      "name": "TomTom",
+      "slug": "tomtom",
+      "url": "https://devtune.ai/verticals/maps-location-apis/tomtom",
+      "presence": {
+        "rate": 24,
+        "rank": {
+          "position": 3,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 16.884290120190904,
+          "high": 32.92655144582667
+        }
+      },
+      "brandMention": {
+        "rate": 41.333333333333336,
+        "rank": {
+          "position": 4,
+          "joint": false,
+          "of": 8
+        },
+        "range90": {
+          "low": 32.44084213359225,
+          "high": 50.829438388413614
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 16,
+          "citedPrompts": 4
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 52,
+          "citedPrompts": 13
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 60
+          },
+          {
+            "id": "perplexity",
+            "rate": 16
+          },
+          {
+            "id": "google-ai",
+            "rate": 48
+          }
+        ],
+        "spread": 44
+      }
+    },
+    {
+      "name": "Radar",
+      "slug": "radar",
+      "url": "https://devtune.ai/verticals/maps-location-apis/radar",
+      "presence": {
+        "rate": 18.666666666666668,
+        "rank": {
+          "position": 3,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 12.405197089739277,
+          "high": 27.11043248982035
+        }
+      },
+      "brandMention": {
+        "rate": 22.666666666666664,
+        "rank": {
+          "position": 5,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 15.747788112349886,
+          "high": 31.489250457053192
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 36,
+          "citedPrompts": 9
         },
         {
           "id": "perplexity",
           "presenceRate": 4,
           "citedPrompts": 1
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 16,
+          "citedPrompts": 4
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 16
+          },
+          {
+            "id": "perplexity",
+            "rate": 4
+          },
+          {
+            "id": "google-ai",
+            "rate": 48
+          }
+        ],
+        "spread": 44
+      }
+    },
+    {
+      "name": "MapTiler",
+      "slug": "maptiler",
+      "url": "https://devtune.ai/verticals/maps-location-apis/maptiler",
+      "presence": {
+        "rate": 16,
+        "rank": {
+          "position": 3,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 10.241017220745253,
+          "high": 24.127006365585412
+        }
+      },
+      "brandMention": {
+        "rate": 20,
+        "rank": {
+          "position": 5,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 13.507499682873695,
+          "high": 28.581932893300422
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 16,
+          "citedPrompts": 4
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 28.000000000000004,
+          "citedPrompts": 7
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 24
+          },
+          {
+            "id": "perplexity",
+            "rate": 16
+          },
+          {
+            "id": "google-ai",
+            "rate": 20
+          }
+        ],
+        "spread": 8
+      }
+    },
+    {
+      "name": "Google Maps Platform",
+      "slug": "google-maps-platform",
+      "url": "https://devtune.ai/verticals/maps-location-apis/google-maps-platform",
+      "presence": {
+        "rate": 13.333333333333334,
+        "rank": {
+          "position": 3,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 8.139402460564105,
+          "high": 21.08101513253759
+        }
+      },
+      "brandMention": {
+        "rate": 86.66666666666667,
+        "rank": {
+          "position": 1,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 78.91898486746241,
+          "high": 91.8605975394359
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 8,
+          "citedPrompts": 2
         },
         {
           "id": "chatgpt-search",
@@ -289,204 +415,15 @@
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 84
+            "rate": 96
           },
           {
             "id": "perplexity",
-            "rate": 80
+            "rate": 76
           },
           {
             "id": "google-ai",
-            "rate": 92
-          }
-        ],
-        "spread": 12
-      }
-    },
-    {
-      "name": "MapTiler",
-      "slug": "maptiler",
-      "url": "https://devtune.ai/verticals/maps-location-apis/maptiler",
-      "presence": {
-        "rate": 12,
-        "rank": {
-          "position": 3,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 7.116443714576798,
-          "high": 19.530170881910415
-        }
-      },
-      "brandMention": {
-        "rate": 21.333333333333336,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 14.621963133380959,
-          "high": 30.041272439407642
-        }
-      },
-      "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 12,
-          "citedPrompts": 3
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 20,
-          "citedPrompts": 5
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 24
-          },
-          {
-            "id": "perplexity",
-            "rate": 20
-          },
-          {
-            "id": "google-ai",
-            "rate": 20
-          }
-        ],
-        "spread": 4
-      }
-    },
-    {
-      "name": "Radar",
-      "slug": "radar",
-      "url": "https://devtune.ai/verticals/maps-location-apis/radar",
-      "presence": {
-        "rate": 10.666666666666668,
-        "rank": {
-          "position": 6,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 6.1153020127592015,
-          "high": 17.957509587113528
-        }
-      },
-      "brandMention": {
-        "rate": 17.333333333333336,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 11.315996552902774,
-          "high": 25.625830030042373
-        }
-      },
-      "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 12,
-          "citedPrompts": 3
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 16,
-          "citedPrompts": 4
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 12
-          },
-          {
-            "id": "perplexity",
-            "rate": 4
-          },
-          {
-            "id": "google-ai",
-            "rate": 36
-          }
-        ],
-        "spread": 32
-      }
-    },
-    {
-      "name": "Geoapify",
-      "slug": "geoapify",
-      "url": "https://devtune.ai/verticals/maps-location-apis/geoapify",
-      "presence": {
-        "rate": 8,
-        "rank": {
-          "position": 6,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 4.192917813240643,
-          "high": 14.732287793403115
-        }
-      },
-      "brandMention": {
-        "rate": 16,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 8
-        },
-        "range90": {
-          "low": 10.241017220745253,
-          "high": 24.127006365585412
-        }
-      },
-      "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 16,
-          "citedPrompts": 4
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 20
-          },
-          {
-            "id": "perplexity",
-            "rate": 4
-          },
-          {
-            "id": "google-ai",
-            "rate": 24
+            "rate": 88
           }
         ],
         "spread": 20
@@ -497,39 +434,39 @@
       "slug": "stadia-maps",
       "url": "https://devtune.ai/verticals/maps-location-apis/stadia-maps",
       "presence": {
-        "rate": 6.666666666666667,
+        "rate": 9.333333333333334,
         "rank": {
-          "position": 6,
+          "position": 7,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 3.2823001137595558,
-          "high": 13.069102496269716
+          "low": 5.139310171773201,
+          "high": 16.359698431485043
         }
       },
       "brandMention": {
-        "rate": 10.666666666666668,
+        "rate": 13.333333333333334,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 8
         },
         "range90": {
-          "low": 6.1153020127592015,
-          "high": 17.957509587113528
+          "low": 8.139402460564105,
+          "high": 21.08101513253759
         }
       },
       "platforms": [
         {
           "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
+          "presenceRate": 16,
+          "citedPrompts": 4
         },
         {
           "id": "perplexity",
-          "presenceRate": 8,
-          "citedPrompts": 2
+          "presenceRate": 4,
+          "citedPrompts": 1
         },
         {
           "id": "chatgpt-search",
@@ -541,18 +478,81 @@
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 4
+            "rate": 8
           },
           {
             "id": "perplexity",
-            "rate": 12
+            "rate": 4
           },
           {
             "id": "google-ai",
-            "rate": 16
+            "rate": 28.000000000000004
           }
         ],
-        "spread": 12
+        "spread": 24.000000000000004
+      }
+    },
+    {
+      "name": "Geoapify",
+      "slug": "geoapify",
+      "url": "https://devtune.ai/verticals/maps-location-apis/geoapify",
+      "presence": {
+        "rate": 6.666666666666667,
+        "rank": {
+          "position": 7,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 3.2823001137595558,
+          "high": 13.069102496269716
+        }
+      },
+      "brandMention": {
+        "rate": 18.666666666666668,
+        "rank": {
+          "position": 5,
+          "joint": true,
+          "of": 8
+        },
+        "range90": {
+          "low": 12.405197089739277,
+          "high": 27.11043248982035
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 16,
+          "citedPrompts": 4
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 20
+          },
+          {
+            "id": "perplexity",
+            "rate": 4
+          },
+          {
+            "id": "google-ai",
+            "rate": 32
+          }
+        ],
+        "spread": 28
       }
     }
   ],

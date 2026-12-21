@@ -11,36 +11,36 @@
   },
   "dataUrl": "https://devtune.ai/verticals/cloud-development-environments-cdes/data.json",
   "dataWindow": {
-    "start": "2026-12-07",
-    "end": "2026-12-07"
+    "start": "2026-12-14",
+    "end": "2026-12-14"
   },
   "asOf": null,
-  "generatedAt": "2026-12-15T01:19:29.751Z",
+  "generatedAt": "2026-12-21T14:51:42.075Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "DevTune, Cloud Development Environments (CDEs) AI Search Visibility Rankings, https://devtune.ai/verticals/cloud-development-environments-cdes, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
   },
   "citation": {
-    "text": "DevTune. (2026-12-07). Cloud Development Environments (CDEs) AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/cloud-development-environments-cdes",
-    "html": "DevTune. (2026-12-07). <cite>Cloud Development Environments (CDEs) AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/cloud-development-environments-cdes\">https://devtune.ai/verticals/cloud-development-environments-cdes</a>",
-    "bibtex": "@misc{devtune-cloud-development-environments-cdes-2026,\n  author = {DevTune},\n  title = {{Cloud Development Environments (CDEs) AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-07},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/cloud-development-environments-cdes},\n  note = {Licensed under CC BY 4.0}\n}"
+    "text": "DevTune. (2026-12-14). Cloud Development Environments (CDEs) AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/cloud-development-environments-cdes",
+    "html": "DevTune. (2026-12-14). <cite>Cloud Development Environments (CDEs) AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/cloud-development-environments-cdes\">https://devtune.ai/verticals/cloud-development-environments-cdes</a>",
+    "bibtex": "@misc{devtune-cloud-development-environments-cdes-2026,\n  author = {DevTune},\n  title = {{Cloud Development Environments (CDEs) AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-14},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/cloud-development-environments-cdes},\n  note = {Licensed under CC BY 4.0}\n}"
   },
   "platforms": [
     {
       "id": "google-ai",
       "name": "Gemini Search",
-      "responsesThrough": "2026-12-07"
-    },
-    {
-      "id": "perplexity",
-      "name": "Perplexity",
-      "responsesThrough": "2026-12-07"
+      "responsesThrough": "2026-12-14"
     },
     {
       "id": "chatgpt-search",
       "name": "ChatGPT Search",
-      "responsesThrough": "2026-12-07"
+      "responsesThrough": "2026-12-14"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "responsesThrough": "2026-12-14"
     }
   ],
   "counts": {
@@ -56,15 +56,15 @@
       "slug": "github-codespaces",
       "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/github-codespaces",
       "presence": {
-        "rate": 62.66666666666667,
+        "rate": 57.333333333333336,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 53.18858661147089,
-          "high": 71.26254185636672
+          "low": 47.844748807752744,
+          "high": 66.31116767362691
         }
       },
       "brandMention": {
@@ -82,18 +82,18 @@
       "platforms": [
         {
           "id": "google-ai",
-          "presenceRate": 28.000000000000004,
-          "citedPrompts": 7
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 60,
-          "citedPrompts": 15
+          "presenceRate": 20,
+          "citedPrompts": 5
         },
         {
           "id": "chatgpt-search",
-          "presenceRate": 100,
-          "citedPrompts": 25
+          "presenceRate": 88,
+          "citedPrompts": 22
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 64,
+          "citedPrompts": 16
         }
       ],
       "mentionConsensus": {
@@ -119,44 +119,44 @@
       "slug": "coder",
       "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/coder",
       "presence": {
-        "rate": 61.33333333333333,
+        "rate": 52,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 51.8423710673667,
-          "high": 70.0349544038564
+          "low": 42.60698129172405,
+          "high": 61.25372320319769
         }
       },
       "brandMention": {
-        "rate": 81.33333333333333,
+        "rate": 76,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 72.88956751017965,
-          "high": 87.59480291026073
+          "low": 67.07344855417332,
+          "high": 83.1157098798091
         }
       },
       "platforms": [
         {
           "id": "google-ai",
-          "presenceRate": 40,
-          "citedPrompts": 10
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 60,
-          "citedPrompts": 15
+          "presenceRate": 20,
+          "citedPrompts": 5
         },
         {
           "id": "chatgpt-search",
           "presenceRate": 84,
           "citedPrompts": 21
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 52,
+          "citedPrompts": 13
         }
       ],
       "mentionConsensus": {
@@ -167,14 +167,14 @@
           },
           {
             "id": "perplexity",
-            "rate": 64
+            "rate": 52
           },
           {
             "id": "google-ai",
-            "rate": 92
+            "rate": 88
           }
         ],
-        "spread": 28
+        "spread": 36
       }
     },
     {
@@ -182,15 +182,15 @@
       "slug": "devpod",
       "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/devpod",
       "presence": {
-        "rate": 17.333333333333336,
+        "rate": 16,
         "rank": {
           "position": 3,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 11.315996552902774,
-          "high": 25.625830030042373
+          "low": 10.241017220745253,
+          "high": 24.127006365585412
         }
       },
       "brandMention": {
@@ -208,18 +208,18 @@
       "platforms": [
         {
           "id": "google-ai",
-          "presenceRate": 16,
-          "citedPrompts": 4
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
+          "presenceRate": 8,
+          "citedPrompts": 2
         },
         {
           "id": "chatgpt-search",
-          "presenceRate": 32,
-          "citedPrompts": 8
+          "presenceRate": 40,
+          "citedPrompts": 10
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
         }
       ],
       "mentionConsensus": {
@@ -241,9 +241,9 @@
       }
     },
     {
-      "name": "Replit",
-      "slug": "replit",
-      "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/replit",
+      "name": "CodeSandbox",
+      "slug": "codesandbox",
+      "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/codesandbox",
       "presence": {
         "rate": 10.666666666666668,
         "rank": {
@@ -257,25 +257,20 @@
         }
       },
       "brandMention": {
-        "rate": 13.333333333333334,
+        "rate": 17.333333333333336,
         "rank": {
           "position": 5,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 8.139402460564105,
-          "high": 21.08101513253759
+          "low": 11.315996552902774,
+          "high": 25.625830030042373
         }
       },
       "platforms": [
         {
           "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "perplexity",
           "presenceRate": 8,
           "citedPrompts": 2
         },
@@ -283,6 +278,11 @@
           "id": "chatgpt-search",
           "presenceRate": 20,
           "citedPrompts": 5
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 4,
+          "citedPrompts": 1
         }
       ],
       "mentionConsensus": {
@@ -293,14 +293,14 @@
           },
           {
             "id": "perplexity",
-            "rate": 8
+            "rate": 4
           },
           {
             "id": "google-ai",
-            "rate": 12
+            "rate": 28.000000000000004
           }
         ],
-        "spread": 12
+        "spread": 24.000000000000004
       }
     },
     {
@@ -308,27 +308,27 @@
       "slug": "gitpod",
       "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/gitpod",
       "presence": {
-        "rate": 9.333333333333334,
+        "rate": 6.666666666666667,
         "rank": {
           "position": 3,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 5.139310171773201,
-          "high": 16.359698431485043
+          "low": 3.2823001137595558,
+          "high": 13.069102496269716
         }
       },
       "brandMention": {
-        "rate": 73.33333333333333,
+        "rate": 72,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 64.22859473618631,
-          "high": 80.81295770456714
+          "low": 62.82008351352775,
+          "high": 79.64766593061124
         }
       },
       "platforms": [
@@ -338,21 +338,21 @@
           "citedPrompts": 0
         },
         {
-          "id": "perplexity",
-          "presenceRate": 8,
-          "citedPrompts": 2
+          "id": "chatgpt-search",
+          "presenceRate": 16,
+          "citedPrompts": 4
         },
         {
-          "id": "chatgpt-search",
-          "presenceRate": 20,
-          "citedPrompts": 5
+          "id": "perplexity",
+          "presenceRate": 4,
+          "citedPrompts": 1
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 84
+            "rate": 76
           },
           {
             "id": "perplexity",
@@ -360,26 +360,89 @@
           },
           {
             "id": "google-ai",
-            "rate": 84
+            "rate": 88
           }
         ],
-        "spread": 32
+        "spread": 36
       }
     },
     {
-      "name": "CodeSandbox",
-      "slug": "codesandbox",
-      "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/codesandbox",
+      "name": "Replit",
+      "slug": "replit",
+      "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/replit",
       "presence": {
-        "rate": 8,
+        "rate": 5.333333333333334,
         "rank": {
           "position": 3,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 4.192917813240643,
-          "high": 14.732287793403115
+          "low": 2.4164777983612455,
+          "high": 11.361121815053547
+        }
+      },
+      "brandMention": {
+        "rate": 9.333333333333334,
+        "rank": {
+          "position": 5,
+          "joint": true,
+          "of": 11
+        },
+        "range90": {
+          "low": 5.139310171773201,
+          "high": 16.359698431485043
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 4,
+          "citedPrompts": 1
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 8
+          },
+          {
+            "id": "perplexity",
+            "rate": 8
+          },
+          {
+            "id": "google-ai",
+            "rate": 12
+          }
+        ],
+        "spread": 4
+      }
+    },
+    {
+      "name": "StackBlitz",
+      "slug": "stackblitz",
+      "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/stackblitz",
+      "presence": {
+        "rate": 5.333333333333334,
+        "rank": {
+          "position": 3,
+          "joint": true,
+          "of": 11
+        },
+        "range90": {
+          "low": 2.4164777983612455,
+          "high": 11.361121815053547
         }
       },
       "brandMention": {
@@ -401,158 +464,32 @@
           "citedPrompts": 0
         },
         {
-          "id": "perplexity",
-          "presenceRate": 8,
-          "citedPrompts": 2
-        },
-        {
           "id": "chatgpt-search",
           "presenceRate": 16,
           "citedPrompts": 4
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 16
-          },
-          {
-            "id": "perplexity",
-            "rate": 8
-          },
-          {
-            "id": "google-ai",
-            "rate": 16
-          }
-        ],
-        "spread": 8
-      }
-    },
-    {
-      "name": "StackBlitz",
-      "slug": "stackblitz",
-      "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/stackblitz",
-      "presence": {
-        "rate": 8,
-        "rank": {
-          "position": 3,
-          "joint": true,
-          "of": 11
-        },
-        "range90": {
-          "low": 4.192917813240643,
-          "high": 14.732287793403115
-        }
-      },
-      "brandMention": {
-        "rate": 12,
-        "rank": {
-          "position": 5,
-          "joint": true,
-          "of": 11
-        },
-        "range90": {
-          "low": 7.116443714576798,
-          "high": 19.530170881910415
-        }
-      },
-      "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 16,
-          "citedPrompts": 4
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 16
-          },
-          {
-            "id": "perplexity",
-            "rate": 4
-          },
-          {
-            "id": "google-ai",
-            "rate": 16
-          }
-        ],
-        "spread": 12
-      }
-    },
-    {
-      "name": "Firebase Studio",
-      "slug": "firebase-studio",
-      "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/firebase-studio",
-      "presence": {
-        "rate": 2.666666666666667,
-        "rank": {
-          "position": 8,
-          "joint": true,
-          "of": 11
-        },
-        "range90": {
-          "low": 0.8863348533708175,
-          "high": 7.743658766815006
-        }
-      },
-      "brandMention": {
-        "rate": 40,
-        "rank": {
-          "position": 3,
-          "joint": true,
-          "of": 11
-        },
-        "range90": {
-          "low": 31.199546327008047,
-          "high": 49.496931198383336
-        }
-      },
-      "platforms": [
-        {
-          "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
         },
         {
           "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 4,
-          "citedPrompts": 1
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 60
-          },
-          {
-            "id": "perplexity",
             "rate": 16
           },
           {
+            "id": "perplexity",
+            "rate": 0
+          },
+          {
             "id": "google-ai",
-            "rate": 44
+            "rate": 24
           }
         ],
-        "spread": 44
+        "spread": 24
       }
     },
     {
@@ -590,12 +527,12 @@
           "citedPrompts": 0
         },
         {
-          "id": "perplexity",
+          "id": "chatgpt-search",
           "presenceRate": 0,
           "citedPrompts": 0
         },
         {
-          "id": "chatgpt-search",
+          "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
         }
@@ -608,11 +545,11 @@
           },
           {
             "id": "perplexity",
-            "rate": 0
+            "rate": 4
           },
           {
             "id": "google-ai",
-            "rate": 4
+            "rate": 0
           }
         ],
         "spread": 4
@@ -635,15 +572,15 @@
         }
       },
       "brandMention": {
-        "rate": 28.000000000000004,
+        "rate": 22.666666666666664,
         "rank": {
           "position": 3,
           "joint": true,
           "of": 11
         },
         "range90": {
-          "low": 20.352334069388775,
-          "high": 37.17991648647225
+          "low": 15.747788112349886,
+          "high": 31.489250457053192
         }
       },
       "platforms": [
@@ -653,12 +590,12 @@
           "citedPrompts": 0
         },
         {
-          "id": "perplexity",
+          "id": "chatgpt-search",
           "presenceRate": 0,
           "citedPrompts": 0
         },
         {
-          "id": "chatgpt-search",
+          "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
         }
@@ -667,18 +604,81 @@
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 36
+            "rate": 32
           },
           {
             "id": "perplexity",
-            "rate": 4
+            "rate": 0
+          },
+          {
+            "id": "google-ai",
+            "rate": 36
+          }
+        ],
+        "spread": 36
+      }
+    },
+    {
+      "name": "Firebase Studio",
+      "slug": "firebase-studio",
+      "url": "https://devtune.ai/verticals/cloud-development-environments-cdes/firebase-studio",
+      "presence": {
+        "rate": 0,
+        "rank": {
+          "position": 8,
+          "joint": true,
+          "of": 11
+        },
+        "range90": {
+          "low": 0,
+          "high": 3.4823876269568546
+        }
+      },
+      "brandMention": {
+        "rate": 37.333333333333336,
+        "rank": {
+          "position": 3,
+          "joint": true,
+          "of": 11
+        },
+        "range90": {
+          "low": 28.737458143633287,
+          "high": 46.81141338852913
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 0,
+          "citedPrompts": 0
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 48
+          },
+          {
+            "id": "perplexity",
+            "rate": 20
           },
           {
             "id": "google-ai",
             "rate": 44
           }
         ],
-        "spread": 40
+        "spread": 28
       }
     },
     {
@@ -716,12 +716,12 @@
           "citedPrompts": 0
         },
         {
-          "id": "perplexity",
+          "id": "chatgpt-search",
           "presenceRate": 0,
           "citedPrompts": 0
         },
         {
-          "id": "chatgpt-search",
+          "id": "perplexity",
           "presenceRate": 0,
           "citedPrompts": 0
         }

@@ -11,36 +11,36 @@
   },
   "dataUrl": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/data.json",
   "dataWindow": {
-    "start": "2026-12-07",
-    "end": "2026-12-07"
+    "start": "2026-12-14",
+    "end": "2026-12-21"
   },
   "asOf": null,
-  "generatedAt": "2026-12-15T01:19:31.679Z",
+  "generatedAt": "2026-12-21T14:51:47.244Z",
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "DevTune, Embeddable Email & Content Editor SDKs AI Search Visibility Rankings, https://devtune.ai/verticals/embeddable-email-content-editor-sdks, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
   },
   "citation": {
-    "text": "DevTune. (2026-12-07). Embeddable Email & Content Editor SDKs AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/embeddable-email-content-editor-sdks",
-    "html": "DevTune. (2026-12-07). <cite>Embeddable Email &amp; Content Editor SDKs AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/embeddable-email-content-editor-sdks\">https://devtune.ai/verticals/embeddable-email-content-editor-sdks</a>",
-    "bibtex": "@misc{devtune-embeddable-email-content-editor-sdks-2026,\n  author = {DevTune},\n  title = {{Embeddable Email \\& Content Editor SDKs AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-07},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/embeddable-email-content-editor-sdks},\n  note = {Licensed under CC BY 4.0}\n}"
+    "text": "DevTune. (2026-12-21). Embeddable Email & Content Editor SDKs AI Search Visibility Rankings [Data set]. https://devtune.ai/verticals/embeddable-email-content-editor-sdks",
+    "html": "DevTune. (2026-12-21). <cite>Embeddable Email &amp; Content Editor SDKs AI Search Visibility Rankings</cite> [Data set]. <a href=\"https://devtune.ai/verticals/embeddable-email-content-editor-sdks\">https://devtune.ai/verticals/embeddable-email-content-editor-sdks</a>",
+    "bibtex": "@misc{devtune-embeddable-email-content-editor-sdks-2026,\n  author = {DevTune},\n  title = {{Embeddable Email \\& Content Editor SDKs AI Search Visibility Rankings}},\n  year = {2026},\n  date = {2026-12-21},\n  howpublished = {Data set},\n  url = {https://devtune.ai/verticals/embeddable-email-content-editor-sdks},\n  note = {Licensed under CC BY 4.0}\n}"
   },
   "platforms": [
     {
-      "id": "perplexity",
-      "name": "Perplexity",
-      "responsesThrough": "2026-12-07"
-    },
-    {
       "id": "google-ai",
       "name": "Gemini Search",
-      "responsesThrough": "2026-12-07"
+      "responsesThrough": "2026-12-21"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "responsesThrough": "2026-12-14"
     },
     {
       "id": "chatgpt-search",
       "name": "ChatGPT Search",
-      "responsesThrough": "2026-12-07"
+      "responsesThrough": "2026-12-14"
     }
   ],
   "counts": {
@@ -56,135 +56,135 @@
       "slug": "unlayer",
       "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/unlayer",
       "presence": {
-        "rate": 45.33333333333333,
+        "rate": 44,
         "rank": {
           "position": 1,
-          "joint": true,
+          "joint": false,
           "of": 7
         },
         "range90": {
-          "low": 36.204573906485685,
-          "high": 54.78711560536363
+          "low": 34.94343256402256,
+          "high": 53.474453951212276
         }
       },
       "brandMention": {
-        "rate": 61.33333333333333,
+        "rate": 58.666666666666664,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 7
         },
         "range90": {
-          "low": 51.8423710673667,
-          "high": 70.0349544038564
+          "low": 49.17056161158639,
+          "high": 67.55915786640776
         }
       },
       "platforms": [
         {
-          "id": "perplexity",
-          "presenceRate": 56.00000000000001,
-          "citedPrompts": 14
+          "id": "google-ai",
+          "presenceRate": 32,
+          "citedPrompts": 8
         },
         {
-          "id": "google-ai",
-          "presenceRate": 20,
-          "citedPrompts": 5
+          "id": "perplexity",
+          "presenceRate": 52,
+          "citedPrompts": 13
         },
         {
           "id": "chatgpt-search",
-          "presenceRate": 60,
-          "citedPrompts": 15
+          "presenceRate": 48,
+          "citedPrompts": 12
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 60
+            "rate": 48
           },
           {
             "id": "perplexity",
-            "rate": 56.00000000000001
+            "rate": 60
           },
           {
             "id": "google-ai",
             "rate": 68
           }
         ],
-        "spread": 11.999999999999993
+        "spread": 20
       }
     },
     {
-      "name": "GrapesJS",
-      "slug": "grapesjs",
-      "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/grapesjs",
+      "name": "Beefree",
+      "slug": "beefree",
+      "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/beefree",
       "presence": {
-        "rate": 30.666666666666664,
+        "rate": 25.333333333333336,
         "rank": {
-          "position": 1,
+          "position": 2,
           "joint": true,
           "of": 7
         },
         "range90": {
-          "low": 22.708788096045012,
-          "high": 39.97106845304497
+          "low": 18.030878865079046,
+          "high": 34.353765697553015
         }
       },
       "brandMention": {
-        "rate": 52,
+        "rate": 42.66666666666667,
         "rank": {
           "position": 1,
           "joint": true,
           "of": 7
         },
         "range90": {
-          "low": 42.60698129172405,
-          "high": 61.25372320319769
+          "low": 33.68883232637309,
+          "high": 52.15525119224726
         }
       },
       "platforms": [
         {
-          "id": "perplexity",
-          "presenceRate": 32,
-          "citedPrompts": 8
+          "id": "google-ai",
+          "presenceRate": 24,
+          "citedPrompts": 6
         },
         {
-          "id": "google-ai",
-          "presenceRate": 4,
-          "citedPrompts": 1
+          "id": "perplexity",
+          "presenceRate": 16,
+          "citedPrompts": 4
         },
         {
           "id": "chatgpt-search",
-          "presenceRate": 56.00000000000001,
-          "citedPrompts": 14
+          "presenceRate": 36,
+          "citedPrompts": 9
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 64
-          },
-          {
-            "id": "perplexity",
             "rate": 36
           },
           {
+            "id": "perplexity",
+            "rate": 24
+          },
+          {
             "id": "google-ai",
-            "rate": 56.00000000000001
+            "rate": 68
           }
         ],
-        "spread": 28
+        "spread": 44
       }
     },
     {
-      "name": "Stripo",
-      "slug": "stripo",
-      "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/stripo",
+      "name": "Topol",
+      "slug": "topol",
+      "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/topol",
       "presence": {
         "rate": 25.333333333333336,
         "rank": {
-          "position": 3,
+          "position": 2,
           "joint": true,
           "of": 7
         },
@@ -196,7 +196,7 @@
       "brandMention": {
         "rate": 29.333333333333332,
         "rank": {
-          "position": 3,
+          "position": 4,
           "joint": true,
           "of": 7
         },
@@ -207,19 +207,19 @@
       },
       "platforms": [
         {
+          "id": "google-ai",
+          "presenceRate": 28.000000000000004,
+          "citedPrompts": 7
+        },
+        {
           "id": "perplexity",
           "presenceRate": 20,
           "citedPrompts": 5
         },
         {
-          "id": "google-ai",
-          "presenceRate": 20,
-          "citedPrompts": 5
-        },
-        {
           "id": "chatgpt-search",
-          "presenceRate": 36,
-          "citedPrompts": 9
+          "presenceRate": 28.000000000000004,
+          "citedPrompts": 7
         }
       ],
       "mentionConsensus": {
@@ -241,13 +241,13 @@
       }
     },
     {
-      "name": "Beefree",
-      "slug": "beefree",
-      "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/beefree",
+      "name": "GrapesJS",
+      "slug": "grapesjs",
+      "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/grapesjs",
       "presence": {
         "rate": 24,
         "rank": {
-          "position": 3,
+          "position": 2,
           "joint": true,
           "of": 7
         },
@@ -257,50 +257,50 @@
         }
       },
       "brandMention": {
-        "rate": 41.333333333333336,
+        "rate": 44,
         "rank": {
-          "position": 3,
+          "position": 1,
           "joint": true,
           "of": 7
         },
         "range90": {
-          "low": 32.44084213359225,
-          "high": 50.829438388413614
+          "low": 34.94343256402256,
+          "high": 53.474453951212276
         }
       },
       "platforms": [
         {
-          "id": "perplexity",
-          "presenceRate": 16,
-          "citedPrompts": 4
+          "id": "google-ai",
+          "presenceRate": 4,
+          "citedPrompts": 1
         },
         {
-          "id": "google-ai",
-          "presenceRate": 12,
-          "citedPrompts": 3
+          "id": "perplexity",
+          "presenceRate": 20,
+          "citedPrompts": 5
         },
         {
           "id": "chatgpt-search",
-          "presenceRate": 44,
-          "citedPrompts": 11
+          "presenceRate": 48,
+          "citedPrompts": 12
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 44
+            "rate": 52
           },
           {
             "id": "perplexity",
-            "rate": 24
+            "rate": 28.000000000000004
           },
           {
             "id": "google-ai",
-            "rate": 56.00000000000001
+            "rate": 52
           }
         ],
-        "spread": 32.00000000000001
+        "spread": 23.999999999999996
       }
     },
     {
@@ -308,9 +308,72 @@
       "slug": "ckeditor",
       "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/ckeditor",
       "presence": {
+        "rate": 22.666666666666664,
+        "rank": {
+          "position": 2,
+          "joint": true,
+          "of": 7
+        },
+        "range90": {
+          "low": 15.747788112349886,
+          "high": 31.489250457053192
+        }
+      },
+      "brandMention": {
+        "rate": 30.666666666666664,
+        "rank": {
+          "position": 4,
+          "joint": true,
+          "of": 7
+        },
+        "range90": {
+          "low": 22.708788096045012,
+          "high": 39.97106845304497
+        }
+      },
+      "platforms": [
+        {
+          "id": "google-ai",
+          "presenceRate": 8,
+          "citedPrompts": 2
+        },
+        {
+          "id": "perplexity",
+          "presenceRate": 24,
+          "citedPrompts": 6
+        },
+        {
+          "id": "chatgpt-search",
+          "presenceRate": 36,
+          "citedPrompts": 9
+        }
+      ],
+      "mentionConsensus": {
+        "platforms": [
+          {
+            "id": "chatgpt-search",
+            "rate": 36
+          },
+          {
+            "id": "perplexity",
+            "rate": 24
+          },
+          {
+            "id": "google-ai",
+            "rate": 32
+          }
+        ],
+        "spread": 12
+      }
+    },
+    {
+      "name": "Stripo",
+      "slug": "stripo",
+      "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/stripo",
+      "presence": {
         "rate": 20,
         "rank": {
-          "position": 3,
+          "position": 2,
           "joint": true,
           "of": 7
         },
@@ -320,39 +383,39 @@
         }
       },
       "brandMention": {
-        "rate": 29.333333333333332,
+        "rate": 28.000000000000004,
         "rank": {
-          "position": 3,
+          "position": 4,
           "joint": true,
           "of": 7
         },
         "range90": {
-          "low": 21.526363604809575,
-          "high": 38.57968994766594
+          "low": 20.352334069388775,
+          "high": 37.17991648647225
         }
       },
       "platforms": [
         {
-          "id": "perplexity",
-          "presenceRate": 24,
-          "citedPrompts": 6
+          "id": "google-ai",
+          "presenceRate": 20,
+          "citedPrompts": 5
         },
         {
-          "id": "google-ai",
-          "presenceRate": 8,
-          "citedPrompts": 2
+          "id": "perplexity",
+          "presenceRate": 20,
+          "citedPrompts": 5
         },
         {
           "id": "chatgpt-search",
-          "presenceRate": 28.000000000000004,
-          "citedPrompts": 7
+          "presenceRate": 20,
+          "citedPrompts": 5
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 32
+            "rate": 24
           },
           {
             "id": "perplexity",
@@ -360,20 +423,32 @@
           },
           {
             "id": "google-ai",
-            "rate": 32
+            "rate": 36
           }
         ],
-        "spread": 8
+        "spread": 12
       }
     },
     {
-      "name": "Topol",
-      "slug": "topol",
-      "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/topol",
+      "name": "Chamaileon",
+      "slug": "chamaileon",
+      "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/chamaileon",
       "presence": {
+        "rate": 13.333333333333334,
+        "rank": {
+          "position": 2,
+          "joint": true,
+          "of": 7
+        },
+        "range90": {
+          "low": 8.139402460564105,
+          "high": 21.08101513253759
+        }
+      },
+      "brandMention": {
         "rate": 17.333333333333336,
         "rank": {
-          "position": 3,
+          "position": 4,
           "joint": true,
           "of": 7
         },
@@ -382,114 +457,39 @@
           "high": 25.625830030042373
         }
       },
-      "brandMention": {
-        "rate": 21.333333333333336,
-        "rank": {
-          "position": 6,
-          "joint": true,
-          "of": 7
-        },
-        "range90": {
-          "low": 14.621963133380959,
-          "high": 30.041272439407642
-        }
-      },
       "platforms": [
-        {
-          "id": "perplexity",
-          "presenceRate": 4,
-          "citedPrompts": 1
-        },
         {
           "id": "google-ai",
-          "presenceRate": 16,
-          "citedPrompts": 4
-        },
-        {
-          "id": "chatgpt-search",
-          "presenceRate": 32,
-          "citedPrompts": 8
-        }
-      ],
-      "mentionConsensus": {
-        "platforms": [
-          {
-            "id": "chatgpt-search",
-            "rate": 24
-          },
-          {
-            "id": "perplexity",
-            "rate": 4
-          },
-          {
-            "id": "google-ai",
-            "rate": 36
-          }
-        ],
-        "spread": 32
-      }
-    },
-    {
-      "name": "Chamaileon",
-      "slug": "chamaileon",
-      "url": "https://devtune.ai/verticals/embeddable-email-content-editor-sdks/chamaileon",
-      "presence": {
-        "rate": 12,
-        "rank": {
-          "position": 3,
-          "joint": true,
-          "of": 7
-        },
-        "range90": {
-          "low": 7.116443714576798,
-          "high": 19.530170881910415
-        }
-      },
-      "brandMention": {
-        "rate": 20,
-        "rank": {
-          "position": 6,
-          "joint": true,
-          "of": 7
-        },
-        "range90": {
-          "low": 13.507499682873695,
-          "high": 28.581932893300422
-        }
-      },
-      "platforms": [
-        {
-          "id": "perplexity",
           "presenceRate": 12,
           "citedPrompts": 3
         },
         {
-          "id": "google-ai",
-          "presenceRate": 0,
-          "citedPrompts": 0
+          "id": "perplexity",
+          "presenceRate": 8,
+          "citedPrompts": 2
         },
         {
           "id": "chatgpt-search",
-          "presenceRate": 24,
-          "citedPrompts": 6
+          "presenceRate": 20,
+          "citedPrompts": 5
         }
       ],
       "mentionConsensus": {
         "platforms": [
           {
             "id": "chatgpt-search",
-            "rate": 24
+            "rate": 20
           },
           {
             "id": "perplexity",
-            "rate": 12
+            "rate": 8
           },
           {
             "id": "google-ai",
             "rate": 24
           }
         ],
-        "spread": 12
+        "spread": 16
       }
     }
   ],
